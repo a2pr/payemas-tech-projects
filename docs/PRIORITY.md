@@ -11,7 +11,7 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 | 1 | MySQL revamp | SQL injection and Eloquent vs raw MySQL | Came from the latest interview, so it is the freshest gap. About 2 hours and depends on nothing. |
 | 2 | focandonopositivo upgrade | ~~Take a manual DB backup and copy it off the server (about 1 hour)~~ Done 2026-12-25 | A live site with no backup is the only data-loss risk on the list. Depends on nothing. |
 | 3 | Consultancy | Write the offer and target customer (30 min) | The company site, audit tool and booking app all wait on this, and it takes no code. |
-| 4 | andrespayema.com remaining issues | List the open repo issues on the page (15 min) | Cheapest win for recruiters, and listing the issues is what is missing. |
+| 4 | andrespayema.com remaining issues | ~~List the open repo issues on the page (15 min)~~ Done 2026-12-26 (issues 001-020 cleared, page moved to Done) | Cheapest win for recruiters. New issues moved to rank 27. |
 | 5 | NeetCode Phase 1 | Arrays & Hashing, a few problems | Fills leftover time, and the repo already exists. |
 
 ## Later
@@ -39,6 +39,7 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 | 24 | focandonopositivo: SEO metadata fixes | After the migration (rank 23) | From the 2026-12-26 audit (metadata 62/100). Noindex tags, duplicate OG, titles, H1s, alt text. Pushed down by decision. |
 | 25 | focandonopositivo: security and functionality fixes | After the migration (rank 23) | Audit 69/100. Non-www redirect, duplicate andrespayema.com host, security headers, xmlrpc, re-enable updates. |
 | 26 | focandonopositivo: performance (Core Web Vitals) | After the migration (rank 23, brings HTTP/2) | Lighthouse mobile 46. Re-baseline on the new host first. |
+| 27 | andrespayema.com new repo issues (round 2) | Later | Open: 021 PT/ES translations, 022 booking link, 024 mobile performance, 015 deploy notifications. Leftovers: smoke after deploy (023, 006), submit sitemap, HSTS to 31536000 around 2027-01-26 (010), CV review (018). Pushed down by decision. |
 
 ## Order logic
 

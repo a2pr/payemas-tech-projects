@@ -14,7 +14,7 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - Moved out (Notion Todo, `docs/PRIORITY.md`), all pushed down by decision:
   - Rank 23: "PHP upgrade and migration to GCP or AWS". One project, because PHP is upgraded on the new server rather than in place. Aim: minimal maintenance. Remaining plan items 3-5 below now belong there.
   - Ranks 24-26, after the migration: SEO metadata fixes, security and functionality fixes, performance (Core Web Vitals).
-- Follow-up project: "Alerting for scheduled scripts" (Notion Todo, `docs/PRIORITY.md` rank 8).
+- Follow-up project: "Alerting for scheduled scripts" (Notion Todo, `docs/PRIORITY.md` rank 7).
 
 ## Dump validation
 - `Hostgator-2026_12_25_20_03_19-dump.sql` (62 MB): **truncated**, no `Dump completed` footer, 14 of 26 tables. Discard.

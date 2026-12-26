@@ -1,6 +1,6 @@
 # Project priority ranking
 
-Date: 2026-12-25
+Date: 2026-12-26 (updated from 2026-12-25)
 Source: Notion page "Things to do Payema Tech's"
 Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshness of the need.
 
@@ -10,20 +10,20 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 |---|---|---|---|
 | 1 | MySQL revamp | SQL injection and Eloquent vs raw MySQL | Came from the latest interview, so it is the freshest gap. About 2 hours and depends on nothing. |
 | 2 | focandonopositivo upgrade | ~~Take a manual DB backup and copy it off the server (about 1 hour)~~ Done 2026-12-25 | A live site with no backup is the only data-loss risk on the list. Depends on nothing. |
-| 3 | Consultancy | Write the offer and target customer (30 min) | The company site, audit tool and booking app all wait on this, and it takes no code. |
+| 3 | Consultancy | ~~Write the offer and target customer (30 min)~~ Done 2026-12-26 (6 products, Curitiba, client workflow in `projects/consultancy-agency.md`). Next: investigation, competitor prices, hosting and lead volume (about 4 h) | Final prices wait on the investigation. Outreach can start without the company site. |
 | 4 | andrespayema.com remaining issues | ~~List the open repo issues on the page (15 min)~~ Done 2026-12-26 (issues 001-020 cleared, page moved to Done) | Cheapest win for recruiters. New issues moved to rank 27. |
-| 5 | NeetCode Phase 1 | Arrays & Hashing, a few problems | Fills leftover time, and the repo already exists. |
+| 5 | NeetCode Phase 1 | Arrays & Hashing, a few problems | Fills leftover time (including the 15 min freed by rank 4), and the repo already exists. |
 
 ## Later
 
 | Rank | Project | Starts when | Why |
 |---|---|---|---|
 | 6 | Serverless Lambda | Watch the video, when time allows | Short, and prepares the lead API and the finance API. |
-| 7 | focandonopositivo upgrade (rest) | After the manual backup | ~~Monthly backup automation~~ Done 2026-12-25 (cron, Google Drive). ~~SEO audit~~ Done 2026-12-26. Left: verify the first cron run on 2027-01-01. Files backup, PHP upgrade and hosting moved to rank 23. |
-| 8 | Alerting for scheduled scripts | After the monthly backup is scheduled | Small, and closes a silent gap: cron skips the backup if the machine is asleep and nothing alerts. Reusable shell helper (ntfy / heartbeat) for every later cron job. |
-| 9 | Company site | After the offer is written (rank 3) | Needs the positioning first. Base for the other company projects. |
+| 7 | Alerting for scheduled scripts | Now (the monthly backup is scheduled) | Moved up 2026-12-26: the consultancy hosting and care plan products reuse it, so it is now part of what gets sold. Small, and closes a silent gap: cron skips the backup if the machine is asleep and nothing alerts. Reusable shell helper (ntfy / heartbeat) for every later cron job. |
+| 8 | focandonopositivo upgrade (rest) | 2027-01-01 | ~~Monthly backup automation~~ Done 2026-12-25 (cron, Google Drive). ~~SEO audit~~ Done 2026-12-26. Left: verify the first cron run on 2027-01-01. Files backup, PHP upgrade and hosting moved to rank 23. |
+| 9 | Company site | After the first 1–2 consultancy clients | Unblocked (offer done), but a one-page offer covers outreach for now. Base for the other company projects. |
 | 10 | Serverless lead API | After the site's contact page exists | The site's form needs it. |
-| 11 | Free site audit tool | After the API is deployed | It sends leads to the API. |
+| 11 | Free site audit tool | After the API is deployed and the manual audit checklist has been used on about 10 leads | It sends leads to the API, and automates an audit that has already been tested by hand. |
 | 12 | wedance.live upgrade | Before the next event is announced | Mostly route moves into /archived/2026 plus a new home page. Move it up if an event date is set. |
 | 13 | cadamuroxpayema upgrade (/wedding-dinner move, tech review) | After wedance | Cheap, and the finance pages build on the new routes. |
 | 14 | Finance API service for Cadamuro | After the Lambda video and lead API | Reuses the serverless and auth patterns. |

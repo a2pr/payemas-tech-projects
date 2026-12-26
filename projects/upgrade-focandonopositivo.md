@@ -7,9 +7,13 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - [x] Monthly backup automated and tested end to end (details below).
 - [x] Restore test: **skipped by decision**. The dump is checked by footer, table count and `gzip -t` instead.
 - [ ] Open: set `RETENTION=6` in `.env` (it is `2`, so Drive keeps only 2 backups) and move `BACKUP_DIR` out of the project root.
-- [ ] Open: set `NTFY_URL` (optional) so failures reach your phone.
-- [ ] Open: files backup (`wp-content`). The dump is database only.
-- [ ] Next: SEO audit, PHP upgrade plan, hosting options, host pick.
+- Failure alerts (`NTFY_URL`): moved to the "Alerting for scheduled scripts" project.
+- Files backup (`wp-content`): moved to the migration project (rank 23). Connecting to the server is costly, so it is done once, with the inventory.
+- [ ] Later: verify the first scheduled run on 2027-01-01 (log and Drive folder).
+- [x] SEO audit (2026-12-26): **59/100** overall (metadata 62, functionality 69, Lighthouse mobile perf 46). Report: `projects/fnp-seo-audit-2026-12-26.md`.
+- Moved out (Notion Todo, `docs/PRIORITY.md`), all pushed down by decision:
+  - Rank 23: "PHP upgrade and migration to GCP or AWS". One project, because PHP is upgraded on the new server rather than in place. Aim: minimal maintenance. Remaining plan items 3-5 below now belong there.
+  - Ranks 24-26, after the migration: SEO metadata fixes, security and functionality fixes, performance (Core Web Vitals).
 - Follow-up project: "Alerting for scheduled scripts" (Notion Todo, `docs/PRIORITY.md` rank 8).
 
 ## Dump validation

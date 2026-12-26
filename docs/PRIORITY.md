@@ -19,7 +19,7 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 | Rank | Project | Starts when | Why |
 |---|---|---|---|
 | 6 | Serverless Lambda | Watch the video, when time allows | Short, and prepares the lead API and the finance API. |
-| 7 | focandonopositivo upgrade (rest) | After the manual backup | ~~Monthly backup automation~~ Done 2026-12-25 (cron, Google Drive). Left: SEO, PHP upgrade plan, hosting ideas. Planning work with no deadline. |
+| 7 | focandonopositivo upgrade (rest) | After the manual backup | ~~Monthly backup automation~~ Done 2026-12-25 (cron, Google Drive). ~~SEO audit~~ Done 2026-12-26. Left: verify the first cron run on 2027-01-01. Files backup, PHP upgrade and hosting moved to rank 23. |
 | 8 | Alerting for scheduled scripts | After the monthly backup is scheduled | Small, and closes a silent gap: cron skips the backup if the machine is asleep and nothing alerts. Reusable shell helper (ntfy / heartbeat) for every later cron job. |
 | 9 | Company site | After the offer is written (rank 3) | Needs the positioning first. Base for the other company projects. |
 | 10 | Serverless lead API | After the site's contact page exists | The site's form needs it. |
@@ -35,6 +35,10 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 | 20 | Invoice and document processor | After the CLI works | Depends on the Alternative CLI. |
 | 21 | Claude Code workflow kit | After a few templates are stable | Adds visibility, not income. |
 | 22 | TypeScript repo, PHP repo, React repo, Interview knowledge | Ongoing | Continue in the background, no deadlines. |
+| 23 | focandonopositivo: PHP upgrade and migration to GCP or AWS | Later | Upgrade and move are one job: PHP is upgraded on the new server, not in place. Goal is minimal maintenance. Ranks 24-26 wait on it. |
+| 24 | focandonopositivo: SEO metadata fixes | After the migration (rank 23) | From the 2026-12-26 audit (metadata 62/100). Noindex tags, duplicate OG, titles, H1s, alt text. Pushed down by decision. |
+| 25 | focandonopositivo: security and functionality fixes | After the migration (rank 23) | Audit 69/100. Non-www redirect, duplicate andrespayema.com host, security headers, xmlrpc, re-enable updates. |
+| 26 | focandonopositivo: performance (Core Web Vitals) | After the migration (rank 23, brings HTTP/2) | Lighthouse mobile 46. Re-baseline on the new host first. |
 
 ## Order logic
 

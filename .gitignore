@@ -1,2 +1,7 @@
 .idea
 .env
+*.sql
+*.sql.gz
+*.sha256
+*.log
+*.json

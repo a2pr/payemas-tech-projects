@@ -17,7 +17,7 @@ Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
 | 3 | Hosting | Monthly | R$60–120/month | Every site we build or take over |
 | 4 | Care plan (includes hosting) | Monthly | R$350–600/month | Every client after delivery |
 | 5 | Local SEO (add-on) | One-off + monthly | R$600–1,000 setup, R$300–500/month | Clients who want to show up on Google searches and Maps |
-| 6 | Booking + WhatsApp reminders | Monthly | later | After the booking app exists (PRIORITY rank 16) |
+| 6 | Booking + WhatsApp reminders | Monthly | later | After the booking app exists (PRIORITY rank 17) |
 
 ### 1. Small-business site (new)
 For businesses that only exist on Instagram or WhatsApp and can't be found on Google.
@@ -46,7 +46,7 @@ For businesses that already have a site.
 - **Two setups:**
   - Static sites (product 1): Cloudflare Pages / Netlify or similar. Very low cost, so the price is mostly the service.
   - WordPress / PHP sites (product 2): shared hosting or a small VPS for several clients. Cost per client goes down as more clients join.
-- **Included:** SSL, monthly backups (reuse `scripts/fnp-backup.sh`), uptime alerts (the alerting project, rank 7), DNS management. The domain stays in the client's name.
+- **Included:** SSL, monthly backups (reuse `scripts/fnp-backup.sh`), uptime alerts (the alerting project, done: `projects/alerting.md`), DNS management. The domain stays in the client's name.
 - **Sold:** on its own (R$60–120/month) or included in the care plan.
 
 ### 4. Care plan
@@ -69,7 +69,7 @@ Channels to test, roughly from cheapest to most effort:
 - **Networking:** ACP (Associação Comercial do Paraná), Sebrae-PR events and courses, BNI or similar business groups in Curitiba, neighbourhood business associations.
 - **Local groups:** Facebook and WhatsApp groups for Curitiba business owners and entrepreneurs (help first, sell second).
 - **Walking around:** visit streets with many small businesses (for example Batel, Centro) with a printed one-page offer and a QR code to the sample audit.
-- **Our own visibility:** Google Business Profile for the agency, the case studies, and later the free site audit tool (rank 11) as a lead magnet.
+- **Our own visibility:** Google Business Profile for the agency, the case studies, and later the free site audit tool (rank 8) as a lead magnet.
 - **Rules:** contact businesses only with their public business details, say who we are and why we are writing, and stop if they ask (LGPD).
 
 ## Client workflow: from lead to long-term client
@@ -106,7 +106,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 - Output: one-page case studies in Portuguese, plus a sample audit report to attach to outreach.
 
 ## Missing setup (notas fiscais already covered)
-- [ ] **One-page offer** in Portuguese: problem, the products, prices or "a partir de", case study links, WhatsApp button. A public Notion page or a simple landing page; don't wait for the company site (rank 9).
+- [ ] **One-page offer** in Portuguese: problem, the products, prices or "a partir de", case study links, WhatsApp button. A public Notion page or a simple landing page; don't wait for the company site (rank 6).
 - [ ] **Sample site** for product 1: a demo site for a made-up Curitiba business, to show leads what they would get.
 - [ ] **WhatsApp Business**: business profile, catalogue with the products, quick replies, a greeting message.
 - [ ] **Google Business Profile** for the agency (a service-area business in Curitiba): free, and local clients search here.
@@ -117,7 +117,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 - [x] **Payment terms** (decided 2026-12-26): **Pix only**. One-off jobs 50% upfront and 50% on delivery; care plans and hosting paid monthly in advance.
 - [ ] **Payments setup**: Pix key in the business name (CNPJ), monthly billing reminder for care plans.
 - [ ] **Hosting setup**: pick providers (see investigation), a template for static sites, backup + alerting reused from the existing scripts.
-- [ ] **Audit checklist**: a 15-minute manual audit (PageSpeed, mobile view, SSL, Google Business Profile, broken links) that gives 3 findings per lead. The audit tool (rank 11) automates this later.
+- [ ] **Audit checklist**: a 15-minute manual audit (PageSpeed, mobile view, SSL, Google Business Profile, broken links) that gives 3 findings per lead. The audit tool (rank 8) automates this later.
 - [ ] **Outreach tracker**: Notion database with the workflow stages as statuses, plus business, type, neighbourhood, source, contact, product fit, value, date, next step.
 - [ ] **Message templates** (Portuguese): first WhatsApp/email with the 3 findings, follow-ups, a call script, the 90-day check-in.
 

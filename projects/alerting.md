@@ -1,7 +1,7 @@
-# Alerting for scheduled scripts and deploys (rank 7)
+# Alerting for scheduled scripts and deploys (closed 2026-12-27)
 
 Notion: https://app.notion.com/p/442d92dfb629810288e1c69f73ffbb43
-Status: 2026-12-27 phases 1–5 done. Left: missed-run proof after 2027-01-01, exit-code fix (open), phase 6.
+Status: **closed 2026-12-27**. The missed-run proof and the exit-code fix moved to the focandonopositivo upgrade (Notion + `docs/PRIORITY.md` rank 1). Phase 6 is still the Human's call.
 
 ## Goal
 - Every Payema Tech project reports failures to **one Discord channel** (`#alerts`), and each message names the project and the error.

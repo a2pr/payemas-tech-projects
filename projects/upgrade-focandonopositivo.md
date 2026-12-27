@@ -8,13 +8,13 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - [x] Restore test: **skipped by decision**. The dump is checked by footer, table count and `gzip -t` instead.
 - [ ] Open: set `RETENTION=6` in `.env` (it is `2`, so Drive keeps only 2 backups) and move `BACKUP_DIR` out of the project root.
 - Failure alerts: done 2026-12-27 via `scripts/lib/alert.sh` (Discord `#alerts` + healthchecks.io heartbeat). See `projects/alerting.md`.
-- Files backup (`wp-content`): moved to the migration project (rank 23). Connecting to the server is costly, so it is done once, with the inventory.
+- Files backup (`wp-content`): moved to the migration project (rank 13). Connecting to the server is costly, so it is done once, with the inventory.
 - [ ] Later: verify the first scheduled run on 2027-01-01 (log and Drive folder).
 - [x] SEO audit (2026-12-26): **59/100** overall (metadata 62, functionality 69, Lighthouse mobile perf 46). Report: `projects/fnp-seo-audit-2026-12-26.md`.
-- Moved out (Notion Todo, `docs/PRIORITY.md`), all pushed down by decision:
-  - Rank 23: "PHP upgrade and migration to GCP or AWS". One project, because PHP is upgraded on the new server rather than in place. Aim: minimal maintenance. Remaining plan items 3-5 below now belong there.
-  - Ranks 24-26, after the migration: SEO metadata fixes, security and functionality fixes, performance (Core Web Vitals).
-- Follow-up project: "Alerting for scheduled scripts" (Notion Todo, `docs/PRIORITY.md` rank 7).
+- Moved out (Notion Todo, `docs/PRIORITY.md`), moved after the 2-month window on 2026-12-27 (no time constraint, current work is enough for now):
+  - Rank 13: "PHP upgrade and migration to GCP or AWS". One project, because PHP is upgraded on the new server rather than in place. Aim: minimal maintenance. Remaining plan items 3-5 below now belong there.
+  - Ranks 14-16, after the migration: SEO metadata fixes, security and functionality fixes, performance (Core Web Vitals).
+- Follow-up project: "Alerting for scheduled scripts" (`projects/alerting.md`), done 2026-12-27. Moved back here: the healthchecks missed-run check after the 2027-01-01 run, and making unexpected errors exit 1 (the ERR trap in `scripts/lib/alert.sh`).
 
 ## Dump validation
 - `Hostgator-2026_12_25_20_03_19-dump.sql` (62 MB): **truncated**, no `Dump completed` footer, 14 of 26 tables. Discard.

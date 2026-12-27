@@ -14,6 +14,7 @@ Rank order is work order. Hours are rough estimates. Fix them as real numbers co
 | Consultancy: offer and target customer defined (step 0) | 2026-12-26 (`projects/payema-tech/consultancy-agency.md`) |
 | andrespayema.com issues 001-020 | 2026-12-26 |
 | Alerting for scheduled scripts and deploys | 2026-12-27 (`projects/alerting.md`). The missed-run check and the exit-code fix moved to rank 1 |
+| wedance.live upgrade (archive routes, new home page, SEO, tech review) | 2026-12-27 (`projects/wedance/upgrade.md`). Lighthouse on prod is 100/100/100/100 on `/`. The follow-ups are rank 20 |
 
 ## Close by 2027-02-26
 
@@ -22,8 +23,7 @@ Rank order is work order. Hours are rough estimates. Fix them as real numbers co
 | 1 | 1 (12-28) | focandonopositivo: verify first backup run | 1 h | **Date: 2027-01-01** | Verify the first cron run, the healthchecks missed-run check after it, and make unexpected errors exit 1. |
 | 2 | 5 | andrespayema.com: HSTS max-age to 31536000 (issue 010) | 5 min | **Date: around 2027-01-26** | Waits for the shorter HSTS test period to finish. |
 | 3 | 1–2 | Consultancy setup | 11 h | Nothing | Steps 1–5 of `projects/payema-tech/consultancy-agency.md`: investigation and prices, offer, audit checklist, contract and templates, WhatsApp/GBP/Pix. Clients take weeks to arrive, so this goes first. After setup, outreach takes about 2 h/week: 10 contacts and audits a week. |
-| 4 | 2 | wedance.live upgrade | 5 h | Nothing (move to the top if an event date is set) | Route moves to /archived/2026 plus a new home page. |
-| 5 | 2–3 | cadamuroxpayema upgrade (/wedding-dinner move, tech review) | 3 h | Rank 4 | The finance pages build on the new routes. |
+| 5 | 2–3 | cadamuroxpayema upgrade (/wedding-dinner move, tech review) | 3 h | Nothing (wedance is done; reuse its `/archived/<year>` convention and lint/test setup) | The finance pages build on the new routes. |
 | 6 | 3–4 | Company site | 10 h | Starts by week 3 even without clients | "After 1–2 clients" might not happen inside the window. The fnp backup and SEO audit already give it a first case study. |
 | 7 | 4–5 | Serverless lead API | 6 h | L2 video, rank 6 contact page | The site's form needs it. |
 | 8 | 5–6 | Free site audit tool | 10 h | Rank 7, about 10 manual audits (outreach gets there by about week 4) | Automates an audit already tested by hand. |
@@ -31,7 +31,7 @@ Rank order is work order. Hours are rough estimates. Fix them as real numbers co
 | 10 | 7–8 | cadamuroxpayema hidden finance pages | 5 h | Rank 9 | |
 | 11 | 8 | Claude Code workflow kit | 5 h | A few templates stable | Small, so it closes out the window. |
 
-Total: about 66 h. That leaves about 34 h of buffer for slips, client work, or pulling in rank 12+.
+Total: about 61 h left (wedance's 5 h is done). That leaves about 39 h of buffer for slips, client work, or pulling in rank 12+.
 
 ## After 2027-02-26
 
@@ -47,6 +47,7 @@ Moved past the window by decision on 2026-12-27. Pull one in early if the buffer
 | 17 | Booking and reminders app | 30 h+ | A pilot client and the MySQL revamp (L1) |
 | 18 | Small-business sales dashboard | 15 h | A data source, which a client would provide |
 | 19 | Invoice and document processor | 10 h | The Alternative CLI works (L4) |
+| 20 | wedance.live hardening (round 2) | 13 h | Nothing. `projects/wedance/hardening.md`: CI + e2e, Vue stable pin + audit, CSP/HSTS, per-page OG prerender, Bootstrap trim, Day page WebP, styling. Pull in early if the buffer allows. |
 
 ## Learning (ongoing, no deadline)
 

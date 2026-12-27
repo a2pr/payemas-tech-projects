@@ -3,6 +3,7 @@
 Notion: https://app.notion.com/p/441d92dfb62981be9745e7216fcd301f
 Repo: `~/Documents/Personal/wedance` (github.com/a2pr/wedance), Firebase project `wedance-fd9d4`
 Rank 4 in `docs/PRIORITY.md`, 5 h. Moves to the top if an event date is set.
+Status: **closed 2026-12-27**, deployed to prod. Results are at the bottom.
 
 ## Goal
 - The 2026 season (lottery `/blo`, schedule `/programacao`) lives under `/archived/2026/...`. Old links still work.
@@ -72,3 +73,25 @@ Static Vue 3 SPA (Vite, vue-router history mode, Bootstrap), built to `dist/`, s
 - No 2027 event date yet. Rank 4 stays where it is. If a date is set, it moves to the top.
 - We supply the new art and photos. Phase 2 still waits on them.
 - The archived lottery keeps its payment and PIX section as it is. It only gets the archive banner.
+
+## Results (2026-12-27)
+Live: https://wedance.live. Details: `wedance/designs/2026-12-27-tech-review.md`.
+
+Lighthouse on production:
+
+| Page | Perf | A11y | BP | SEO | Load |
+|---|---|---|---|---|---|
+| `/` phone | 100 | 100 | 100 | 100 | 1.7 s |
+| `/` desktop | 100 | 100 | 100 | 100 | 0.4 s |
+| `/archived/2026/lottery` phone | 99 | 100 | 100 | 69* | 1.3 s |
+
+\* Expected. `/archived/**` is `noindex` on purpose (`X-Robots-Tag` header plus the router's robots meta), so `is-crawlable` fails.
+
+Prod smoke test (AI, `curl`):
+- `/blo?seller=x&ticket=2` → 301 to `/archived/2026/lottery?seller=x&ticket=2`. The query survives.
+- `/programacao` → 301 to `/archived/2026/events`.
+- `/`, `/archived/2026/lottery`, `/archived/2026/events` return 200.
+- `/` has the generic Wedance title, canonical, OG title and Organization JSON-LD.
+- The WhatsApp preview of `/` is still the Human's check.
+
+Tech review: the 3 a11y fixes are done, and there are 16 vitest specs, all passing. The router spec caught a real bug: seller links on a query-only change. The open items moved to `hardening.md` (rank 20).

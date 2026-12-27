@@ -1,0 +1,83 @@
+# Consultancy setup (PRIORITY rank 3)
+
+Weeks 1–2 (2026-12-28 to 2027-01-10). Budget 11 h, then about 2 h/week of outreach until 2027-02-26.
+What the products, prices, workflow and lead channels are: `projects/consultancy-agency.md`. This file only covers order, owners and how the pieces connect.
+Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
+
+## How it connects
+
+```
+Phase 0 decisions (name, CNPJ, languages)
+   |                     \
+   v                      v
+Phase 1 investigation --> final prices --+--> Phase 2 one-page offer --+
+   (competitors, hosting,                |                             |
+    lead volume, LGPD)                   +--> Phase 3 proposal/contract|
+                                                                       v
+Phase 2 audit checklist ---> 3 findings per lead ---> Phase 3 message templates
+                                                                       |
+Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
+                                       \                               v
+                                        +--> Phase 5 tracker --> outreach (2 h/week)
+```
+
+- **Final prices** feed the offer, the proposal template and the WhatsApp catalogue. Nothing customer-facing is written with prices before Phase 1 ends.
+- **The audit checklist** is the outreach hook: every first message carries its 3 findings. Rank 8 (free site audit tool) later automates this same checklist, so keep it as a plain list of checks with pass/fail rules.
+- **Name + CNPJ** block the Pix key, the Google Business Profile, the WhatsApp profile and the contract's party block. Decide them first.
+- **The outreach tracker** (Notion database, stages from the client workflow) is where the 2 h/week goes. It is step 6 of the project file, but outreach can't start without it, so it's pulled in here.
+- **The one-page offer copy** gets reused by rank 6 (company site). That's a task on the company site's Notion page, not here.
+
+## Phase 0: decisions (week 1, 0.5 h)
+
+| Task | Owner | Why |
+|---|---|---|
+| CNPJ to use (MEI or existing) and the referral fee. Decided 2026-12-27: the name is **Payema Tech**, and the languages are **PT/EN/ES** | Human | Business and legal choices. Only you can make them. The CNPJ is a todo and blocks Phase 4 and the contract's party block. |
+
+## Phase 1: investigation and prices (week 1, 4 h)
+
+| Task | Owner | Why |
+|---|---|---|
+| Competitor prices: 5+ Curitiba agencies/freelancers (sites, Workana/99Freelas) for sites, care plans, local SEO, in a table | AI | Web research and tabulation. |
+| Hosting comparison (Cloudflare Pages, Netlify, Vercel vs Hostinger/HostGator/small VPS) and the current registro.br `.com.br` price | AI | Public pricing pages. |
+| LGPD rules for B2B cold contact and the wording for the first message | AI drafts, Human checks | AI summarises the sources. You accept the risk. |
+| Lead volume on Google Maps: count no-site or weak-site businesses for 3–4 types in 3–4 neighbourhoods, pick the best 1–2 types | Human (AI can help through the browser) | Maps is slow to scrape, and you judge what a "weak site" is faster by eye. |
+| Set final prices from the table | Human | Pricing is a business call. |
+
+CNPJ open data, networking dates, SEO directories and the sample-site stack are left out. Outreach doesn't need them yet. Do them from the outreach hours or before rank 6.
+
+## Phase 2: offer and audit checklist (week 1, 2 h)
+
+| Task | Owner | Why |
+|---|---|---|
+| 15-minute audit checklist (PageSpeed mobile, mobile view, SSL/headers, broken links, GBP state, backups) with a pass/fail rule per check and a 3-findings output | AI drafts, Human tests on 2 real sites | AI writes it from `projects/fnp-seo-audit-2026-12-26.md`. Timing it on real sites shows whether it fits in 15 minutes. |
+| One-page offer in Portuguese (public Notion page): problem, products, "a partir de" prices, WhatsApp button, the fnp numbers as proof | AI drafts, Human edits and publishes | AI writes the copy. The tone and the publishing are yours. |
+
+## Phase 3: contract and templates (week 2, 3 h)
+
+| Task | Owner | Why |
+|---|---|---|
+| Contract/scope template (PT): scope, out of scope, timeline, Pix 50/50, cancellation, data access and backups, 7-day handover, LGPD | AI drafts, Human reviews. Whether an accountant or lawyer reviews it is still open (check-in later) | AI does the drafting. Legal sign-off has to come from a person. `~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf` is a UK contract where you were the consultant, so only its IP and confidentiality clauses are worth borrowing. |
+| Proposal template, onboarding and handover checklists | AI | Already specified in the project file's workflow table. |
+| Message templates: first WhatsApp/email with 3 findings, 2 follow-ups, call script, 90-day check-in | AI drafts, Human edits | Has to sound like you. |
+
+## Phase 4: channels and payments (week 2, 2 h of work + waiting)
+
+| Task | Owner | Why |
+|---|---|---|
+| Google Business Profile for the agency (service-area business, Curitiba). Start it on day 1 of week 2 | Human | Needs your Google account and verification, which can take days. |
+| WhatsApp Business: profile, catalogue (final prices), greeting, quick replies from Phase 3 | Human (AI writes the texts) | Runs on your phone. |
+| Pix key on the CNPJ, plus a monthly billing reminder for care plans (calendar event) | Human | Bank access. |
+
+Hosting setup (step 5 in the project file) waits until the first client. Picking the provider in Phase 1 is enough until then.
+
+## Phase 5: tracker and outreach (week 2, then 2 h/week)
+
+| Task | Owner | Why |
+|---|---|---|
+| Outreach tracker database in Notion: workflow stages as statuses, plus the fields from the project file | AI (after you approve the Notion write) | Mechanical schema work. |
+| Load 30 businesses from the Phase 1 lead types | Human, or AI from your Maps list | Comes out of the lead-volume search. |
+| Weekly: 10 audits, 10 contacts, follow-ups, 5 referral partners in the first month | Human | Sending messages and talking to clients is your job. AI can pre-fill audit findings into the tracker. |
+
+## Not in this 11 h
+
+- Step 3 of the project file (focandonopositivo case study + product 1 sample site). For the first outreach, the fnp before/after numbers in the offer page are enough. Outreach can lead with product 2 (audit + fixes), which needs no sample site. The case study write-up is about 1–2 h and the sample site about 4–6 h. Do them from the buffer, or as part of rank 6.

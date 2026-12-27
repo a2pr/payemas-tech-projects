@@ -1,25 +1,23 @@
 #!/usr/bin/env bash
 # Monthly DB backup for focandonopositivo.com.br: dump -> verify -> gzip -> Google Drive (rclone) -> prune.
 # Config comes from .env in the project root (see .env.example).
-# DEBUG_MODE=1: save into the project root, skip upload/prune/alerts.
+# DEBUG_MODE=1: save into the project root, skip upload/prune/alerts/heartbeat.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ENV_FILE="${ENV_FILE:-$ROOT/.env}"
 LOG_FILE="${LOG_FILE:-$ROOT/fnp-backup.log}"
 
-log() { echo "$(date '+%F %T') $*" | tee -a "$LOG_FILE" >&2; }
-# Log + notify (ntfy, if NTFY_URL is in the env or .env; skipped in debug mode).
-alert() {
-  log "FAILED: $1"
-  [ "${DEBUG_MODE:-0}" = 1 ] || [ -z "${NTFY_URL:-}" ] || curl -s -m 10 -d "fnp-backup failed: $1" "$NTFY_URL" >/dev/null || true
-}
-die() { alert "$1"; exit 1; }
-trap 'alert "unexpected error at line $LINENO"' ERR
+# log / alert (Discord + healthchecks /fail) / die / ERR trap / hc_ok. See projects/alerting.md.
+PROJECT=focandonopositivo; JOB=fnp-backup
+source "$ROOT/scripts/lib/alert.sh"
 
 # Guard: no .env or missing credentials => log, notify and stop before touching anything.
 [ -f "$ENV_FILE" ] || die ".env not found at $ENV_FILE (copy .env.example)"
+# A DEBUG_MODE given on the command line wins over the one in .env.
+CLI_DEBUG="${DEBUG_MODE:-}"
 set -a; source "$ENV_FILE"; set +a
+DEBUG_MODE="${CLI_DEBUG:-${DEBUG_MODE:-0}}"
 missing=""
 for v in DB_HOST DB_NAME DB_USER DB_PASS; do [ -n "${!v:-}" ] || missing="$missing $v"; done
 [ "${DEBUG_MODE:-0}" = 1 ] || for v in RCLONE_REMOTE; do [ -n "${!v:-}" ] || missing="$missing $v"; done
@@ -96,3 +94,4 @@ step "pruning local (keep $RETENTION)"
 ls -1 "$OUT_DIR"/fnp-*.sql.gz | sort | head -n -"$RETENTION" | while read -r f; do rm -f "$f" "$f.sha256"; done
 log "done in $((SECONDS-START))s (drive=$([ "$DRIVE_OK" = 1 ] && echo ok || echo "FAILED, local only"))"
 [ "$DRIVE_OK" = 1 ] || exit 2
+hc_ok  # heartbeat: a missing ping means the run failed or never started

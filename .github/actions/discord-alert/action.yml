@@ -1,0 +1,35 @@
+name: Discord alert
+description: "Post a failure (project, ref, commit, failed step, job link) to Discord. Use as the last step with `if: failure()`. See projects/alerting.md."
+inputs:
+  webhook:
+    description: Discord webhook URL (pass secrets.DISCORD_WEBHOOK_URL)
+    required: true
+  project:
+    description: Name shown in brackets
+    default: ${{ github.event.repository.name }}
+  message:
+    description: What failed
+    default: deploy failed
+  token:
+    description: Token used to look up the job link (needs actions read)
+    default: ${{ github.token }}
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        URL: ${{ inputs.webhook }}
+        PROJECT: ${{ inputs.project }}
+        MESSAGE: ${{ inputs.message }}
+        GH_TOKEN: ${{ inputs.token }}
+        JOBS_API: repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}/jobs?per_page=100
+        RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        WHERE: ${{ github.ref_name }} @ ${{ github.sha }}, by ${{ github.actor }}
+      run: |
+        [ -n "$URL" ] || { echo "::warning::DISCORD_WEBHOOK_URL not set, alert skipped"; exit 0; }
+        # This job = the one running on this runner. Falls back to the run link if the lookup fails.
+        IFS=$'\t' read -r job_url step < <(gh api "$JOBS_API" --jq ".jobs[] | select(.runner_name == \"$RUNNER_NAME\")
+          | [.html_url, ([.steps[] | select(.conclusion == \"failure\") | .name] | first // \"?\")] | @tsv" 2>/dev/null) || true
+        text="$(printf '🔴 **[%s] %s** (%s)\nFailed step: %s\nJob: %s' \
+          "$PROJECT" "$MESSAGE" "$WHERE" "${step:-?}" "${job_url:-$RUN}")"
+        curl -s -m 10 --form-string "content=$text" "$URL" >/dev/null || true

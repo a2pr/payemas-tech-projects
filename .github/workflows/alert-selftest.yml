@@ -1,0 +1,18 @@
+# Manual test for .github/actions/discord-alert: fails on purpose, so #alerts should get a message.
+name: Alert self-test
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: read   # the action looks up its job link
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail on purpose
+        run: exit 1
+      - if: failure()
+        uses: ./.github/actions/discord-alert
+        with:
+          webhook: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          message: alert self-test (expected)

@@ -10,7 +10,7 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - Failure alerts: done 2026-12-27 via `scripts/lib/alert.sh` (Discord `#alerts` + healthchecks.io heartbeat). See `projects/alerting.md`.
 - Files backup (`wp-content`): moved to the migration project (rank 13). Connecting to the server is costly, so it is done once, with the inventory.
 - [ ] Later: verify the first scheduled run on 2027-01-01 (log and Drive folder).
-- [x] SEO audit (2026-12-26): **59/100** overall (metadata 62, functionality 69, Lighthouse mobile perf 46). Report: `projects/fnp-seo-audit-2026-12-26.md`.
+- [x] SEO audit (2026-12-26): **59/100** overall (metadata 62, functionality 69, Lighthouse mobile perf 46). Report: `projects/focandonopositivo/seo-audit-2026-12-26.md`.
 - Moved out (Notion Todo, `docs/PRIORITY.md`), moved after the 2-month window on 2026-12-27 (no time constraint, current work is enough for now):
   - Rank 13: "PHP upgrade and migration to GCP or AWS". One project, because PHP is upgraded on the new server rather than in place. Aim: minimal maintenance. Remaining plan items 3-5 below now belong there.
   - Ranks 14-16, after the migration: SEO metadata fixes, security and functionality fixes, performance (Core Web Vitals).

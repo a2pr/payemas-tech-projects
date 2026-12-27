@@ -134,7 +134,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 ## Plan
 1. **Investigation:** competitor prices, hosting, lead volume (about 4 h). Then set the final prices.
 2. Write the one-page offer and the audit checklist (about 2 h).
-3. Build 1 case study from focandonopositivo (its audit is already in `fnp-seo-audit-2026-12-26.md`) and the product 1 sample site.
+3. Build 1 case study from focandonopositivo (its audit is already in `projects/focandonopositivo/seo-audit-2026-12-26.md`) and the product 1 sample site.
 4. Contract, proposal, onboarding/handover checklists and message templates (about 3 h).
 5. WhatsApp Business, Google Business Profile, Pix key, hosting setup (about 2 h).
 6. Outreach tracker with the workflow stages. Add 30 Curitiba businesses, audit 10 of them, contact 10 a week. Contact 5 referral partners (accountants, photographers).

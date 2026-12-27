@@ -1,7 +1,7 @@
 # Consultancy setup (PRIORITY rank 3)
 
 Weeks 1–2 (2026-12-28 to 2027-01-10). Budget 11 h, then about 2 h/week of outreach until 2027-02-26.
-What the products, prices, workflow and lead channels are: `projects/consultancy-agency.md`. This file only covers order, owners and how the pieces connect.
+What the products, prices, workflow and lead channels are: `projects/payema-tech/consultancy-agency.md`. This file only covers order, owners and how the pieces connect.
 Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
 
 ## How it connects
@@ -49,7 +49,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 
 | Task | Owner | Why |
 |---|---|---|
-| 15-minute audit checklist (PageSpeed mobile, mobile view, SSL/headers, broken links, GBP state, backups) with a pass/fail rule per check and a 3-findings output | AI drafts, Human tests on 2 real sites | AI writes it from `projects/fnp-seo-audit-2026-12-26.md`. Timing it on real sites shows whether it fits in 15 minutes. |
+| 15-minute audit checklist (PageSpeed mobile, mobile view, SSL/headers, broken links, GBP state, backups) with a pass/fail rule per check and a 3-findings output | AI drafts, Human tests on 2 real sites | AI writes it from `projects/focandonopositivo/seo-audit-2026-12-26.md`. Timing it on real sites shows whether it fits in 15 minutes. |
 | One-page offer in Portuguese (public Notion page): problem, products, "a partir de" prices, WhatsApp button, the fnp numbers as proof | AI drafts, Human edits and publishes | AI writes the copy. The tone and the publishing are yours. |
 
 ## Phase 3: contract and templates (week 2, 3 h)

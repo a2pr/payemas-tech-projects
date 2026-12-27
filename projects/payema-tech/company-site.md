@@ -5,7 +5,7 @@ Rank: 6 in `docs/PRIORITY.md`. Weeks 3–4 (2027-01-11 to 2027-01-22). Estimate:
 Status: not started. No repo yet (checked `~/Documents` on 2026-12-27).
 
 ## Goal
-- A public site in Portuguese, English and Spanish (decided 2026-12-27) that explains the offer in `projects/consultancy-agency.md`, shows proof, and captures leads in Curitiba.
+- A public site in Portuguese, English and Spanish (decided 2026-12-27) that explains the offer in `projects/payema-tech/consultancy-agency.md`, shows proof, and captures leads in Curitiba.
 - Reuse the andrespayema.com pipeline (`~/Documents/Personal/portafoliov3`): prerendered React + Vite, Vitest suites, `Seo.tsx`, sitemap/robots, CI.
 - First case studies: the focandonopositivo backup and the SEO audit.
 - The contact page defines the lead interface that rank 7 (serverless lead API) implements.
@@ -14,8 +14,8 @@ Status: not started. No repo yet (checked `~/Documents` on 2026-12-27).
 ## How it connects
 
 ```
-  projects/consultancy-agency.md ──(offer, prices, products)──┐
-  projects/fnp-seo-audit-*.md, upgrade-focandonopositivo.md ──┤ copy
+  projects/payema-tech/consultancy-agency.md ──(offer, prices, products)──┐
+  projects/focandonopositivo/{seo-audit-*,upgrade}.md ─────────┤ copy
   projects/alerting.md ───────────(backup is watched)─────────┤
                                                               ▼
   portafoliov3 (template) ──copy once──▶  payematech repo (new)
@@ -108,7 +108,7 @@ The site validates the same rules in the browser for UX only. The API is the tru
 - Set `VITE_LEAD_API_URL` in CI and rebuild. This closes the Notion task "Connect contact form to the lead API".
 
 ## Cross-repo tasks (put on their Notion pages, not here)
-- Lead API (https://app.notion.com/p/43fd92dfb629816db62afe94e8a50c3e): "Implement `POST /leads` per the contract in `docs/company-site.md`; allow CORS for the site origin."
+- Lead API (https://app.notion.com/p/43fd92dfb629816db62afe94e8a50c3e): "Implement `POST /leads` per the contract in `projects/payema-tech/company-site.md`; allow CORS for the site origin."
 - andrespayema.com round 2 (https://app.notion.com/p/442d92dfb6298178abfec2ac5b28e796): "Link FreelanceCta to the company site."
 
 ## Open questions

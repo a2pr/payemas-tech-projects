@@ -108,4 +108,4 @@ The spreadsheet columns map onto `Transaction` in the import script. Confirm the
 
 1. **Where does the code live?** New repo (e.g. `cadamuro-finance-api`), or a second service next to the rank 7 lead API repo?
 2. **Custom domain** (`api.cadamuroxpayema.com.br`)? Optional. It needs DNS access and an ACM cert, about 1 h.
-3. Rank 7 (`docs/lead-api.md`) uses AWS Lambda + API Gateway + DynamoDB, which matches this plan.
+3. Rank 7 (`projects/payema-tech/lead-api.md`) uses AWS Lambda + API Gateway + DynamoDB, which matches this plan.

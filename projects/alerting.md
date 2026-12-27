@@ -96,7 +96,7 @@ Done when the test message is in `#alerts`, the check `fnp-backup` exists (statu
 ### Phase 5: Tracking (AI)
 - [x] Notion alerting page: tick tasks, fill Results, link this file.
 - [x] Notion "Update andrespayema.com new repo issues (round 2)" (https://app.notion.com/p/442d92dfb6298178abfec2ac5b28e796): add task "015 deploy notifications: add the discord-alert step to `ci.yml` and the `DISCORD_WEBHOOK_URL` secret", with the snippet above.
-- [x] `docs/PRIORITY.md` rank 7 and `projects/upgrade-focandonopositivo.md`: say Discord + healthchecks instead of ntfy/systemd.
+- [x] `docs/PRIORITY.md` rank 7 and `projects/focandonopositivo/upgrade.md`: say Discord + healthchecks instead of ntfy/systemd.
 
 ### Phase 6: Housekeeping (Human decision)
 - [ ] `env--not.md` holds plaintext credentials and is **not** git-ignored. Move them into `.env` or add the file to `.gitignore` before the next commit.

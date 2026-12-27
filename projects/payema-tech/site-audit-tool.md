@@ -4,8 +4,8 @@ Notion: https://app.notion.com/p/43fd92dfb62981f78b3eca743ec6cb7c
 Window: weeks 5–6 (from about 2027-01-25). Starts when rank 7 (serverless lead API) is deployed and about 10 manual audits are done (outreach gets there around week 4).
 
 ## Goal
-- A local business enters its URL on payematech.com and gets speed, SEO and mobile scores plus 3 findings in plain Portuguese. It's the lead magnet from `projects/consultancy-agency.md`.
-- It automates the 15-minute manual audit (consultancy setup step 2), which was already tested by hand on focandonopositivo (`projects/fnp-seo-audit-2026-12-26.md`) and about 10 outreach leads.
+- A local business enters its URL on payematech.com and gets speed, SEO and mobile scores plus 3 findings in plain Portuguese. It's the lead magnet from `projects/payema-tech/consultancy-agency.md`.
+- It automates the 15-minute manual audit (consultancy setup step 2), which was already tested by hand on focandonopositivo (`projects/focandonopositivo/seo-audit-2026-12-26.md`) and about 10 outreach leads.
 - **Reuse, don't build:** Google's PageSpeed Insights API v5 runs Lighthouse for us. One call gives the performance, SEO, accessibility and best-practices scores, the Core Web Vitals, and every failed audit. The only custom check is one `fetch` of the site for HTTPS and security headers.
 - **In scope:** an audit endpoint, a findings table in Portuguese, the form and report page (HTML), the lead hand-off, and a follow-up message template.
 - **Out of scope:** crawling and broken links, Google Business Profile, backups, and the multi-page audit. Those stay in the manual and paid audit (product 2), and that gap is the reason to book a call.

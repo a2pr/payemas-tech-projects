@@ -1,4 +1,4 @@
-# Manual test for .github/actions/discord-alert: fails on purpose, so #alerts should get a message.
+# Manual test for .github/actions/discord-alert: #alerts should get one 🔴 (job test) and one 🟢 (job success).
 name: Alert self-test
 on: workflow_dispatch
 permissions:
@@ -16,3 +16,15 @@ jobs:
         with:
           webhook: ${{ secrets.DISCORD_WEBHOOK_URL }}
           message: alert self-test (expected)
+  success:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Succeed
+        run: "true"
+      - if: success()
+        uses: ./.github/actions/discord-alert
+        with:
+          webhook: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          status: success
+          message: alert self-test success

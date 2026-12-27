@@ -1,7 +1,7 @@
 # Alerting for scheduled scripts and deploys (rank 7)
 
 Notion: https://app.notion.com/p/442d92dfb629810288e1c69f73ffbb43
-Status: 2026-12-27 phases 1–2 done, phase 3 code written (push + repo secret pending).
+Status: 2026-12-27 phases 1–5 done. Left: missed-run proof after 2027-01-01, exit-code fix (open), phase 6.
 
 ## Goal
 - Every Payema Tech project reports failures to **one Discord channel** (`#alerts`), and each message names the project and the error.
@@ -32,7 +32,7 @@ One channel, one webhook URL. Each source that can fail holds a copy of the URL 
 ```
 
 - **(A) A script fails.** The ERR trap or `die` calls `alert()`. It logs, posts `🔴 [focandonopositivo] fnp-backup failed` plus the error and the last log lines, and pings healthchecks `/fail`.
-- **(B) A GitHub deploy fails.** The `if: failure()` step runs the shared action. It posts `🔴 [<repo>] deploy failed (branch @ sha)` plus the failed step name and a link to the failed job.
+- **(B) A GitHub deploy fails.** The `if: failure()` step runs the shared action. It posts `🔴 [<repo>] deploy failed (branch @ sha)` plus the failed step name and a link to the failed job. Optional success step (`status: success`): `🟢 [<repo>] deployed (branch @ sha)` plus the job link.
 - **(C) A script never runs** (the laptop was asleep). healthchecks gets no success ping within period + grace and posts to `#alerts` through its Discord integration.
 - **Success**: the script calls `hc_ok`. Discord stays quiet.
 
@@ -43,8 +43,13 @@ Where the pieces live:
 
 ## Plug-in contract (for new projects)
 - **Bash/cron script:** set `PROJECT` and `JOB`, run `source <this repo>/scripts/lib/alert.sh`, and call `hc_ok` at the end. Add `DISCORD_WEBHOOK_URL` (and `HC_PING_URL` if it has a healthchecks check) to its `.env`.
-- **GitHub repo:** add this as the last step of the deploy job, then run `gh secret set DISCORD_WEBHOOK_URL -R a2pr/<repo>`:
+- **GitHub repo:** add these as the last steps of the deploy job, then run `gh secret set DISCORD_WEBHOOK_URL -R a2pr/<repo>`. Keep either step or both. The success step goes after the smoke tests, so "deployed" means the deploy was verified.
   ```yaml
+        - if: success()
+          uses: a2pr/payemas-tech-projects/.github/actions/discord-alert@main
+          with:
+            webhook: ${{ secrets.DISCORD_WEBHOOK_URL }}
+            status: success
         - if: failure()
           uses: a2pr/payemas-tech-projects/.github/actions/discord-alert@main
           with:
@@ -77,21 +82,21 @@ Done when the test message is in `#alerts`, the check `fnp-backup` exists (statu
 
 ### Phase 3: GitHub interface (AI, push needs Human approval)
 - [x] Write `.github/actions/discord-alert/action.yml` and `.github/workflows/alert-selftest.yml`. Why AI: code.
-- [ ] Commit and push to `main`. The AI does it after the Human approves, because pushing publishes to a public repo.
-- [ ] Human: `gh secret set DISCORD_WEBHOOK_URL -R a2pr/payemas-tech-projects` (pasting a secret).
+- [x] Commit and push to `main`. The AI does it after the Human approves, because pushing publishes to a public repo.
+- [x] Human: `gh secret set DISCORD_WEBHOOK_URL -R a2pr/payemas-tech-projects` (pasting a secret).
 
 ### Phase 4: Verify (AI runs, Human confirms)
-- [ ] AI: `DB_PASS=wrong scripts/fnp-backup.sh` → exit 1 and an alert.
-- [ ] AI: `RCLONE_REMOTE=nope:x scripts/fnp-backup.sh` → exit 2, an alert, no success ping.
-- [ ] AI: a normal run and a `DEBUG_MODE=1` run → no alert.
-- [ ] AI: `gh workflow run alert-selftest.yml` → the run fails on purpose and the action step runs.
-- [ ] Human: confirm each message reached `#alerts` with the project name and error, the job link opens the failed job, and healthchecks went down → up. The AI can't see Discord or healthchecks.
+- [x] AI: wrong `DB_PASS` (via a temp `ENV_FILE`, because `.env` overrides the command line) → alert sent. The exit code is **2**, not 1: under `set -e` mysqldump's own code leaks through. Open: make unexpected errors exit 1, so that 2 only means "local only".
+- [x] AI: broken `RCLONE_REMOTE` → exit 2, an alert, backup kept locally, Drive untouched. Afterwards a manual success ping reset healthchecks to "up" (a check that is already down does not re-alert).
+- [x] AI: a normal run (2026-12-27 14:20) and a `DEBUG_MODE=1` run → no alert.
+- [x] AI: `gh workflow run alert-selftest.yml` → the run fails on purpose and the action step runs.
+- [x] Human: confirm each message reached `#alerts` with the project name and error, the job link opens the failed job, and healthchecks went down → up. The AI can't see Discord or healthchecks.
 - [ ] Human: missed-run proof. The first real window is after the 2027-01-01 run. If no ping arrives, Discord should get the healthchecks alert.
 
 ### Phase 5: Tracking (AI)
-- [ ] Notion alerting page: tick tasks, fill Results, link this file.
-- [ ] Notion "Update andrespayema.com new repo issues (round 2)" (https://app.notion.com/p/442d92dfb6298178abfec2ac5b28e796): add task "015 deploy notifications: add the discord-alert step to `ci.yml` and the `DISCORD_WEBHOOK_URL` secret", with the snippet above.
-- [ ] `docs/PRIORITY.md` rank 7 and `projects/upgrade-focandonopositivo.md`: say Discord + healthchecks instead of ntfy/systemd.
+- [x] Notion alerting page: tick tasks, fill Results, link this file.
+- [x] Notion "Update andrespayema.com new repo issues (round 2)" (https://app.notion.com/p/442d92dfb6298178abfec2ac5b28e796): add task "015 deploy notifications: add the discord-alert step to `ci.yml` and the `DISCORD_WEBHOOK_URL` secret", with the snippet above.
+- [x] `docs/PRIORITY.md` rank 7 and `projects/upgrade-focandonopositivo.md`: say Discord + healthchecks instead of ntfy/systemd.
 
 ### Phase 6: Housekeeping (Human decision)
 - [ ] `env--not.md` holds plaintext credentials and is **not** git-ignored. Move them into `.env` or add the file to `.gitignore` before the next commit.
@@ -107,10 +112,13 @@ Message format, shared by both interfaces:
 - `alert "msg"`: logs it, then, unless `DEBUG_MODE=1`, posts to Discord with `curl -s -m 10 -F "content=<text>"`. The text holds the host and the last 10 log lines, cut to 1900 chars. Multipart avoids JSON escaping and jq. It also pings `$HC_PING_URL/fail` when that is set.
 - `die "msg"`: alert, then exit 1. `hc_ok`: success ping. `trap 'alert "unexpected error at line $LINENO (exit $?)"' ERR`.
 
-**`.github/actions/discord-alert/action.yml`** (composite, read the file for the code). Inputs: `webhook` (required), `project` (default: repo name), `message` (default: "deploy failed"), `token` (default: `github.token`). The message looks like this:
+**`.github/actions/discord-alert/action.yml`** (composite, read the file for the code). Inputs: `webhook` (required), `status` (`failure` by default, or `success`), `project` (default: repo name), `message` (default: "deploy failed" / "deployed"), `token` (default: `github.token`). The messages look like this:
 ```
 🔴 **[portafoliov3] deploy failed** (main @ <sha>, by a2pr)
 Failed step: Upload, back up, extract
+Job: https://github.com/a2pr/portafoliov3/actions/runs/<run>/job/<job>
+
+🟢 **[portafoliov3] deployed** (main @ <sha>, by a2pr)
 Job: https://github.com/a2pr/portafoliov3/actions/runs/<run>/job/<job>
 ```
 - The job link and the failed step come from the jobs API (`/actions/runs/<id>/attempts/<n>/jobs`). It picks the job on the current runner (`$RUNNER_NAME`), so jobs and matrix jobs that run in parallel get the right link. If the lookup fails, the message has the run link and `?` instead.

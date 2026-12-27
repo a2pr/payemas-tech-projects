@@ -1,15 +1,18 @@
 name: Discord alert
-description: "Post a failure (project, ref, commit, failed step, job link) to Discord. Use as the last step with `if: failure()`. See projects/alerting.md."
+description: "Post a deploy result (project, ref, commit, job link) to Discord. Failure: last step with `if: failure()`. Success: `if: success()` + `status: success`. See projects/alerting.md."
 inputs:
   webhook:
     description: Discord webhook URL (pass secrets.DISCORD_WEBHOOK_URL)
     required: true
+  status:
+    description: failure (default) or success
+    default: failure
   project:
     description: Name shown in brackets
     default: ${{ github.event.repository.name }}
   message:
-    description: What failed
-    default: deploy failed
+    description: "What happened (default: 'deploy failed' / 'deployed')"
+    default: ""
   token:
     description: Token used to look up the job link (needs actions read)
     default: ${{ github.token }}
@@ -19,6 +22,7 @@ runs:
     - shell: bash
       env:
         URL: ${{ inputs.webhook }}
+        STATUS: ${{ inputs.status }}
         PROJECT: ${{ inputs.project }}
         MESSAGE: ${{ inputs.message }}
         GH_TOKEN: ${{ inputs.token }}
@@ -30,6 +34,10 @@ runs:
         # This job = the one running on this runner. Falls back to the run link if the lookup fails.
         IFS=$'\t' read -r job_url step < <(gh api "$JOBS_API" --jq ".jobs[] | select(.runner_name == \"$RUNNER_NAME\")
           | [.html_url, ([.steps[] | select(.conclusion == \"failure\") | .name] | first // \"?\")] | @tsv" 2>/dev/null) || true
-        text="$(printf '🔴 **[%s] %s** (%s)\nFailed step: %s\nJob: %s' \
-          "$PROJECT" "$MESSAGE" "$WHERE" "${step:-?}" "${job_url:-$RUN}")"
+        if [ "$STATUS" = success ]; then
+          text="$(printf '🟢 **[%s] %s** (%s)\nJob: %s' "$PROJECT" "${MESSAGE:-deployed}" "$WHERE" "${job_url:-$RUN}")"
+        else
+          text="$(printf '🔴 **[%s] %s** (%s)\nFailed step: %s\nJob: %s' \
+            "$PROJECT" "${MESSAGE:-deploy failed}" "$WHERE" "${step:-?}" "${job_url:-$RUN}")"
+        fi
         curl -s -m 10 --form-string "content=$text" "$URL" >/dev/null || true

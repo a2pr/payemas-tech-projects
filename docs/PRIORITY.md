@@ -19,7 +19,7 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 | Rank | Project | Starts when | Why |
 |---|---|---|---|
 | 6 | Serverless Lambda | Watch the video, when time allows | Short, and prepares the lead API and the finance API. |
-| 7 | Alerting for scheduled scripts | Now (the monthly backup is scheduled) | Moved up 2026-12-26: the consultancy hosting and care plan products reuse it, so it is now part of what gets sold. Small, and closes a silent gap: cron skips the backup if the machine is asleep and nothing alerts. Reusable shell helper (ntfy / heartbeat) for every later cron job. |
+| 7 | Alerting for scheduled scripts and deploys | ~~Build it~~ Done 2026-12-27. Left: confirm the missed-run check after the 2027-01-01 run | Discord `#alerts` for errors, healthchecks.io for missed runs. Interfaces: `scripts/lib/alert.sh` (shell) and `.github/actions/discord-alert` (GitHub). Used by the fnp backup. Other projects adopt it from their own pages. Plan: `projects/alerting.md`. |
 | 8 | focandonopositivo upgrade (rest) | 2027-01-01 | ~~Monthly backup automation~~ Done 2026-12-25 (cron, Google Drive). ~~SEO audit~~ Done 2026-12-26. Left: verify the first cron run on 2027-01-01. Files backup, PHP upgrade and hosting moved to rank 23. |
 | 9 | Company site | After the first 1–2 consultancy clients | Unblocked (offer done), but a one-page offer covers outreach for now. Base for the other company projects. |
 | 10 | Serverless lead API | After the site's contact page exists | The site's form needs it. |
@@ -39,7 +39,7 @@ Assumes 2-3 hours available today. Ranked by dependencies, effort, then freshnes
 | 24 | focandonopositivo: SEO metadata fixes | After the migration (rank 23) | From the 2026-12-26 audit (metadata 62/100). Noindex tags, duplicate OG, titles, H1s, alt text. Pushed down by decision. |
 | 25 | focandonopositivo: security and functionality fixes | After the migration (rank 23) | Audit 69/100. Non-www redirect, duplicate andrespayema.com host, security headers, xmlrpc, re-enable updates. |
 | 26 | focandonopositivo: performance (Core Web Vitals) | After the migration (rank 23, brings HTTP/2) | Lighthouse mobile 46. Re-baseline on the new host first. |
-| 27 | andrespayema.com new repo issues (round 2) | Later | Open: 021 PT/ES translations, 022 booking link, 024 mobile performance, 015 deploy notifications. Leftovers: smoke after deploy (023, 006), submit sitemap, HSTS to 31536000 around 2027-01-26 (010), CV review (018). Pushed down by decision. |
+| 27 | andrespayema.com new repo issues (round 2) | Later | Open: 021 PT/ES translations, 022 booking link, 024 mobile performance, 015 deploy notifications (use the rank 7 GitHub action). Leftovers: smoke after deploy (023, 006), submit sitemap, HSTS to 31536000 around 2027-01-26 (010), CV review (018). Pushed down by decision. |
 
 ## Order logic
 

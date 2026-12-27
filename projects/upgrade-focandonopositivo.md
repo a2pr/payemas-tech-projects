@@ -7,7 +7,7 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - [x] Monthly backup automated and tested end to end (details below).
 - [x] Restore test: **skipped by decision**. The dump is checked by footer, table count and `gzip -t` instead.
 - [ ] Open: set `RETENTION=6` in `.env` (it is `2`, so Drive keeps only 2 backups) and move `BACKUP_DIR` out of the project root.
-- Failure alerts (`NTFY_URL`): moved to the "Alerting for scheduled scripts" project.
+- Failure alerts: done 2026-12-27 via `scripts/lib/alert.sh` (Discord `#alerts` + healthchecks.io heartbeat). See `projects/alerting.md`.
 - Files backup (`wp-content`): moved to the migration project (rank 23). Connecting to the server is costly, so it is done once, with the inventory.
 - [ ] Later: verify the first scheduled run on 2027-01-01 (log and Drive folder).
 - [x] SEO audit (2026-12-26): **59/100** overall (metadata 62, functionality 69, Lighthouse mobile perf 46). Report: `projects/fnp-seo-audit-2026-12-26.md`.
@@ -30,8 +30,8 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - Drive fallback: if the upload fails or `rclone` is missing, the backup stays in `BACKUP_DIR`, an alert is sent, remote prune is skipped and the script exits 2. The upload copies the whole local folder, so the next successful run also uploads the backlog. Exit 1 means no backup was made.
 - `DEBUG_MODE=1` saves into the project root and skips upload, prune and alerts.
 - Result of the real run: 119 s, 89 MB dump, 7.2 MB gz, 26 tables, `drive=ok`. Drive folder `fnp-backups` holds the two newest `.sql.gz` files plus `.sha256` (the checksum is optional; `gzip -t` and rclone's own check cover most of it).
-- Schedule: cron `0 12 1 * *` (12:00 on the 1st). First scheduled run: 2027-01-01. cron does **not** catch up if the machine is asleep or off, and nothing alerts. A systemd timer with `Persistent=true` would fix that.
-- Not tested yet: a cron-triggered run, and the Drive-down fallback (try a nonexistent `RCLONE_REMOTE`).
+- Schedule: cron `0 12 1 * *` (12:00 on the 1st). First scheduled run: 2027-01-01. cron does **not** catch up if the machine is asleep or off. healthchecks.io (Cron check, 1 day grace) now alerts in Discord when no success ping arrives. It detects, but does not re-run, so after an alert run the script by hand.
+- Drive-down fallback tested 2026-12-27: exit 2, alert, backup kept locally. Not tested yet: a cron-triggered run.
 
 ## Google Drive / rclone setup (what worked)
 - rclone remote name: `fpn_backup` (note the spelling), scope `drive.file`, folder `fnp-backups`. `.env`: `RCLONE_REMOTE=fpn_backup:fnp-backups`.

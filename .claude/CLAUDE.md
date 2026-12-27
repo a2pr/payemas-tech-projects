@@ -12,3 +12,11 @@ Projects are store in notion. In order to connect with notion the order will be 
 - Every plan should be created in phases if work is big enough to be divided.
 - if it connects to other projects a diagram of how they connect should be included
 - Brief description on plan at the top of plan
+## Layout
+- `docs/PRIORITY.md` - ranked work order; check it first and update it when a project closes
+- `projects/<project>/*.md` - per-project plans, kept in sync with their Notion pages
+- `scripts/` - backup and automation scripts (`fnp-backup.sh`, shared helpers in `lib/`)
+
+### Finish session
+Before finishing session run /claude-md-management:revise-claude-md so we can update this file with learning from session. 
+Session can be done after 10 prompts, request to run command at that point, after 15 prompts suggest to finish session

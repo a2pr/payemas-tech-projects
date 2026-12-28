@@ -3,7 +3,7 @@
 Notion: https://app.notion.com/p/441d92dfb6298182a621d9e3890e9711
 Repo: `~/Documents/Personal/cadamuroxpayema` (github.com/a2pr/cadamuroxpayema)
 Rank 5 in `docs/PRIORITY.md`, about 3 h, weeks 2–3. Starts after rank 4 (wedance upgrade).
-Status: planned 2026-12-27.
+Status: **closed 2026-12-28.** Deployed (commits `13bf42e`, `ed2de9a`) and verified on prod. Results and findings: repo `design/routes-upgrade-2026-12-28.md` and Notion "Results". Still for the human: real-phone + WhatsApp preview check.
 
 ## Goal
 - The 2026-09-04 invitation moves off `/` to `/wedding-dinner`. `/` gets a small new home page.

@@ -18,5 +18,6 @@ Projects are store in notion. In order to connect with notion the order will be 
 - `scripts/` - backup and automation scripts (`fnp-backup.sh`, shared helpers in `lib/`)
 
 ### Finish session
+This only applies to sessions run in this project, not other projects so far 
 Before finishing session run /claude-md-management:revise-claude-md so we can update this file with learning from session. 
 Session can be done after 10 prompts, request to run command at that point, after 15 prompts suggest to finish session

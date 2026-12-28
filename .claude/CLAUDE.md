@@ -16,6 +16,14 @@ Projects are store in notion. In order to connect with notion the order will be 
 - `docs/PRIORITY.md` - ranked work order; check it first and update it when a project closes
 - `projects/<project>/*.md` - per-project plans, kept in sync with their Notion pages
 - `scripts/` - backup and automation scripts (`fnp-backup.sh`, shared helpers in `lib/`)
+- Project repos live at `~/Documents/Personal/<repo>` (GitHub `a2pr/<repo>`); repo design notes in `design/*.md` hold results
+
+## Closing a project
+- Use `/close-project <rank or name>` (`.claude/skills/close-project/SKILL.md`): verify read-only, then update PRIORITY.md, the project file and Notion
+- Notion markdown: escape HTML-like text (`\<main>`)
+
+## Git
+- Commits/push are human-only. Don't commit or offer to; list the changed files instead
 
 ### Finish session
 This only applies to sessions run in this project, not other projects so far 

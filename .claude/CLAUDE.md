@@ -7,6 +7,8 @@ Each project will have a set of task, goals and results that we will need to ach
 
 ## Notion
 Projects are store in notion. In order to connect with notion the order will be MCP>API key> browser. If not available request for access
+- Payema Tech workspace = `notion-payema` MCP server (other workspaces use other server names)
+- Link pages with `<mention url="..."/>`, not `<mention-page>` (legacy, auto-converted with a warning)
 
 ## Plans
 - Every plan should be created in phases if work is big enough to be divided.

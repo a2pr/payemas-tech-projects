@@ -27,11 +27,12 @@ Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
 - **The outreach tracker** (Notion database, stages from the client workflow) is where the 2 h/week goes. It is step 6 of the project file, but outreach can't start without it, so it's pulled in here.
 - **The one-page offer copy** gets reused by rank 6 (company site). That's a task on the company site's Notion page, not here.
 
-## Phase 0: decisions (week 1, 0.5 h)
+## Phase 0: decisions (week 1, 0.5 h) — done 2026-12-28 except the accountant brief
 
 | Task | Owner | Why |
 |---|---|---|
-| CNPJ to use (MEI or existing) and the referral fee. Decided 2026-12-27: the name is **Payema Tech**, and the languages are **PT/EN/ES** | Human | Business and legal choices. Only you can make them. The CNPJ is a todo and blocks Phase 4 and the contract's party block. |
+| ~~CNPJ, referral fee, name, languages~~ Done 2026-12-28: the existing Simples Nacional CNPJ, 10% one-off referral fee, **Payema Tech**, PT at launch (EN/ES on demand). See Decisions in the project file | Human | Done. |
+| Send `accountant-brief.md` to the accountant and fill in the answers (effective rate, nota fiscal per product, contract review) | Human | Replaces the 30% tax assumption. |
 
 ## Phase 1: investigation and prices (week 1, 4 h)
 

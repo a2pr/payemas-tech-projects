@@ -114,7 +114,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 - [ ] **Proposal template**: findings, product(s), price, timeline, valid for 15 days.
 - [ ] **Onboarding checklist**: access, assets and texts to ask for.
 - [ ] **Handover checklist**: final checks, training video, testimonial request.
-- [x] **Payment terms** (decided 2026-12-26): **Pix only**. One-off jobs 50% upfront and 50% on delivery; care plans and hosting paid monthly in advance.
+- [x] **Payment terms** (decided 2026-12-26, updated 2026-12-28): **Pix only**. One-off jobs over R$1,000: 50% upfront, 50% on delivery. Jobs of R$1,000 or less: 70% at the start, 30% on delivery. Care plans and hosting paid monthly in advance.
 - [ ] **Payments setup**: Pix key in the business name (CNPJ), monthly billing reminder for care plans.
 - [ ] **Hosting setup**: pick providers (see investigation), a template for static sites, backup + alerting reused from the existing scripts.
 - [ ] **Audit checklist**: a 15-minute manual audit (PageSpeed, mobile view, SSL, Google Business Profile, broken links) that gives 3 findings per lead. The audit tool (rank 8) automates this later.
@@ -141,8 +141,35 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 7. First client: run the full workflow, ask for a testimonial, start the care plan.
 8. Every month, record the workflow numbers, revenue, hours and clients on the Notion page.
 
+## Decisions (grill session 2026-12-28)
+- **Company:** Payema Tech, invoiced from the existing **Simples Nacional** CNPJ (not MEI).
+- **Tax:** plan every price as **30% tax / 70% revenue** until the accountant confirms the real rate (`accountant-brief.md`).
+- **Languages:** PT only at launch. EN/ES are added when a lead asks for them.
+- **Goal:** 1 paying client in Q1 2027 (by 2027-03-31). Revenue goals get revisited later. Paid client work comes before every PRIORITY rank that isn't tied to a date.
+- **Clients:** a mix of MEIs and larger small businesses, not mostly MEIs.
+- **Entry product:** the **footprint site** (the one-page version of product 1), so the business can be found online. It comes with hosting (product 3) by default, and the care plan is offered as an upgrade. Businesses with a weak site get product 2 (audit + fixes).
+- **Referral fee:** 10% of the first project, paid once after the client's last payment. No share of recurring revenue.
+- **Contract review:** the scope depends on what the accountant offers. Their questions are in `accountant-brief.md`.
+- **Proof:** show the focandonopositivo numbers without naming the site until the owner agrees.
+
+### Segments
+| Segment | Role | Product | Notes |
+|---|---|---|---|
+| Dance studios | **Main** | Footprint site (schedule, prices, trial-class WhatsApp) | wedance.live is the proof. Start with warm intros |
+| Pilates / yoga / functional studios | **Main** | Same template as dance | |
+| Health professionals | Second, from month 2 | Site + local SEO | The template needs the council fields (CFM Res. 2.336/23: name + CRM on every page). Check the CFO/CRP rules first |
+| Lawyers | Secondary | Audit + fixes, or a new site. Cold approach + accountant referrals | OAB Prov. 205/2021: copy stays informative, no promised results. Check the rule on publishing fees |
+| Beauty and aesthetics | Inbound only | Footprint site, no care-plan push | High volume, low budget |
+| Accountants | Referral partners | — | 5 in month 1 |
+| Food | Archived | — | iFood already covers what a site would do. Revisit if a GBP-only/menu product appears |
+
+### Lead plan (outreach starts 2027-01-04)
+1. Week of 2027-01-04: warm intros through the dance network, with wedance as proof.
+2. From week 3: 10 cold WhatsApp messages a week to studios with no site or a weak one, each carrying 3 findings.
+3. From week 4: in-person visits to the 3–5 best leads.
+4. Month 1, in parallel: contact accountant partners.
+5. First batch in the tracker: 20 leads (12 dance, 5 pilates/yoga, 3 law firms). Tracker and workflow: https://app.notion.com/p/444d92dfb62981e4b80ec906bffc30b8
+
 ## Open questions
-- Agency name and the Pix/CNPJ to use?
-- Portuguese only, or Spanish/English too for foreign-owned businesses?
-- ~~Is hosting included in the care plan?~~ Proposed: yes, and hosting is also sold on its own. Confirm after the hosting investigation.
-- Referral fee for partners: percentage and for how long?
+- Contract review: accountant only, or a lawyer too? Decide after the accountant conversation.
+- Food: which product, if any, fits them?

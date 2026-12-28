@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "notion": {
+    "notion-payema": {
       "type": "http",
       "url": "https://mcp.notion.com/mcp"
     }

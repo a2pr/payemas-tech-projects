@@ -1,7 +1,7 @@
 # Finance API for Cadamuro (rank 9)
 
 Notion: [Finance API service for Cadamuro](https://app.notion.com/p/441d92dfb62981e19b14f39d3d907b93)
-Consumer: [Upgrade cadamuroxpayema.com.br](https://app.notion.com/p/441d92dfb6298182a621d9e3890e9711) (rank 10, hidden finance pages)
+Consumer: [cadamuroxpayema hidden finance pages](https://app.notion.com/p/444d92dfb629812abad0df8e02b83d13) (rank 10)
 Estimate: about 11–12 h, weeks 6–7 (was 10 h, see Decisions). Depends on L2 (Lambda video) and the rank 7 lead API stack.
 
 ## Decisions (2026-12-27)
@@ -28,7 +28,7 @@ cadamuroxpayema.com.br (Vue SPA, Firebase Hosting)                        │ re
 - **Login flow:** the page sends the shared passphrase once. The Lambda compares it with a hash stored in SSM/Secrets Manager and returns a signed token (HS256 JWT, 12 h). The page keeps it in `sessionStorage`.
 - **Data flow:** every other call sends the token. The Lambda checks it, then reads DynamoDB. CORS allows only `https://cadamuroxpayema.com.br` (plus `http://localhost:5173` in the dev stage).
 - **What comes from rank 7:** the same IaC tool, stage layout (dev/prod), CI deploy workflow, input validation approach, and alerting hook from `projects/alerting.md`. Auth is new. The lead API is a public form, so there is nothing to reuse there.
-- **What this repo owns:** the API and its contract (below). Building the pages and wiring them up is rank 10 and goes on the cadamuroxpayema Notion page.
+- **What this repo owns:** the API and its contract (below). Building the pages and wiring them up is rank 10 and goes on the rank 10 Notion page.
 
 ## API contract (what rank 10 builds against)
 

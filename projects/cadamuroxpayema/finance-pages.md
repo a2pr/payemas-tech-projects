@@ -1,6 +1,6 @@
 # cadamuroxpayema hidden finance pages (rank 10, 5 h)
 
-Notion: https://app.notion.com/p/441d92dfb6298182a621d9e3890e9711 (task "Hidden finance route" and "Finance pages that fetch from the new API" on the cadamuroxpayema upgrade page)
+Notion: [cadamuroxpayema hidden finance pages](https://app.notion.com/p/444d92dfb629812abad0df8e02b83d13)
 Repo: `/home/jarvis/Documents/Personal/cadamuroxpayema` (Vue 3 + vue-router + Bootstrap 5, Firebase Hosting, SPA rewrite `** → /index.html`)
 Depends on: rank 5 (real routes in `src/router/index.ts`, invitation moved to `/wedding-dinner`) and rank 9 (Finance API: auth, endpoints, CORS).
 Status: not started.

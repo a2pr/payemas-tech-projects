@@ -42,7 +42,7 @@ Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
 | Hosting comparison (Cloudflare Pages, Netlify, Vercel vs Hostinger/HostGator/small VPS) and the current registro.br `.com.br` price | AI | Public pricing pages. |
 | LGPD rules for B2B cold contact and the wording for the first message | AI drafts, Human checks | AI summarises the sources. You accept the risk. |
 | Lead volume on Google Maps: count no-site or weak-site businesses for 3–4 types in 3–4 neighbourhoods, pick the best 1–2 types | Human (AI can help through the browser) | Maps is slow to scrape, and you judge what a "weak site" is faster by eye. |
-| Set final prices from the table | Human | Pricing is a business call. |
+| Set final prices from the table. Partly done 2026-12-29: labour, fixed costs and every price except the care plan range (R$350–600), which waits for the competitor table. See Costs and labour in the project file | Human | Pricing is a business call. |
 
 CNPJ open data, networking dates, SEO directories and the sample-site stack are left out. Outreach doesn't need them yet. Do them from the outreach hours or before rank 6.
 

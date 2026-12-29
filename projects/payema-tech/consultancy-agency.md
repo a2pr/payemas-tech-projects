@@ -3,20 +3,20 @@
 Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
 
 ## Definition (2026-12-26)
-- **Goal:** about **R$5,700/month** (the US$1,000 target at about R$5.70 per dollar, PTAX December 2026). Plan around **R$6,000**. Prices, contracts and invoices are in BRL.
-- **Time:** 15 h/week, about 60 h/month.
+- **Goal:** **R$6,000/month after tax**, so about **R$8,570/month in revenue** (updated 2026-12-29; it started as the US$1,000 target at about R$5.70 per dollar). Prices, contracts and invoices are in BRL.
+- **Time:** 15 h/week, about 65 h/month. Move to 20 h/week (about 87 h/month) once paid client work is above 10 h/week for two weeks in a row.
 - **Scope:** Curitiba, Paraná. In-person visits are possible, which helps close deals locally.
 - **Also:** a test bed for the other projects (audit tool, booking app, lead API, alerting).
 
-## Products (draft prices, all to be checked in the investigation below)
+## Products (prices set 2026-12-29, see Costs and labour; the care plan range waits for the competitor research)
 
 | # | Product | Type | Price (BRL) | Best for |
 |---|---|---|---|---|
-| 1 | Small-business site | One-off | R$1,200–2,500 | Businesses with only Instagram or WhatsApp |
-| 2 | Site audit + fixes | One-off | R$1,500–2,500 | Businesses with a slow, broken or old site |
-| 3 | Hosting | Monthly | R$60–120/month | Every site we build or take over |
+| 1 | Small-business site | One-off | R$1,200 (one page) / R$1,800 (up to 5 pages) | Businesses with only Instagram or WhatsApp |
+| 2 | Site audit + fixes | One-off | (fix hours + 2 h) × R$100, minimum R$1,500 | Businesses with a slow, broken or old site |
+| 3 | Hosting | Monthly | from R$60/month (static), from R$100/month (PHP) | Every site we build or take over |
 | 4 | Care plan (includes hosting) | Monthly | R$350–600/month | Every client after delivery |
-| 5 | Local SEO (add-on) | One-off + monthly | R$600–1,000 setup, R$300–500/month | Clients who want to show up on Google searches and Maps |
+| 5 | Local SEO (add-on) | One-off + monthly | from R$800 setup, R$300–500/month | Clients who want to show up on Google searches and Maps |
 | 6 | Booking + WhatsApp reminders | Monthly | later | After the booking app exists (PRIORITY rank 17) |
 
 ### 1. Small-business site (new)
@@ -31,14 +31,14 @@ For businesses that only exist on Instagram or WhatsApp and can't be found on Go
   - A `.com.br` domain registered in the client's name (registro.br)
   - Lighthouse 90+ on mobile, which also becomes a case-study number
 - **Not included:** online shop, blog writing, logo/branding, photos (offered separately or by a partner).
-- **Delivery:** 1–2 weeks, about 8–15 h. Built static (fast, cheap to host, little maintenance), so it fits the hosting product.
+- **Delivery:** 1–2 weeks. One page: about 8 h, R$1,200. Up to 5 pages: about 15 h, R$1,800. Built static (fast, cheap to host, little maintenance), so it fits the hosting product.
 - **Pitch:** "Your Instagram works for people who already follow you. This makes you show up when someone in Curitiba searches Google for what you do."
 
 ### 2. Site audit + fixes
 For businesses that already have a site.
 - **Audit (the first part, also the sales tool):** speed (PageSpeed/Lighthouse mobile), SEO basics, mobile layout, SSL and security headers, broken links, Google Business Profile, backups. A report in plain Portuguese: 3–5 priorities, what each costs the business.
 - **Fixes:** an agreed scope from the report (images, caching, metadata, plugins, updates, backups), with before/after numbers.
-- **Delivery:** about 1 week, 8–15 h. The focandonopositivo work is the example.
+- **Delivery:** about 1 week, 8–15 h. Quoted from the audit: (fix hours + 2 h) × R$100, minimum R$1,500. The focandonopositivo work is the example.
 - **Leads to:** hosting + care plan, or a rebuild as product 1 if the site isn't worth fixing.
 
 ### 3. Hosting
@@ -47,11 +47,12 @@ For businesses that already have a site.
   - Static sites (product 1): Cloudflare Pages / Netlify or similar. Very low cost, so the price is mostly the service.
   - WordPress / PHP sites (product 2): shared hosting or a small VPS for several clients. Cost per client goes down as more clients join.
 - **Included:** SSL, monthly backups (reuse `scripts/fnp-backup.sh`), uptime alerts (the alerting project, done: `projects/alerting.md`), DNS management. The domain stays in the client's name.
-- **Sold:** on its own (R$60–120/month) or included in the care plan.
+- **Labour:** 30 min/month (updates, backup check, alerts). No site changes; those are billed at R$100/h or come with the care plan.
+- **Sold:** on its own (static sites from R$60/month, PHP/WordPress from R$100/month, because PHP sites share the HostGator plan) or included in the care plan.
 
 ### 4. Care plan
-- Hosting (product 3) plus: monthly updates, backup check, uptime alerts, 1–2 h of small changes (prices, hours, photos, text), a short monthly report (visits, speed, anything fixed).
-- Hours that aren't used don't carry over. Anything bigger is quoted separately.
+- Hosting (product 3) plus: monthly updates, backup check, uptime alerts, a short monthly report (visits, speed, anything fixed). At most **2 h/month** of labour: about 1.5 h of small changes (prices, hours, photos, text) and 30 min for updates, the backup check and the report.
+- Hours that aren't used don't carry over. Extra time is billed at R$100/h in 30-minute blocks. Anything bigger is quoted separately.
 - This is the recurring income: every product 1 and 2 client is offered a care plan at delivery.
 
 ### 5. Local SEO (add-on)
@@ -124,12 +125,48 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 ## Investigation (before setting final prices)
 - [ ] **Competitor prices in Curitiba:** at least 5 agencies or freelancers for small-business sites, care plans and local SEO (their sites, Workana/99Freelas, Google Maps).
 - [ ] **Hosting:** compare static hosting (Cloudflare Pages, Netlify, Vercel) and shared hosting/VPS (HostGator, Hostinger, a small VPS) on cost, Brazil latency, backups and effort. Check the current registro.br price for `.com.br`.
+  - Draft for client apps (Firebase + Laravel on HostGator Baby, Stage 2 after 10 clients): `infrastructure-proposal.pdf`. Fixed costs and labour: see Costs and labour.
 - [ ] **Lead volume:** count, on Google Maps, businesses per type and neighbourhood with no site or a weak site, and pick the 1–2 types with the most.
 - [ ] **CNPJ open data:** how to download and filter new companies by Curitiba + CNAE, and how often it is updated.
 - [ ] **Networking:** dates and costs for ACP, Sebrae-PR and BNI events in Curitiba (Q1 2027).
 - [ ] **LGPD for B2B outreach:** what is allowed for cold contact with business data, and what to put in the first message.
 - [ ] **SEO add-on:** which Brazilian directories matter for local businesses, and which tool to use for tracking rankings (free options first).
 - [ ] **Sample site stack:** the fastest way to build product 1 sites again and again (static template, maybe Astro or plain HTML/CSS).
+
+## Costs and labour (grill session 2026-12-29)
+### Fixed costs for 2027 (at R$5.70/USD)
+| Item | Renews | Cost | Per month |
+|---|---|---|---|
+| HostGator Baby plan | 2027-05-02 | US$203.88 (R$1,162) | R$97 |
+| Domain 1 | 2027-05-02 | US$22.99 (R$131) | R$11 |
+| Domain 2 | 2027-06-24 | R$65 | R$5 |
+| Domain 3 | 2027-08-04 | R$340.27 | R$28 |
+| **Total** | | **R$1,698** | **R$142** |
+
+- Domain 4 (R$65) renews 2028-08-03, so it isn't counted in 2027.
+- May 2 is R$1,293 at once (76% of the year). Set aside about R$325/month from January to April.
+- Only the Baby plan is shared by clients (PHP hosting). The domains are company overhead; client domains are in the client's name and the client pays registro.br directly.
+- Domain 3 is expensive at R$340: check a registrar transfer before August.
+
+### Labour
+- **Floor:** R$68.75/h before tax (about R$48/h after the 30%). Used only to check that a price covers the work; clients never see an hourly rate.
+- **Goal pace:** R$8,570/month in revenue needs about R$99 per hour worked at 20 h/week (R$132 at 15 h/week). Billing every hour at the floor tops out at about R$5,980 before tax, so most hours have to go to packages.
+- **Non-coding work:** 2 h is added to each one-off package (products 1, 2 and the Local SEO setup) for the sales call, proposal, onboarding and the two Pix payments. Monthly plans get none.
+- **Internal rate:** R$100/h for extra hours and audit fixes. Extra hours are billed in 30-minute blocks (R$50 minimum).
+- **Check:** write down the real hours on the first 2–3 clients and adjust the hours below.
+
+| Product | Hours | Floor | Price | Per hour worked |
+|---|---|---|---|---|
+| 1. Site, one page | 8 h + 2 h | R$688 | R$1,200 | R$120 |
+| 1. Site, up to 5 pages | 15 h + 2 h | R$1,169 | R$1,800 | R$106 |
+| 2. Audit + fixes | fix hours + 2 h | hours × R$68.75 | hours × R$100, minimum R$1,500 | R$100 |
+| 3. Hosting, static | 30 min | R$34 | from R$60 | — |
+| 3. Hosting, PHP | 30 min + Baby plan share | R$62 at 5 clients, R$173 at 1 | from R$100 | covers costs from 3 clients |
+| 4. Care plan | at most 2 h | about R$165 | R$350–600 | R$175+ |
+| 5. Local SEO setup | 6 h + 2 h | R$550 | from R$800 | R$100 |
+| 5. Local SEO monthly | about 2 h | R$138 | R$300–500 | R$150+ |
+
+Example at 20 h/week: 10 care plans at R$350 (20 h) plus 3 sites a month averaging R$1,800 (about 40 h) bring in R$8,900 using 60 of 87 hours. Getting to 10 care plans is the hard part, not the pricing.
 
 ## Plan
 1. **Investigation:** competitor prices, hosting, lead volume (about 4 h). Then set the final prices.

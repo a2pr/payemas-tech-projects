@@ -19,6 +19,10 @@ Projects are store in notion. In order to connect with notion the order will be 
 - `projects/<project>/*.md` - per-project plans, kept in sync with their Notion pages
 - `scripts/` - backup and automation scripts (`fnp-backup.sh`, shared helpers in `lib/`)
 - Project repos live at `~/Documents/Personal/<repo>` (GitHub `a2pr/<repo>`); repo design notes in `design/*.md` hold results
+- PDFs in `projects/`: extract with `pdftotext -layout <file> -` (Read returns no text for them)
+
+## Money
+- Rates and prices are gross: the 30% tax (until the accountant confirms) comes out of them, never added on top
 
 ## Closing a project
 - Use `/close-project <rank or name>` (`.claude/skills/close-project/SKILL.md`): verify read-only, then update PRIORITY.md, the project file and Notion

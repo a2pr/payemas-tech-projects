@@ -38,11 +38,11 @@ Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
 
 | Task | Owner | Why |
 |---|---|---|
-| Competitor prices: 5+ Curitiba agencies/freelancers (sites, Workana/99Freelas) for sites, care plans, local SEO, in a table | AI | Web research and tabulation. |
+| ~~Competitor prices: 5+ Curitiba agencies/freelancers (sites, Workana/99Freelas) for sites, care plans, local SEO, in a table~~ Done 2026-12-29: Curitiba + São Paulo + California in `competitor-prices-2026-12-29.md` | AI | Web research and tabulation. |
 | Hosting comparison (Cloudflare Pages, Netlify, Vercel vs Hostinger/HostGator/small VPS) and the current registro.br `.com.br` price | AI | Public pricing pages. |
 | LGPD rules for B2B cold contact and the wording for the first message | AI drafts, Human checks | AI summarises the sources. You accept the risk. |
 | Lead volume on Google Maps: count no-site or weak-site businesses for 3–4 types in 3–4 neighbourhoods, pick the best 1–2 types | Human (AI can help through the browser) | Maps is slow to scrape, and you judge what a "weak site" is faster by eye. |
-| Set final prices from the table. Partly done 2026-12-29: labour, fixed costs and every price except the care plan range (R$350–600), which waits for the competitor table. See Costs and labour in the project file | Human | Pricing is a business call. |
+| ~~Set final prices from the table~~ Done 2026-12-29: care plan R$450, half-price site setup with a 6-month care plan, minimum terms, 12-for-11 prepay, SEO técnico Básico R$500 / Completo R$800, monthly local SEO dropped. See Products in the project file | Human | Pricing is a business call. |
 
 CNPJ open data, networking dates, SEO directories and the sample-site stack are left out. Outreach doesn't need them yet. Do them from the outreach hours or before rank 6.
 
@@ -57,9 +57,12 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 
 | Task | Owner | Why |
 |---|---|---|
-| Contract/scope template (PT): scope, out of scope, timeline, Pix 50/50, cancellation, data access and backups, 7-day handover, LGPD | AI drafts, Human reviews. Whether an accountant or lawyer reviews it is still open (check-in later) | AI does the drafting. Legal sign-off has to come from a person. `~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf` is a UK contract where you were the consultant, so only its IP and confidentiality clauses are worth borrowing. |
+| Contract/scope template (PT): scope, out of scope, timeline, Pix 50/50, cancellation (incl. the rest of the site price due if a half-price setup client leaves before 6 months; 3/6-month minimum terms), 2 rounds of changes, material deadline (7 days, reminders 7/14/21, close at day 30), source code delivery, access check before payment with the 60% refund on failed recovery, data access and backups, 7-day handover, LGPD | AI drafts, Human reviews. Whether an accountant or lawyer reviews it is still open (check-in later) | AI does the drafting. Legal sign-off has to come from a person. `~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf` is a UK contract where you were the consultant, so only its IP and confidentiality clauses are worth borrowing. |
 | Proposal template, onboarding and handover checklists | AI | Already specified in the project file's workflow table. |
 | Message templates: first WhatsApp/email with 3 findings, 2 follow-ups, call script, 90-day check-in | AI drafts, Human edits | Has to sound like you. |
+| Onboarding form (Google Forms or Notion): LGPD notice + consent, sections by product, no passwords. See Client terms in the project file | AI drafts, Human reviews | One standard list of what we need per product. |
+| Privacy policy + cookie notice template (PT) for client sites | AI drafts, lawyer/accountant if available | Every product 1 site gets it; product 2 adds it if missing. |
+| Google Business Profile verification guide (PDF + video) | Human records the video while setting up the agency profile (Phase 4), AI writes the PDF | Product 5 clients do the verification step themselves. |
 
 ## Phase 4: channels and payments (week 2, 2 h of work + waiting)
 

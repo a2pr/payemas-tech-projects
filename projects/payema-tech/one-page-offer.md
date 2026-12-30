@@ -131,4 +131,4 @@ Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacid
 9. Payment split for the half-price setup: 70/30, as written.
 
 ## Open questions for Andres
-1. **WhatsApp business number** (deferred, still looking): needed for `<link wa>` here, in `whatsapp-business.md` and in `message-templates.md`. Publishing waits for it.
+1. **WhatsApp business number** (deferred, still looking): needed for `<link wa>` here, in `whatsapp-business.md` and in `message-templates.md`. Publishing waits for it. The WhatsApp profile categories are picked on the phone once it exists (`whatsapp-business.md` Q2).

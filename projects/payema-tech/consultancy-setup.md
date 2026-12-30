@@ -39,7 +39,7 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 - [ ] **WhatsApp business number** (Human, still looking): a dedicated number for the WhatsApp Business app, the `<link wa>` in the offer and templates. Blocks the offer page
 - [ ] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-30: 99/100/100/100 mobile
 - [ ] **Publish the one-page offer as a public Notion page** (Human, AI can create it): once the number exists, paste the copy without the `[brackets]`
-- [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices
+- [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section); categories and the site link wait for the WhatsApp number
 - [ ] Answer the "Open questions for Andres" at the bottom of each file
 
 ### LGPD before cold outreach (before week 3, 2027-01-18)

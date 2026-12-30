@@ -18,6 +18,7 @@ Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
 | 4 | Care plan (includes hosting) | Monthly | R$450/month, 3-month minimum | Every client after delivery |
 | 5 | SEO técnico local (add-on) | One-off | Básico R$500 / Completo R$800 | Clients who want to show up on Google searches and Maps |
 | 6 | Booking + WhatsApp reminders | Monthly | later | After the booking app exists (PRIORITY rank 17) |
+| 7 | Event page (tickets by Pix, WhatsApp receipt, schedule) | One-off per event | to decide (draft R$600–900) | Studios with a festival, show, workshop or raffle. Plan: `event-sites.md` (PRIORITY rank 21) |
 
 ### 1. Small-business site (new)
 For businesses that only exist on Instagram or WhatsApp and can't be found on Google.

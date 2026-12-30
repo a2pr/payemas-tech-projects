@@ -16,6 +16,7 @@ Projects are store in notion. In order to connect with notion the order will be 
 - if it connects to other projects a diagram of how they connect should be included
 - Brief description on plan at the top of plan
 - Subagents that draft material write new dated files only; the main session edits the plan files and Notion
+- Grill decisions: write to files only after the user confirms the summary; record them in the file's "Decided" section and strike the answered open questions in every file that asks the same thing
 ## Layout
 - `docs/PRIORITY.md` - ranked work order; check it first and update it when a project closes
 - `projects/<project>/*.md` - per-project plans, kept in sync with their Notion pages
@@ -27,6 +28,7 @@ Projects are store in notion. In order to connect with notion the order will be 
 ## Consultancy outreach
 - `/audit-pass` (start of week): AI audits 4 tracker leads with a site, marks 4 without; results in the Outreach tracker's Audit field + Check-in view. Rules: `projects/payema-tech/audit-checklist.md`
 - PageSpeed API needs `PSI_KEY`: the keyless quota is usually exhausted ("Quota exceeded")
+- Domain free? `curl -s -o /dev/null -w '%{http_code}' https://rdap.registro.br/domain/<name>.com.br` (`.com`: rdap.verisign.com/com/v1/domain/<name>); 404 = unregistered
 
 ## Money
 - Rates and prices are gross: the 30% tax (until the accountant confirms) comes out of them, never added on top

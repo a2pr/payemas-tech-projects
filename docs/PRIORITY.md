@@ -48,6 +48,7 @@ Moved past the window by decision on 2026-12-27. Pull one in early if the buffer
 | 18 | Small-business sales dashboard | 15 h | A data source, which a client would provide |
 | 19 | Invoice and document processor | 10 h | The Alternative CLI works (L4) |
 | 20 | wedance.live hardening (round 2) | 13 h | Nothing. `projects/wedance/hardening.md`: CI + e2e, Vue stable pin + audit, CSP/HSTS, per-page OG prerender, Bootstrap trim, Day page WebP, styling. Pull in early if the buffer allows. |
+| 21 | Event sites for studios (product 7) | 8 h template, then about 3 h per event | A studio asks for one, or the buffer allows. `projects/payema-tech/event-sites.md`: template from the wedance raffle (tickets, Pix, WhatsApp receipt, schedule). Added 2026-12-30. |
 
 ## Learning (ongoing, no deadline)
 

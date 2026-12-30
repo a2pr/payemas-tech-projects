@@ -132,9 +132,9 @@ flowchart TD
 
 | Stage | What happens | Exit when | Time |
 |---|---|---|---|
-| 1. Lead | Business found and added to the tracker (source, type, neighbourhood, contact, which product fits) | Quick audit done | — |
+| 1. Lead | Business found and added to the tracker (source, type, neighbourhood, contact, which product fits). Contact = a channel the business published (Maps, its site, Instagram business bio), never CNPJ open data. No sensitive data | Quick audit done | — |
 | 2. Qualified | 15-minute audit: 3 findings, product fit, price estimate | First message sent | 15 min |
-| 3. Contacted | First message (WhatsApp/email/in person) with the 3 findings. Follow-up after 3–4 days, then one last one after a week | Reply, or 3 tries with no reply → Nurture | 1–2 weeks |
+| 3. Contacted | Cold lead: WhatsApp asking permission first (template A3), findings after a yes. Warm/referred: first message with the 3 findings. Every message says who we are and where we got the contact, and ends with the opt-out line. Follow-up after 3–4 days, then one last one after a week. "Parar" → confirm once, status "Não contatar" the same day | Reply, or 3 tries with no reply → Nurture | 1–2 weeks |
 | 4. Conversation | Call or visit (15–30 min): their goals, budget, who decides, access to the current site/domain/Instagram | They want a proposal | 1 call |
 | 5. Proposal | Proposal within 48 h: findings, product(s), price, timeline, valid for 15 days. Follow-up on day 3 and day 10 | Accepted → Won. Rejected or expired → Lost (write down why) | ≤15 days |
 | 6. Won | Contract signed, 50% Pix paid, nota fiscal issued | Payment received | 1–3 days |
@@ -144,7 +144,8 @@ flowchart TD
 | 10. Recurring client | Hosting / care plan starts. Monthly: Pix billing at the start of the month, updates, backup check, a short report | Ongoing | monthly |
 | 11. Review and grow | Every 3 months: review the numbers, suggest the next step (SEO add-on, booking, new pages). Ask for a referral | Upsell, referral, or keep as is | quarterly |
 
-- **Nurture:** leads with no reply and lost proposals get a check-in after 90 days with something new (a new finding, a case study).
+- **Nurture:** leads with no reply and lost proposals get a check-in after 90 days with something new (a new finding, a case study). Unanswered leads are deleted after the retention period (6 months, decided 2026-12-30).
+- **Não contatar:** anyone who opts out. Keep only business name, channel and date so they are never contacted again.
 - **Leaving:** a client who leaves gets their files, domain and access handed over within 7 days (it's in the contract). It keeps the reputation clean and makes it easy for them to come back.
 - **Numbers to track every month:** leads added, contacted, reply rate, proposals sent, won rate, revenue (one-off and monthly), hours, active care plans.
 
@@ -170,7 +171,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 - [ ] **Onboarding checklist**: access, assets and texts to ask for.
 - [ ] **Handover checklist**: final checks, training video, testimonial request.
 - [x] **Payment terms** (decided 2026-12-26, updated 2026-12-28): **Pix only**. One-off jobs over R$1,000: 50% upfront, 50% on delivery. Jobs of R$1,000 or less: 70% at the start, 30% on delivery. Care plans and hosting paid monthly in advance. Minimum terms (2026-12-29): care plan 3 months, 6 months with the half-price site setup, hosting none. Annual prepay: 12 for 11.
-- [ ] **Payments setup**: Pix key in the business name (CNPJ), monthly billing reminder for care plans.
+- [ ] **Payments setup**: ~~Pix key in the business name (CNPJ)~~ Done 2026-12-30: Pix key is the CNPJ **39.890.150/0001-53** (`39890150000153`). Still open: monthly billing reminder for care plans.
 - [ ] **Hosting setup**: pick providers (see investigation), a template for static sites, backup + alerting reused from the existing scripts.
 - [ ] **Audit checklist**: a 15-minute manual audit (PageSpeed, mobile view, SSL, Google Business Profile, broken links) that gives 3 findings per lead. The audit tool (rank 8) automates this later.
 - [ ] **Outreach tracker**: Notion database with the workflow stages as statuses, plus business, type, neighbourhood, source, contact, product fit, value, date, next step.
@@ -228,12 +229,12 @@ Example at 20 h/week: 10 care plans at R$450 (20 h) plus 3 sites a month averagi
 3. Build 1 case study from focandonopositivo (its audit is already in `projects/focandonopositivo/seo-audit-2026-12-26.md`) and the product 1 sample site.
 4. Contract, proposal, onboarding/handover checklists and message templates (about 3 h).
 5. WhatsApp Business, Google Business Profile, Pix key, hosting setup (about 2 h).
-6. Outreach tracker with the workflow stages. Add 30 Curitiba businesses, audit 10 of them, contact 10 a week. Contact 5 referral partners (accountants, photographers).
+6. Outreach tracker with the workflow stages. Add 30 Curitiba businesses, audit and contact 8 a week (4 with a site, 4 without; cut from 10 on 2026-12-30). Contact 5 referral partners (accountants, photographers).
 7. First client: run the full workflow, ask for a testimonial, start the care plan.
 8. Every month, record the workflow numbers, revenue, hours and clients on the Notion page.
 
 ## Decisions (grill session 2026-12-28)
-- **Company:** Payema Tech, invoiced from the existing **Simples Nacional** CNPJ (not MEI).
+- **Company:** Payema Tech, invoiced from the existing **Simples Nacional** CNPJ 39.890.150/0001-53 (not MEI). The CNPJ is also the Pix key.
 - **Tax:** plan every price as **30% tax / 70% revenue** until the accountant confirms the real rate (`accountant-brief.md`).
 - **Languages:** PT only at launch. EN/ES are added when a lead asks for them.
 - **Goal:** 1 paying client in Q1 2027 (by 2027-03-31). Revenue goals get revisited later. Paid client work comes before every PRIORITY rank that isn't tied to a date.
@@ -256,7 +257,7 @@ Example at 20 h/week: 10 care plans at R$450 (20 h) plus 3 sites a month averagi
 
 ### Lead plan (outreach starts 2027-01-04)
 1. Week of 2027-01-04: warm intros through the dance network, with wedance as proof.
-2. From week 3: 10 cold WhatsApp messages a week to studios with no site or a weak one, each carrying 3 findings.
+2. From week 3: 10 cold WhatsApp messages a week to studios with no site or a weak one, asking permission first (template A3), the 3 findings after a yes. Only after the "LGPD before cold outreach" to-dos in `consultancy-setup.md` are done.
 3. From week 4: in-person visits to the 3–5 best leads.
 4. Month 1, in parallel: contact accountant partners.
 5. First batch in the tracker: 20 leads (12 dance, 5 pilates/yoga, 3 law firms). Tracker and workflow: https://app.notion.com/p/444d92dfb62981e4b80ec906bffc30b8

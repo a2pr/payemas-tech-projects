@@ -94,6 +94,7 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | Task | Owner | Why |
 |---|---|---|
 | Contato: WhatsApp button, email, hours/area; form behind `VITE_LEAD_API_URL` with the fields above, client-side validation, honeypot, LGPD checkbox, privacy note | AI | Spec is fixed above. |
+| `/privacidade`: Payema Tech privacy notice (outreach + site form): who we are, data kept, legítimo interesse, 6-month retention, opt-out and data-request email. Text from the consultancy LGPD to-do (`consultancy-setup.md`) | AI | Cold outreach emails link here (`lgpd-cold-outreach.md`, decided 2026-12-30). |
 | Tests: form hidden when the env var is unset; payload shape matches the contract; error → WhatsApp fallback shown | AI | One check that fails if the contract drifts. |
 
 ### Phase 5: deploy (1.5 h)

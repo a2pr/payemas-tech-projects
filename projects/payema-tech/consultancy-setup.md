@@ -27,6 +27,27 @@ Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
 - **The outreach tracker** (Notion database, stages from the client workflow) is where the 2 h/week goes. It is step 6 of the project file, but outreach can't start without it, so it's pulled in here.
 - **The one-page offer copy** gets reused by rank 6 (company site). That's a task on the company site's Notion page, not here.
 
+## Pre-outreach review (before 2027-01-04)
+
+The AI drafted these on 2026-12-30. Check each one before the first message goes out.
+
+- [ ] **PageSpeed API key**: Google Cloud console → enable "PageSpeed Insights API" → create an API key, then save it as `PSI_KEY` (e.g. in `~/.bashrc`). It's free (25,000 queries/day) and the AI audit pass needs it
+- [ ] **Audit checklist** (`audit-checklist.md`): now split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Create a free PageSpeed API key (`PSI_KEY`) for the AI pass. Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
+- [ ] **LGPD cold outreach** (`lgpd-cold-outreach.md`): read the WhatsApp policy section first (a cold first WhatsApp message breaks Meta's policy as written, so the number could be restricted), open the cited sources, decide whether you accept the risk, approve the opt-out line
+- [ ] **Message templates** (`message-templates.md`): pick option A (ask permission first) or B (findings in the first message), rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
+- [ ] **One-page offer** (`one-page-offer.md`): check prices against the project file, fill in the proof numbers and WhatsApp link, publish as a public Notion page
+- [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices
+- [ ] Answer the "Open questions for Andres" at the bottom of each file
+
+### LGPD before cold outreach (before week 3, 2027-01-18)
+- [ ] Balancing test, 1 page, simplified ANPD Annex II model (AI drafts, Human approves)
+- [ ] Simplified record of processing, art. 37 (AI drafts, Human approves)
+- [ ] Privacy notice text (AI drafts, Human approves). It is published on the company site (rank 6, `company-site.md`). Until then, cold outreach is WhatsApp only (A3 needs no link); emails wait for the page
+- [ ] Data-request channel: pick the agency email (Human)
+- [ ] "Não contatar" status in the Outreach tracker (AI)
+- [x] Retention period: 6 months for unanswered leads (decided 2026-12-30)
+- [ ] Deferred (end of the line, doesn't block outreach): accountant confirms the CNPJ is under the LC 123/2006 limit (small-agent rules); lawyer review of `lgpd-cold-outreach.md` (Human)
+
 ## Phase 0: decisions (week 1, 0.5 h) — done 2026-12-28 except the accountant brief
 
 | Task | Owner | Why |
@@ -70,7 +91,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 |---|---|---|
 | Google Business Profile for the agency (service-area business, Curitiba). Start it on day 1 of week 2 | Human | Needs your Google account and verification, which can take days. |
 | WhatsApp Business: profile, catalogue (final prices), greeting, quick replies from Phase 3 | Human (AI writes the texts) | Runs on your phone. |
-| Pix key on the CNPJ, plus a monthly billing reminder for care plans (calendar event) | Human | Bank access. |
+| ~~Pix key on the CNPJ~~ Done 2026-12-30: `39890150000153` (39.890.150/0001-53). Monthly billing reminder for care plans (calendar event) still open | Human | Bank access. |
 
 Hosting setup (step 5 in the project file) waits until the first client. Picking the provider in Phase 1 is enough until then.
 
@@ -80,7 +101,7 @@ Hosting setup (step 5 in the project file) waits until the first client. Picking
 |---|---|---|
 | Outreach tracker database in Notion: workflow stages as statuses, plus the fields from the project file | AI (after you approve the Notion write) | Mechanical schema work. |
 | Load 30 businesses from the Phase 1 lead types | Human, or AI from your Maps list | Comes out of the lead-volume search. |
-| Weekly: 10 audits, 10 contacts, follow-ups, 5 referral partners in the first month | Human | Sending messages and talking to clients is your job. AI can pre-fill audit findings into the tracker. |
+| Weekly: 8 leads (4 AI audits via `/audit-pass` + 4 no-site), 8 contacts, follow-ups, 5 referral partners in the first month | Human | Sending messages and talking to clients is your job. AI can pre-fill audit findings into the tracker. |
 
 ## Not in this 11 h
 

@@ -33,8 +33,8 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 
 - [ ] **PageSpeed API key**: Google Cloud console → enable "PageSpeed Insights API" → create an API key, then save it as `PSI_KEY` (e.g. in `~/.bashrc`). It's free (25,000 queries/day) and the AI audit pass needs it
 - [ ] **Audit checklist** (`audit-checklist.md`): now split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Create a free PageSpeed API key (`PSI_KEY`) for the AI pass. Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
-- [ ] **LGPD cold outreach** (`lgpd-cold-outreach.md`): read the WhatsApp policy section first (a cold first WhatsApp message breaks Meta's policy as written, so the number could be restricted), open the cited sources, decide whether you accept the risk, approve the opt-out line
-- [ ] **Message templates** (`message-templates.md`): pick option A (ask permission first) or B (findings in the first message), rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
+- [x] **LGPD cold outreach** (`lgpd-cold-outreach.md`): risk accepted, opt-out line approved, rules in the workflow (2026-12-30)
+- [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
 - [ ] **One-page offer** (`one-page-offer.md`): check prices against the project file, fill in the proof numbers and WhatsApp link, publish as a public Notion page
 - [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices
 - [ ] Answer the "Open questions for Andres" at the bottom of each file
@@ -43,7 +43,7 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 - [ ] Balancing test, 1 page, simplified ANPD Annex II model (AI drafts, Human approves)
 - [ ] Simplified record of processing, art. 37 (AI drafts, Human approves)
 - [ ] Privacy notice text (AI drafts, Human approves). It is published on the company site (rank 6, `company-site.md`). Until then, cold outreach is WhatsApp only (A3 needs no link); emails wait for the page
-- [ ] Data-request channel: pick the agency email (Human)
+- [x] Data-request channel: a2payema.work@gmail.com until `/privacidade` is live, then contato@payematech.com.br (decided 2026-12-30; domain and Zoho to-dos in `company-site.md`)
 - [ ] "Não contatar" status in the Outreach tracker (AI)
 - [x] Retention period: 6 months for unanswered leads (decided 2026-12-30)
 - [ ] Deferred (end of the line, doesn't block outreach): accountant confirms the CNPJ is under the LC 123/2006 limit (small-agent rules); lawyer review of `lgpd-cold-outreach.md` (Human)

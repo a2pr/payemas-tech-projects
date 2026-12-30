@@ -196,7 +196,8 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 | Domain 1 | 2027-05-02 | US$22.99 (R$131) | R$11 |
 | Domain 2 | 2027-06-24 | R$65 | R$5 |
 | Domain 3 | 2027-08-04 | R$340.27 | R$28 |
-| **Total** | | **R$1,698** | **R$142** |
+| payematech.com.br (registro.br, added 2026-12-30) | on registration | R$40 | R$3 |
+| **Total** | | **R$1,738** | **R$145** |
 
 - Domain 4 (R$65) renews 2028-08-03, so it isn't counted in 2027.
 - May 2 is R$1,293 at once (76% of the year). Set aside about R$325/month from January to April.

@@ -63,7 +63,11 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | Task | Owner | Why |
 |---|---|---|
 | Final prices, agency name, offer text (rank 3 steps 1–2) | Human | Business decisions. The site only publishes them. |
-| Pick the host (rank 3 hosting investigation) and register the domain | Human | Payment and registrar account. `payematech.com` vs a `.com.br` is open (see questions). |
+| Pick the host (rank 3 hosting investigation) | Human | Payment and account. |
+| Register `payematech.com.br` at registro.br (R$40/year, CNPJ), DNS on registro.br's free DNS (Modo Avançado, up to 40 records). `payematech.com` at Stage 2 or later. Both were free on 2026-12-30 (RDAP 404) | Human | Decided 2026-12-30. registro.br over GoDaddy: GoDaddy renews `.com.br` at about US$30/year. Blocks the agency email, `/privacidade` and E1. |
+| Check Zoho Mail Forever Free (signup from Brazil, app), then create `contato@payematech.com.br`. Fallback: HostGator Baby email if it accepts the domain | Human | Free: 5 users, 1 domain, web/app only (no IMAP). Agency email for E1, the WhatsApp profile, the offer page and data requests. |
+| DNS records for Zoho: MX, SPF, DKIM, DMARC | AI writes, Human enters | Cold emails from a new domain land in spam without them. |
+| Switch the email on the WhatsApp profile and the offer page from a2payema.work@gmail.com to contato@payematech.com.br when `/privacidade` is live | Human | Gmail is the interim address (decided 2026-12-30). |
 | Ask the focandonopositivo owner for permission to show the site, plus a short quote | Human | Consultancy proof checklist requires it, and it is a relationship. |
 
 ### Phase 1: repo from the template (1.5 h)
@@ -113,7 +117,6 @@ The site validates the same rules in the browser for UX only. The API is the tru
 - andrespayema.com round 2 (https://app.notion.com/p/442d92dfb6298178abfec2ac5b28e796): "Link FreelanceCta to the company site."
 
 ## Open questions
-- Domain: the name is **Payema Tech** (decided 2026-12-27), and you're still looking. Recommendation: `payematech.com.br` as the main domain (local clients trust `.com.br`), plus `payematech.com` redirecting to it. Skip `payemastech.com`: the extra "s" doesn't match the brand and gets misspelled. On 2026-12-27, none of the four had DNS records, so they're probably free. Confirm on registro.br.
 - Host: decided by the rank 3 investigation. If it picks Cloudflare Pages/Netlify, the SSH deploy steps are dropped.
 - Does the focandonopositivo owner allow naming the site? If not, publish it as "portal de notícias em Curitiba" with no URL.
 - Add andrespayema.com (images −82.6%) as a second, smaller case study? It is our own site, so it is weaker proof. Default: no.

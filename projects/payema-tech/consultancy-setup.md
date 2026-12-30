@@ -35,7 +35,10 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 - [ ] **Audit checklist** (`audit-checklist.md`): now split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Create a free PageSpeed API key (`PSI_KEY`) for the AI pass. Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
 - [x] **LGPD cold outreach** (`lgpd-cold-outreach.md`): risk accepted, opt-out line approved, rules in the workflow (2026-12-30)
 - [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
-- [ ] **One-page offer** (`one-page-offer.md`): check prices against the project file, fill in the proof numbers and WhatsApp link, publish as a public Notion page
+- [x] **One-page offer review** (`one-page-offer.md`): decided in the 2026-12-30 grill session
+- [ ] **WhatsApp business number** (Human, still looking): a dedicated number for the WhatsApp Business app, the `<link wa>` in the offer and templates. Blocks the offer page
+- [ ] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-30: 99/100/100/100 mobile
+- [ ] **Publish the one-page offer as a public Notion page** (Human, AI can create it): once the number exists, paste the copy without the `[brackets]`
 - [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices
 - [ ] Answer the "Open questions for Andres" at the bottom of each file
 

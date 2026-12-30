@@ -23,7 +23,7 @@ Rank order is work order. Hours are rough estimates. Fix them as real numbers co
 |---|---|---|---|---|---|
 | 1 | 1 (12-28) | focandonopositivo: verify first backup run | 1 h | **Date: 2027-01-01** | Verify the first cron run, the healthchecks missed-run check after it, and make unexpected errors exit 1. |
 | 2 | 5 | andrespayema.com: HSTS max-age to 31536000 (issue 010) | 5 min | **Date: around 2027-01-26** | Waits for the shorter HSTS test period to finish. |
-| 3 | 1–2 | Consultancy setup | 11 h | Nothing | Steps 1–5 of `projects/payema-tech/consultancy-agency.md`: investigation and prices, offer, audit checklist, contract and templates, WhatsApp/GBP/Pix. Clients take weeks to arrive, so this goes first. After setup, outreach takes about 2 h/week: 10 contacts and audits a week. |
+| 3 | 1–2 | Consultancy setup | 11 h | Nothing | Steps 1–5 of `projects/payema-tech/consultancy-agency.md`: investigation and prices, offer, audit checklist, contract and templates, WhatsApp/GBP/Pix. Clients take weeks to arrive, so this goes first. After setup, outreach takes about 2 h/week: 8 contacts and audits a week. |
 | 6 | 3–4 | Company site | 10 h | Starts by week 3 even without clients | "After 1–2 clients" might not happen inside the window. The fnp backup and SEO audit already give it a first case study. |
 | 7 | 4–5 | Serverless lead API | 6 h | L2 video, rank 6 contact page | The site's form needs it. |
 | 8 | 5–6 | Free site audit tool | 10 h | Rank 7, about 10 manual audits (outreach gets there by about week 4) | Automates an audit already tested by hand. |

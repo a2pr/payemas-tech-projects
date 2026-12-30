@@ -9,17 +9,24 @@ Each project will have a set of task, goals and results that we will need to ach
 Projects are store in notion. In order to connect with notion the order will be MCP>API key> browser. If not available request for access
 - Payema Tech workspace = `notion-payema` MCP server (other workspaces use other server names)
 - Link pages with `<mention url="..."/>`, not `<mention-page>` (legacy, auto-converted with a warning)
+- In `update_content` old_str, write inline code as `<code>x</code>` (Notion stores it that way, not as backticks)
 
 ## Plans
 - Every plan should be created in phases if work is big enough to be divided.
 - if it connects to other projects a diagram of how they connect should be included
 - Brief description on plan at the top of plan
+- Subagents that draft material write new dated files only; the main session edits the plan files and Notion
 ## Layout
 - `docs/PRIORITY.md` - ranked work order; check it first and update it when a project closes
 - `projects/<project>/*.md` - per-project plans, kept in sync with their Notion pages
 - `scripts/` - backup and automation scripts (`fnp-backup.sh`, shared helpers in `lib/`)
+- A skill's own helper scripts live in its folder (`.claude/skills/<name>/`), not in `scripts/`
 - Project repos live at `~/Documents/Personal/<repo>` (GitHub `a2pr/<repo>`); repo design notes in `design/*.md` hold results
 - PDFs in `projects/`: extract with `pdftotext -layout <file> -` (Read returns no text for them)
+
+## Consultancy outreach
+- `/audit-pass` (start of week): AI audits 4 tracker leads with a site, marks 4 without; results in the Outreach tracker's Audit field + Check-in view. Rules: `projects/payema-tech/audit-checklist.md`
+- PageSpeed API needs `PSI_KEY`: the keyless quota is usually exhausted ("Quota exceeded")
 
 ## Money
 - Rates and prices are gross: the 30% tax (until the accountant confirms) comes out of them, never added on top

@@ -39,6 +39,8 @@ request for access
 - A skill's own helper scripts live in its folder (`.claude/skills/<name>/`), not in `scripts/`
 - Project repos live at `~/Documents/Personal/<repo>` (GitHub `a2pr/<repo>`); repo design notes in `design/*.md` hold
   results
+- `content/YYYY-MM.md` - work summaries + post ideas from `/log-work` (mirrored to the private Notion page "Content ideas
+  2027"); not a project
 - PDFs in `projects/`: extract with `pdftotext -layout <file> -` (Read returns no text for them)
 
 ## Consultancy outreach
@@ -73,4 +75,5 @@ request for access
 This only applies to sessions run in this project, not other projects so far
 Before finishing session run /claude-md-management:revise-claude-md so we can update this file with learning from
 session.
+Then run `/log-work` to record the session and turn it into LinkedIn (EN) / Instagram (PT) post ideas.
 Session can be done after 10 prompts, request to run command at that point, after 15 prompts suggest to finish session

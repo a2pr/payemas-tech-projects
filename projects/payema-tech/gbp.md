@@ -25,8 +25,17 @@ Google doesn't allow prices, offers or links here, so prices and the free audit 
 ## Status (checked 2026-12-31)
 Verified. Set: name, category, description, phone, no storefront. Fixed 2026-12-31 (in Google's review): service area Curitiba, hours 9:00–18:00, Chat link. Website: the public offer page (set 2026-12-31).
 
-## Services
-Not written yet. Reuse the WhatsApp catalogue (`whatsapp-business.md`): same products and "a partir de" prices.
+## Services (drafted 2026-12-31, not pasted yet)
+From the WhatsApp catalogue (`whatsapp-business.md`), same prices. Profile → Edit services → "Adicionar serviço personalizado" under Web designer. Limits: name 120, description 300 (longest here 237). Price: pick "A partir de" (or "Fixo" for the care plan, "Grátis" for the audit).
+
+| # | Serviço | Preço | Descrição |
+|---|---|---|---|
+| 1 | Site para pequenos negócios | A partir de R$1.200 | Página única R$1.200, até 5 páginas R$1.800. Feito para o celular: serviços, preços, horários, mapa, botão de WhatsApp e domínio .com.br no seu nome. Pronto em 1 a 2 semanas. Pela metade fechando o plano de cuidado por 6 meses. |
+| 2 | Auditoria e correções de site | A partir de R$1.500 | Relatório em português simples com 3 a 5 prioridades e correções combinadas: velocidade, segurança, Google, atualizações e cópias de segurança, com números de antes e depois. Cerca de 1 semana. Antes de pagar, confirmo o acesso ao site. |
+| 3 | Hospedagem de sites | A partir de R$60/mês | Sites simples a partir de R$60/mês, WordPress/PHP a partir de R$100/mês. Sem fidelidade. Inclui https, cópia de segurança mensal, alerta se o site cair e atualizações mensais. O domínio continua no seu nome. |
+| 4 | Plano de cuidado do site | R$450/mês | Hospedagem incluída, mais até 2 horas por mês de alterações (preços, horários, fotos, textos) em até 2 dias úteis, resposta no mesmo dia se o site cair e relatório mensal. Fidelidade mínima de 3 meses. |
+| 5 | SEO técnico local | A partir de R$500 | Básico R$500 ou Completo R$800, junto com site, auditoria ou plano de cuidado. Títulos, descrições, mapa do site, Search Console e perfil do Google ligado ao site. No Completo, buscas do seu bairro e diretórios. Resultado em 2 a 3 meses. |
+| 6 | Auditoria grátis | Grátis | Olho seu site ou sua presença no Google e mando 3 pontos para melhorar, pelo WhatsApp. Sem compromisso. |
 
 ## Our own bar (audit checklist 10a–10e)
 Claimed; website link works; hours set and phone matches; ≥ 5 owner photos; ≥ 10 reviews, newest < 6 months.

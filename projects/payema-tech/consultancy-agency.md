@@ -226,6 +226,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 Example at 20 h/week: 10 care plans at R$450 (20 h) plus 3 sites a month averaging R$1,800 (about 40 h) bring in R$9,900 using 60 of 87 hours. Getting to 10 care plans is the hard part, not the pricing.
 
 ## Plan
+Tracked as PRIORITY rank 3 (steps 1, 2, 4, 5 = setup, `consultancy-setup.md`), rank 4 (steps 6–8 plus LGPD and first-client items, `consultancy-operations.md`) and rank 22 (hosting comparison, `hosting-comparison.md`). Split 2026-12-31.
 1. **Investigation:** competitor prices, hosting, lead volume (about 4 h). Then set the final prices.
 2. Write the one-page offer and the audit checklist (about 2 h).
 3. Build 1 case study from focandonopositivo (its audit is already in `projects/focandonopositivo/seo-audit-2026-12-26.md`) and the product 1 sample site.

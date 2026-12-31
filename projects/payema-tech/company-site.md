@@ -107,6 +107,7 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | CI: test + build + deploy for the chosen host, failure → `discord-alert` action | AI | Reuses portafoliov3 `ci.yml` and the alerting action. |
 | DNS, host secrets (`SSH_*` or host token), `DISCORD_WEBHOOK_URL` | Human | Credentials. |
 | Search Console, submit sitemap, link from the agency Google Business Profile | Human | Google account. |
+| Replace the Notion offer page (https://app.notion.com/p/447d92dfb62981d6b2ffee5b7079b4ba) with one line: "Nosso site agora é payematech.com.br" + link. Don't delete it; old GBP/WhatsApp/message links point there. Swap the GBP and WhatsApp site fields to the new site | Human | Decided 2026-12-31 (`one-page-offer.md`). |
 | Fill the Notion Results: live URL, Lighthouse score | Human | Notion edits are the Human's. |
 
 ### Later (rank 7, not counted in the 10 h)

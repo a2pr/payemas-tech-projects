@@ -2,7 +2,7 @@
 
 Draft 2026-12-30, AI — needs human review
 
-Copy for the public offer page linked from outreach messages and the printed one-pager. Prices are copied from `consultancy-agency.md` (Products, final 2026-12-29). Not published anywhere. Internal notes are in English inside `[brackets]`; delete them when pasting into Notion. Later reused by rank 6 (company site).
+Copy for the public offer page linked from outreach messages and the printed one-pager. Prices are copied from `consultancy-agency.md` (Products, final 2026-12-29). Published 2026-12-31 (noindex): https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba. Notion page: https://app.notion.com/p/447d92dfb62981d6b2ffee5b7079b4ba. Internal notes are in English inside `[brackets]`; delete them when pasting into Notion. Later reused by rank 6 (company site).
 
 ---
 
@@ -13,7 +13,7 @@ Copy for the public offer page linked from outreach messages and the printed one
 [Botão: Falar no WhatsApp → https://wa.me/5541995361821]
 
 ## O problema
-- Quem procura "\<pilates / dança / yoga> no \<bairro>" no Google não encontra você, só quem tem site e perfil no Google Maps.
+- Quem procura studios de Pilates, studios de Dança, studios de Yoga e escritórios de advocacia em Curitiba no Google não encontra você, só quem tem site e perfil no Google Maps.
 - O site existe, mas demora para abrir no celular, mostra "Não seguro" ou tem links quebrados. Muita gente desiste antes de mandar mensagem.
 - Horários e preços só estão em fotos no Instagram. O Google não lê, e o cliente precisa perguntar tudo.
 - Ninguém cuida do site: sem atualizações, sem cópia de segurança. Quando quebra, não tem a quem chamar.
@@ -71,7 +71,7 @@ Para aparecer melhor nas buscas do Google e no Maps. Só junto com o site, a aud
 ## Trabalhos e auditorias
 [Proof rules: only numbers that exist in the repo. focandonopositivo stays unnamed until the owner agrees (Decisions 2026-12-28). It has before numbers only; the fixes haven't been done yet (PRIORITY ranks 14-16).]
 
-- **wedance.live**, comunidade de dança que organiza bailes, aulas e eventos, site feito por mim: nota **99 a 100** no teste do Google no celular (desempenho, acessibilidade, boas práticas e SEO). [Source: Lighthouse mobile on `/`, 2026-12-30: 99/100/100/100. Re-run just before publishing.]
+- **wedance.live**, comunidade de dança que organiza bailes, aulas e eventos, site feito por mim: nota **96 a 100** no teste do Google no celular (desempenho, acessibilidade, boas práticas e SEO). [Source: PageSpeed Insights mobile 2026-12-31, two runs: 96/100/100/100 (local Lighthouse gave 99–100). Notion page has the phone + PSI screenshots under this bullet.]
 - **Auditoria de um site WordPress de conteúdo (nome em sigilo):** nota 46 de 100 no celular, nenhum dos 6 cabeçalhos de segurança, 6 links quebrados, página de exemplo "Olá, mundo!" publicada. Já resolvido: cópia de segurança automática todo mês, com alerta se falhar. [Source: `projects/focandonopositivo/seo-audit-2026-12-26.md` and `upgrade.md`.]
 - **[PLACEHOLDER: números de antes e depois das correções. Preencher só depois do trabalho feito. Não inventar.]**
 - **[PLACEHOLDER: depoimento de cliente, com permissão por escrito. Não inventar.]**
@@ -123,12 +123,22 @@ Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacid
 1. Half-price setup stays public, with the 6-month condition and the "rest is due" clause.
 2. "A partir de" only for audit + fixes and hosting; fixed prices elsewhere.
 3. Lighthouse 90+ stays, "na entrega".
-4. wedance.live named, with its description and the 2026-12-30 mobile scores (99/100/100/100).
+4. wedance.live named, with its description and the mobile scores (2026-12-31 PSI: 96/100/100/100, see the 2026-12-31 decisions).
 5. Section renamed "Trabalhos e auditorias"; focandonopositivo stays unnamed (findings + backup done).
 6. FAQ: "Você atende advogados e médicos?"; no dentists/psychologists.
 7. Domain FAQ: no price, no registrar named.
 8. Public Notion page now, no privacy link until `/privacidade` is live; the copy moves to the company site later.
 9. Payment split for the half-price setup: 70/30, as written.
+
+## Decided (grill session 2026-12-31, publishing)
+1. Page moved to the top level, no parent: https://app.notion.com/p/447d92dfb62981d6b2ffee5b7079b4ba
+2. Publish to web with search engine indexing off (the company site gets the SEO later).
+3. Duplicate as template, comments and editing off for visitors.
+4. When the company site is live, keep this page and replace its content with one line + link to payematech.com.br (task in `company-site.md` Phase 5).
+5. Hours 9h–18h everywhere (GBP updated).
+6. "Com nota fiscal" stays; notify the accountant before the first proposal.
+7. Two screenshots inline under the wedance bullet: wedance.live home on a phone, then the PageSpeed Insights mobile scores (pagespeed.web.dev). If PSI stays under 99 after a second run, change the "99 a 100" copy. No cover. Done 2026-12-31: PSI gave 96 twice, copy changed to "96 a 100".
+8. The anonymous WordPress audit stays text only (screenshots would identify the site).
 
 ## Open questions for Andres
 1. ~~**WhatsApp business number**~~ Decided 2026-12-30: +55 41 99536-1821 (https://wa.me/5541995361821), filled in the buttons above, in `whatsapp-business.md` and `message-templates.md`. Categories are picked in the app (`whatsapp-business.md` Q2).

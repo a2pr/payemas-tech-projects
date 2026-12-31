@@ -138,10 +138,10 @@ flowchart TD
 | 3. Contacted | Cold lead: WhatsApp asking permission first (template A3), findings after a yes. Warm/referred: first message with the 3 findings. Every message says who we are and where we got the contact, and ends with the opt-out line. Follow-up after 3–4 days, then one last one after a week. "Parar" → confirm once, status "Não contatar" the same day | Reply, or 3 tries with no reply → Nurture | 1–2 weeks |
 | 4. Conversation | Call or visit (15–30 min): their goals, budget, who decides, access to the current site/domain/Instagram | They want a proposal | 1 call |
 | 5. Proposal | Proposal within 48 h: findings, product(s), price, timeline, valid for 15 days. Follow-up on day 3 and day 10 | Accepted → Won. Rejected or expired → Lost (write down why) | ≤15 days |
-| 6. Won | Contract signed, 50% Pix paid, nota fiscal issued | Payment received | 1–3 days |
+| 6. Won | Contract signed, first Pix paid (50%, or 70% up to R$1.000), nota fiscal issued | Payment received | 1–3 days |
 | 7. Onboarding | Kickoff checklist: access (domain, hosting, Google, Instagram), logo, photos, texts, a WhatsApp group with the client | Everything received | ≤1 week |
 | 8. Delivery | Build or fix, one review round with the client, final check (Lighthouse, mobile, links, forms) | Client approves | 1–2 weeks |
-| 9. Handover | Go live, the other 50% by Pix, nota fiscal, short training video, before/after numbers. Ask for a testimonial and permission to use it as a case study | Paid | 1 day |
+| 9. Handover | Go live, the rest by Pix (50%, or 30% up to R$1.000), nota fiscal, short training video, before/after numbers. Ask for a testimonial and permission to use it as a case study | Paid | 1 day |
 | 10. Recurring client | Hosting / care plan starts. Monthly: Pix billing at the start of the month, updates, backup check, a short report | Ongoing | monthly |
 | 11. Review and grow | Every 3 months: review the numbers, suggest the next step (SEO add-on, booking, new pages). Ask for a referral | Upsell, referral, or keep as is | quarterly |
 

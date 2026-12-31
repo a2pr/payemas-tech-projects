@@ -49,7 +49,7 @@ flowchart LR
 ### Phase 1: template (AI, about 6 h; when a studio asks, or from the buffer)
 | Task | Owner | Why |
 |---|---|---|
-| New repo from wedance (Vue 3 + Vite, Firebase Hosting), keep only the event pieces above | AI | wedance is proven in prod (Lighthouse 100/100/100/100). |
+| New repo from wedance (Vue 3 + Vite, Firebase Hosting), keep only the event pieces above | AI | wedance is proven in prod (PageSpeed Insights mobile 96/100/100/100, 2026-12-31). |
 | One config file per event: info, ticket types, prices, Pix code, WhatsApp number, schedule, sales open/closed date | AI | New event = new config, no code changes. |
 | Ticket types (inteira/meia/lotes) instead of the raffle's ticket bundles | AI | The one real generalisation. |
 | Sales close automatically after the date; page switches to "evento encerrado" and later the archive banner | AI | The studio doesn't have to ask us to take it down. |

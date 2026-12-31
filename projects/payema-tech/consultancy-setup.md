@@ -37,12 +37,12 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 - [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
 - [x] **One-page offer review** (`one-page-offer.md`): decided in the 2026-12-30 grill session
 - [x] **WhatsApp business number**: +55 41 99536-1821 (https://wa.me/5541995361821), filled into the offer, templates and WhatsApp Business profile (2026-12-30)
-- [ ] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-30: 99/100/100/100 mobile
-- [ ] **Publish the one-page offer as a public Notion page** (Human, AI can create it): paste the copy without the `[brackets]`
+- [x] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-31: local Lighthouse 99/100/100/100 (perf 89, 99, 100 over 3 runs); PageSpeed Insights 96/100/100/100 twice, so the offer says "96 a 100"
+- [x] **Publish the one-page offer as a public Notion page** (Human): published 2026-12-31, noindex: https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba. GBP website set; WhatsApp site still to add
 - [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section); categories are picked in the app, the site link waits for the published offer
   - [x] Categories picked in the app (2026-12-30)
   - [x] Description pasted into the app (2026-12-30)
-  - [ ] Site: add the public one-page offer link once it's published, later the company site (Human, waits for the offer page)
+  - [ ] Site: add the public offer link https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba (Human), later the company site
 - [ ] Answer the "Open questions for Andres" at the bottom of each file
 
 ### LGPD before cold outreach (before week 3, 2027-01-18)
@@ -84,7 +84,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 
 | Task | Owner | Why |
 |---|---|---|
-| Contract/scope template (PT): scope, out of scope, timeline, Pix 50/50, cancellation (incl. the rest of the site price due if a half-price setup client leaves before 6 months; 3/6-month minimum terms), 2 rounds of changes, material deadline (7 days, reminders 7/14/21, close at day 30), source code delivery, access check before payment with the 60% refund on failed recovery, data access and backups, 7-day handover, LGPD | AI drafts, Human reviews. Whether an accountant or lawyer reviews it is still open (check-in later) | AI does the drafting. Legal sign-off has to come from a person. `~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf` is a UK contract where you were the consultant, so only its IP and confidentiality clauses are worth borrowing. |
+| Contract/scope template (PT): scope, out of scope, timeline, Pix 50/50 over R$1.000 and 70/30 up to R$1.000, cancellation (incl. the rest of the site price due if a half-price setup client leaves before 6 months; 3/6-month minimum terms), 2 rounds of changes, material deadline (7 days, reminders 7/14/21, close at day 30), source code delivery, access check before payment with the 60% refund on failed recovery, data access and backups, 7-day handover, LGPD | AI drafts, Human reviews. Whether an accountant or lawyer reviews it is still open (check-in later) | AI does the drafting. Legal sign-off has to come from a person. `~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf` is a UK contract where you were the consultant, so only its IP and confidentiality clauses are worth borrowing. |
 | Proposal template, onboarding and handover checklists | AI | Already specified in the project file's workflow table. |
 | Message templates: first WhatsApp/email with 3 findings, 2 follow-ups, call script, 90-day check-in | AI drafts, Human edits | Has to sound like you. |
 | Onboarding form (Google Forms or Notion): LGPD notice + consent, sections by product, no passwords. See Client terms in the project file | AI drafts, Human reviews | One standard list of what we need per product. |
@@ -95,7 +95,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 
 | Task | Owner | Why |
 |---|---|---|
-| Google Business Profile for the agency (service-area business, Curitiba). Start it on day 1 of week 2 | Human | Needs your Google account and verification, which can take days. |
+| Google Business Profile for the agency (service-area business, Curitiba), texts in `gbp.md`. Start it on day 1 of week 2 | Human | Needs your Google account and verification, which can take days. |
 | WhatsApp Business: profile, catalogue (final prices), greeting, quick replies from Phase 3 | Human (AI writes the texts) | Runs on your phone. |
 | ~~Pix key on the CNPJ~~ Done 2026-12-30: `39890150000153` (39.890.150/0001-53). Monthly billing reminder for care plans (calendar event) still open | Human | Bank access. |
 

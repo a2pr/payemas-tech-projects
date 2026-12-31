@@ -25,7 +25,7 @@ Texts to paste into the WhatsApp Business app: profile, category, catalogue, gre
 **Telefone:** +55 41 99536-1821 (WhatsApp Business, https://wa.me/5541995361821)
 **Horário:** Segunda a sexta, 9:00-18:00. Sábado e domingo: fechado.
 **E-mail:** a2payema.work@gmail.com (switch to contato@payematech.com.br when `/privacidade` is live, see `company-site.md`)
-**Site:** \<link to the public one-page offer> (up to 2 sites; fill in when the offer page is published)
+**Site:** https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba (up to 2 sites)
 **Faixa de preço:** skip it (the app's ranges don't match one-off packages).
 
 **Category:** picked in the app 2026-12-30. The names below came from web guides and weren't in the app; write the picked ones here.

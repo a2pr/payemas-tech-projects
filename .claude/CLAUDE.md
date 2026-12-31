@@ -17,6 +17,10 @@ request for access
 - Payema Tech workspace = `notion-payema` MCP server (other workspaces use other server names)
 - Link pages with `<mention url="..."/>`, not `<mention-page>` (legacy, auto-converted with a warning)
 - In `update_content` old_str, write inline code as `<code>x</code>` (Notion stores it that way, not as backticks)
+- Notion auto-links bare domains in written text (`.com.br` → http://com.br); escaping doesn't stop it. Link
+  domains explicitly with https, or ask the user to remove the link in the UI (Ctrl+K)
+- Images: `notion-create-file-upload` → `curl -X POST <upload_url> -H 'authorization: …' -F file=@x.png` →
+  `<image source="file-upload://<id>">caption</image>` in `update_content`
 
 ## Plans
 
@@ -45,6 +49,10 @@ request for access
   exhausted ("Quota exceeded")
 - Domain free? `curl -s -o /dev/null -w '%{http_code}' https://rdap.registro.br/domain/<name>.com.br` (`.com`:
   rdap.verisign.com/com/v1/domain/<name>); 404 = unregistered
+- Public score claims quote PageSpeed Insights (API or pagespeed.web.dev), never local Lighthouse: local runs
+  read higher (wedance: 99–100 local vs 96 PSI)
+- Phone screenshot: `google-chrome --headless=new --hide-scrollbars --force-device-scale-factor=2
+  --window-size=390,844 --virtual-time-budget=8000 --screenshot=<out>.png <url>`
 
 ## Money
 

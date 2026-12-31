@@ -10,7 +10,7 @@ Copy for the public offer page linked from outreach messages and the printed one
 
 **Seu Instagram funciona para quem já segue você. Um site faz você aparecer quando alguém em Curitiba procura no Google pelo que você faz.**
 
-[Botão: Falar no WhatsApp → \<link wa>]
+[Botão: Falar no WhatsApp → https://wa.me/5541995361821]
 
 ## O problema
 - Quem procura "\<pilates / dança / yoga> no \<bairro>" no Google não encontra você, só quem tem site e perfil no Google Maps.
@@ -113,7 +113,7 @@ Loja virtual, textos de blog, logo e identidade visual, fotografia profissional 
 **Você atende advogados e médicos?**
 Sim. Os textos seguem as regras de publicidade da OAB e do CFM (conteúdo informativo, sem promessa de resultado, CRM e RQE nas páginas). É uma verificação nossa, não substitui a revisão jurídica.
 
-[Botão: Pedir minha auditoria grátis no WhatsApp → \<link wa>]
+[Botão: Pedir minha auditoria grátis no WhatsApp → https://wa.me/5541995361821]
 
 Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacidade" with the link when `/privacidade` is live.]
 
@@ -131,4 +131,4 @@ Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacid
 9. Payment split for the half-price setup: 70/30, as written.
 
 ## Open questions for Andres
-1. **WhatsApp business number** (deferred, still looking): needed for `<link wa>` here, in `whatsapp-business.md` and in `message-templates.md`. Publishing waits for it. The WhatsApp profile categories are picked on the phone once it exists (`whatsapp-business.md` Q2).
+1. ~~**WhatsApp business number**~~ Decided 2026-12-30: +55 41 99536-1821 (https://wa.me/5541995361821), filled in the buttons above, in `whatsapp-business.md` and `message-templates.md`. Categories are picked in the app (`whatsapp-business.md` Q2).

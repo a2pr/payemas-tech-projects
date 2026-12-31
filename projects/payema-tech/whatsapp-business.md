@@ -22,12 +22,15 @@ Texts to paste into the WhatsApp Business app: profile, category, catalogue, gre
 > Sites rápidos para celular, auditoria e correção de sites, hospedagem e manutenção para estúdios e pequenos negócios de Curitiba. Peça sua auditoria grátis: te mando 3 pontos para melhorar. Pagamento por Pix, com nota fiscal. CNPJ 39.890.150/0001-53
 
 **Endereço:** Curitiba, PR (service-area business, no public street address).
+**Telefone:** +55 41 99536-1821 (WhatsApp Business, https://wa.me/5541995361821)
 **Horário:** Segunda a sexta, 9:00-18:00. Sábado e domingo: fechado.
 **E-mail:** a2payema.work@gmail.com (switch to contato@payematech.com.br when `/privacidade` is live, see `company-site.md`)
 **Site:** \<link to the public one-page offer> (up to 2 sites; fill in when the offer page is published)
 **Faixa de preço:** skip it (the app's ranges don't match one-off packages).
 
-**Category** (app allows up to 3; deferred until the WhatsApp number exists, pick on the phone):
+**Category:** picked in the app 2026-12-30. The names below came from web guides and weren't in the app; write the picked ones here.
+
+Original guess (app allows up to 3):
 1. "Serviços profissionais"
 2. "Serviços empresariais"
 3. If the app's search shows "Web designer" or "Empresa de TI", put it first and drop "Serviços empresariais". Skip "Outros".
@@ -85,7 +88,7 @@ Match the tracker stages so the phone and Notion agree: "Contatado", "Conversa",
 
 ## Decided (grill session 2026-12-30)
 1. Address: "Curitiba, PR".
-2. Category: deferred until the WhatsApp number exists; order as in Profile above.
+2. Category: picked in the app (number +55 41 99536-1821 since 2026-12-30); order as in Profile above.
 3. Catalogue item 1 keeps the half-price setup (matches `one-page-offer.md` Decided #1).
 4. Hosting stays one catalogue item at R$60; the description explains R$100.
 5. Away message "urgente" line: care plan clients only, best effort, no time promise.
@@ -96,7 +99,7 @@ Match the tracker stages so the phone and Notion agree: "Contatado", "Conversa",
 
 ## Open questions for Andres
 1. ~~**Address field:** "Curitiba, PR" only, or blank?~~ Decided: "Curitiba, PR".
-2. **Category:** pick from what the app actually shows. Waits for the WhatsApp number.
+2. ~~**Category:** pick from what the app actually shows.~~ Done 2026-12-30: picked in the app (the guide names didn't exist there).
 3. ~~**Catalogue item 1** shows the half-price setup. Keep it?~~ Decided: keep.
 4. ~~**Catalogue item 3** price field R$60, or two items?~~ Decided: one item, R$60.
 5. ~~**Away message "urgente" line:** keep or drop?~~ Decided: keep, care plan clients only.

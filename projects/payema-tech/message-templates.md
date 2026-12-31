@@ -5,7 +5,7 @@ Draft 2026-12-30, AI — needs human review
 First WhatsApp and email with the 3 audit findings, two follow-ups, the call/visit script and the 90-day check-in. Built on the drafts in the Notion outreach page (https://app.notion.com/p/444d92dfb62981e4b80ec906bffc30b8), the workflow and prices in `consultancy-agency.md`, the findings from `audit-checklist.md` and the rules in `lgpd-cold-outreach.md`. Rewrite in your own voice before using.
 
 ## Placeholders
-`<nome>` owner's first name (only if public, otherwise drop it) · `<estúdio>` business name · `<serviço>` dança / pilates / yoga / funcional · `<bairro>` · `<achado 1-3>` sentences from the audit-checklist sentence bank · `<fonte>` Google Maps / Instagram / site · `<link wa>` https://wa.me/55XXXXXXXXXXX · `<email>` agency email (a2payema.work@gmail.com until `/privacidade` is live, then contato@payematech.com.br) · `<link aviso>` privacy notice (`payematech.com.br/privacidade`, company site) · `<link oferta>` public one-page offer
+`<nome>` owner's first name (only if public, otherwise drop it) · `<estúdio>` business name · `<serviço>` dança / pilates / yoga / funcional · `<bairro>` · `<achado 1-3>` sentences from the audit-checklist sentence bank · `<fonte>` Google Maps / Instagram / site · `<link wa>` https://wa.me/5541995361821 (+55 41 99536-1821, from 2026-12-30) · `<email>` agency email (a2payema.work@gmail.com until `/privacidade` is live, then contato@payematech.com.br) · `<link aviso>` privacy notice (`payematech.com.br/privacidade`, company site) · `<link oferta>` public one-page offer
 
 ## Timing (workflow stage 3, then Nurture)
 

@@ -39,7 +39,7 @@ Moved past the window by decision on 2026-12-27. Pull one in early if the buffer
 
 | Rank | Project | Est. | Starts when |
 |---|---|---|---|
-| 12 | andrespayema.com round 2 | 8 h | Nothing. The current state is enough for now. 021 PT/ES, 022 booking link, 024 mobile perf, 015 (add the success/failure steps from `projects/alerting.md` to the deploy workflow), 023/006 smoke after deploy, sitemap, 018 CV. |
+| 12 | andrespayema.com round 2 | 8 h | Nothing. The current state is enough for now. 021 PT/ES, 022 booking link, WhatsApp link to the company number, 024 mobile perf, 015 (add the success/failure steps from `projects/alerting.md` to the deploy workflow), 023/006 smoke after deploy, sitemap, 018 CV. |
 | 13 | focandonopositivo: PHP upgrade + migration to GCP or AWS | 10 h | Nothing. The current state is enough for now. One job: PHP is upgraded on the new server. Includes the files backup and moving the backup cron. |
 | 14 | focandonopositivo: SEO metadata fixes | 3 h | Rank 13. Audit 62/100: noindex tags, duplicate OG, titles, H1s, alt text. |
 | 15 | focandonopositivo: security and functionality fixes | 3 h | Rank 13. Audit 69/100: non-www redirect, duplicate andrespayema.com host, security headers, xmlrpc, re-enable updates. |

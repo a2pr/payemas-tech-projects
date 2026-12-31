@@ -36,10 +36,13 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 - [x] **LGPD cold outreach** (`lgpd-cold-outreach.md`): risk accepted, opt-out line approved, rules in the workflow (2026-12-30)
 - [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
 - [x] **One-page offer review** (`one-page-offer.md`): decided in the 2026-12-30 grill session
-- [ ] **WhatsApp business number** (Human, still looking): a dedicated number for the WhatsApp Business app, the `<link wa>` in the offer and templates. Blocks the offer page
+- [x] **WhatsApp business number**: +55 41 99536-1821 (https://wa.me/5541995361821), filled into the offer, templates and WhatsApp Business profile (2026-12-30)
 - [ ] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-30: 99/100/100/100 mobile
-- [ ] **Publish the one-page offer as a public Notion page** (Human, AI can create it): once the number exists, paste the copy without the `[brackets]`
-- [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section); categories and the site link wait for the WhatsApp number
+- [ ] **Publish the one-page offer as a public Notion page** (Human, AI can create it): paste the copy without the `[brackets]`
+- [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section); categories are picked in the app, the site link waits for the published offer
+  - [x] Categories picked in the app (2026-12-30)
+  - [x] Description pasted into the app (2026-12-30)
+  - [ ] Site: add the public one-page offer link once it's published, later the company site (Human, waits for the offer page)
 - [ ] Answer the "Open questions for Andres" at the bottom of each file
 
 ### LGPD before cold outreach (before week 3, 2027-01-18)
@@ -63,7 +66,7 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 | Task | Owner | Why |
 |---|---|---|
 | ~~Competitor prices: 5+ Curitiba agencies/freelancers (sites, Workana/99Freelas) for sites, care plans, local SEO, in a table~~ Done 2026-12-29: Curitiba + São Paulo + California in `competitor-prices-2026-12-29.md` | AI | Web research and tabulation. |
-| Hosting comparison (Cloudflare Pages, Netlify, Vercel vs Hostinger/HostGator/small VPS) and the current registro.br `.com.br` price | AI | Public pricing pages. |
+| Hosting comparison (Cloudflare Pages, Netlify, Vercel vs Hostinger/HostGator/small VPS). Client apps drafted in `infrastructure-proposal.pdf` (Firebase + Laravel on HostGator Baby). registro.br `.com.br` price found 2026-12-30: R$40/year | AI | Public pricing pages. |
 | LGPD rules for B2B cold contact and the wording for the first message | AI drafts, Human checks | AI summarises the sources. You accept the risk. |
 | Lead volume on Google Maps: count no-site or weak-site businesses for 3–4 types in 3–4 neighbourhoods, pick the best 1–2 types | Human (AI can help through the browser) | Maps is slow to scrape, and you judge what a "weak site" is faster by eye. |
 | ~~Set final prices from the table~~ Done 2026-12-29: care plan R$450, half-price site setup with a 6-month care plan, minimum terms, 12-for-11 prepay, SEO técnico Básico R$500 / Completo R$800, monthly local SEO dropped. See Products in the project file | Human | Pricing is a business call. |
@@ -102,8 +105,8 @@ Hosting setup (step 5 in the project file) waits until the first client. Picking
 
 | Task | Owner | Why |
 |---|---|---|
-| Outreach tracker database in Notion: workflow stages as statuses, plus the fields from the project file | AI (after you approve the Notion write) | Mechanical schema work. |
-| Load 30 businesses from the Phase 1 lead types | Human, or AI from your Maps list | Comes out of the lead-volume search. |
+| ~~Outreach tracker database in Notion: workflow stages as statuses, plus the fields from the project file~~ Done 2026-12-28: https://app.notion.com/p/444d92dfb62981e4b80ec906bffc30b8 | AI (after you approve the Notion write) | Mechanical schema work. |
+| ~~Load the first leads~~ Done: first batch of 20 (12 dance, 5 pilates/yoga, 3 law firms). Add more as the batch runs out (8 a week) | Human, or AI from your Maps list | Comes out of the lead-volume search. |
 | Weekly: 8 leads (4 AI audits via `/audit-pass` + 4 no-site), 8 contacts, follow-ups, 5 referral partners in the first month | Human | Sending messages and talking to clients is your job. AI can pre-fill audit findings into the tracker. |
 
 ## Not in this 11 h

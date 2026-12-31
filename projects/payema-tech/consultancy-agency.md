@@ -175,7 +175,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 - [ ] **Payments setup**: ~~Pix key in the business name (CNPJ)~~ Done 2026-12-30: Pix key is the CNPJ **39.890.150/0001-53** (`39890150000153`). Still open: monthly billing reminder for care plans.
 - [ ] **Hosting setup**: pick providers (see investigation), a template for static sites, backup + alerting reused from the existing scripts.
 - [ ] **Audit checklist**: a 15-minute manual audit (PageSpeed, mobile view, SSL, Google Business Profile, broken links) that gives 3 findings per lead. The audit tool (rank 8) automates this later.
-- [ ] **Outreach tracker**: Notion database with the workflow stages as statuses, plus business, type, neighbourhood, source, contact, product fit, value, date, next step.
+- [x] **Outreach tracker** (done 2026-12-28, first 20 leads loaded): Notion database with the workflow stages as statuses, plus business, type, neighbourhood, source, contact, product fit, value, date, next step.
 - [ ] **Message templates** (Portuguese): first WhatsApp/email with the 3 findings, follow-ups, a call script, the 90-day check-in.
 
 ## Investigation (before setting final prices)
@@ -231,7 +231,7 @@ Example at 20 h/week: 10 care plans at R$450 (20 h) plus 3 sites a month averagi
 3. Build 1 case study from focandonopositivo (its audit is already in `projects/focandonopositivo/seo-audit-2026-12-26.md`) and the product 1 sample site.
 4. Contract, proposal, onboarding/handover checklists and message templates (about 3 h).
 5. WhatsApp Business, Google Business Profile, Pix key, hosting setup (about 2 h).
-6. Outreach tracker with the workflow stages. Add 30 Curitiba businesses, audit and contact 8 a week (4 with a site, 4 without; cut from 10 on 2026-12-30). Contact 5 referral partners (accountants, photographers).
+6. Outreach tracker with the workflow stages. First batch of 20 Curitiba businesses loaded, add more as it runs out; audit and contact 8 a week (4 with a site, 4 without; cut from 10 on 2026-12-30). Contact 5 referral partners (accountants, photographers).
 7. First client: run the full workflow, ask for a testimonial, start the care plan.
 8. Every month, record the workflow numbers, revenue, hours and clients on the Notion page.
 

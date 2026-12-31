@@ -33,7 +33,7 @@ Status: not started. No repo yet (checked `~/Documents` on 2026-12-27).
 ```
 
 Flows:
-1. **Visitor → lead (now):** Contato shows the WhatsApp click-to-chat button and email. No backend.
+1. **Visitor → lead (now):** Contato shows the WhatsApp click-to-chat button (https://wa.me/5541995361821, +55 41 99536-1821) and email. No backend.
 2. **Visitor → lead (after rank 7):** the form posts JSON to `VITE_LEAD_API_URL`. If the variable is unset at build time, the form is not rendered and flow 1 is used. Switching is one env var plus a rebuild.
 3. **Deploy:** push to `main` → CI runs tests and build → upload to the host chosen in rank 3 (SSH like portafoliov3 if HostGator, git-connected if Cloudflare Pages/Netlify). A failed deploy posts to Discord through `.github/actions/discord-alert` from `projects/alerting.md`.
 

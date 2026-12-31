@@ -20,7 +20,7 @@ Keep AI usage small: one script run per lead, no browsing, never read raw PageSp
 
 ## 2. Run the checks (site leads)
 - `python3 .claude/skills/audit-pass/audit_pass.py <Website>` prints `{check: [result, value]}`.
-- `PSI_KEY` unset: say so once. The script falls back to local Lighthouse, marked `(local)`. Local scores are for sorting only and are never quoted in a finding.
+- Key: `PAGE_SPEED_INSIGHT_API_KEY` in the repo-root `.env` (or `PSI_KEY` in the env); the script reads it. Key missing: say so once. The script falls back to local Lighthouse, marked `(local)`. Local scores are for sorting only and are never quoted in a finding.
 - Check 1 says "near the FAIL line": run the script twice more and use the median score.
 - `home` CHECK (site down or blocked): write that as the only result, Audit = `AI done`, no findings.
 

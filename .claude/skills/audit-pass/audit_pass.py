@@ -4,7 +4,7 @@
 Usage: audit_pass.py <url>      prints compact JSON: {check_id: [result, value]}
        audit_pass.py --selftest
 Results: PASS / FAIL / NOTE / N/A / CHECK (couldn't decide: goes to the manual check-in).
-PageSpeed needs PSI_KEY in the env; without it (or on error) it falls back to local Lighthouse.
+PageSpeed needs PSI_KEY or PAGE_SPEED_INSIGHT_API_KEY (env or repo-root .env); without it (or on error) it falls back to local Lighthouse.
 """
 import datetime, html.parser, json, os, re, socket, ssl, subprocess, sys, urllib.error, urllib.parse, urllib.request
 
@@ -74,8 +74,27 @@ class Page(html.parser.HTMLParser):
             self.title += data
 
 
+KEY_NAMES = ("PSI_KEY", "PAGE_SPEED_INSIGHT_API_KEY")
+
+
+def psi_key():
+    """Key from the env, else from the repo-root .env (gitignored)."""
+    for n in KEY_NAMES:
+        if os.environ.get(n):
+            return os.environ[n]
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../.env")) as f:
+            for line in f:
+                name, _, val = line.strip().partition("=")
+                if name.removeprefix("export ").strip() in KEY_NAMES and val:
+                    return val.strip().strip("\"'")
+    except OSError:
+        pass
+    return None
+
+
 def pagespeed(url):
-    key = os.environ.get("PSI_KEY")
+    key = psi_key()
     if key:
         q = urllib.parse.urlencode([("url", url), ("strategy", "mobile"), ("key", key)]
                                    + [("category", c) for c in ("performance", "seo", "accessibility")])

@@ -33,7 +33,7 @@ Leads with no site: skip this pass. Go straight to the manual check-in.
 | 11a | Backups | not visible from outside | always **N/A** | — |
 
 AI rules:
-- PageSpeed needs a free API key in `$PSI_KEY` (Google Cloud console, enable "PageSpeed Insights API", 25,000 queries/day). Without a key the shared quota is often used up (tested 2026-12-30: "Quota exceeded"). Fallback: `npx lighthouse <url> --form-factor=mobile --output=json --chrome-flags="--headless"` with the local Chrome. Its scores vary with the machine, so note "local" next to them.
+- PageSpeed needs a free API key: `PAGE_SPEED_INSIGHT_API_KEY` in the repo-root `.env` (or `$PSI_KEY`) (Google Cloud console, enable "PageSpeed Insights API", 25,000 queries/day). Without a key the shared quota is often used up (tested 2026-12-30: "Quota exceeded"). Fallback: `npx lighthouse <url> --form-factor=mobile --output=json --chrome-flags="--headless"` with the local Chrome. Its scores vary with the machine, so note "local" next to them.
 - PageSpeed lab scores move ±15 points between runs on ad-heavy sites (fnp: runs of 33/46/56). If a score is within 10 points of the FAIL line (70), run it 3 times and use the median.
 - From whois/RDAP, keep only the expiry date. The titular of a CPF-registered domain is personal data.
 - Anything the AI can't read for sure (blocked request, site behind a captcha, JavaScript-only page) is **CHECK**, never a guess. On JavaScript apps (fewer than 50 words in the raw HTML), FAILs from checks 2c, 5, 6, 6a and 8 become CHECK (tested on wedance.live 2026-12-30).

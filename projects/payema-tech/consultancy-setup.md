@@ -31,18 +31,18 @@ Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
 
 The AI drafted these on 2026-12-30. Check each one before the first message goes out.
 
-- [ ] **PageSpeed API key**: Google Cloud console → enable "PageSpeed Insights API" → create an API key, then save it as `PSI_KEY` (e.g. in `~/.bashrc`). It's free (25,000 queries/day) and the AI audit pass needs it
+- [x] **PageSpeed API key** (2026-12-31): `PAGE_SPEED_INSIGHT_API_KEY` in the repo-root `.env`, restricted to PageSpeed Insights API; `audit_pass.py` reads it (tested on wedance.live: 96)
 - [ ] **Audit checklist** (`audit-checklist.md`): now split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Create a free PageSpeed API key (`PSI_KEY`) for the AI pass. Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
 - [x] **LGPD cold outreach** (`lgpd-cold-outreach.md`): risk accepted, opt-out line approved, rules in the workflow (2026-12-30)
 - [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
 - [x] **One-page offer review** (`one-page-offer.md`): decided in the 2026-12-30 grill session
 - [x] **WhatsApp business number**: +55 41 99536-1821 (https://wa.me/5541995361821), filled into the offer, templates and WhatsApp Business profile (2026-12-30)
 - [x] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-31: local Lighthouse 99/100/100/100 (perf 89, 99, 100 over 3 runs); PageSpeed Insights 96/100/100/100 twice, so the offer says "96 a 100"
-- [x] **Publish the one-page offer as a public Notion page** (Human): published 2026-12-31, noindex: https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba. GBP website set; WhatsApp site still to add
+- [x] **Publish the one-page offer as a public Notion page** (Human): published 2026-12-31, noindex: https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba. GBP and WhatsApp site fields set
 - [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section); categories are picked in the app, the site link waits for the published offer
   - [x] Categories picked in the app (2026-12-30)
   - [x] Description pasted into the app (2026-12-30)
-  - [ ] Site: add the public offer link https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba (Human), later the company site
+  - [x] Site: public offer link added 2026-12-31, https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba (Human), later the company site
 - [ ] Answer the "Open questions for Andres" at the bottom of each file
 
 ### LGPD before cold outreach (before week 3, 2027-01-18)
@@ -95,7 +95,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 
 | Task | Owner | Why |
 |---|---|---|
-| Google Business Profile for the agency (service-area business, Curitiba), texts in `gbp.md`. Start it on day 1 of week 2 | Human | Needs your Google account and verification, which can take days. |
+| ~~Google Business Profile for the agency~~ Done 2026-12-31: verified, service area Curitiba, website = offer page. Texts and open items (services, photos, reviews) in `gbp.md` | Human | Needs your Google account and verification, which can take days. |
 | WhatsApp Business: profile, catalogue (final prices), greeting, quick replies from Phase 3 | Human (AI writes the texts) | Runs on your phone. |
 | ~~Pix key on the CNPJ~~ Done 2026-12-30: `39890150000153` (39.890.150/0001-53). Monthly billing reminder for care plans (calendar event) still open | Human | Bank access. |
 

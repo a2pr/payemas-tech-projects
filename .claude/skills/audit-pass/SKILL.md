@@ -31,7 +31,7 @@ Keep AI usage small: one script run per lead, no browsing, never read raw PageSp
 - Draft Site state: Weak if any FAIL ranks at levels 1–3, otherwise OK.
 
 ## 4. Write to Notion (per lead)
-- **Page body:** append `## Audit AI pass <YYYY-MM-DD>` and a table with columns check, result, value. Then a list of CHECK items to resolve in the check-in, plus the 1c page weight note for the call.
+- **Page body:** append `## Audit AI pass <YYYY-MM-DD>` and a table with columns check, result, value. Then a list of CHECK items to resolve in the check-in, plus the 1c page weight note for the call. Then append `## Manual check-in (Pass 2)`: one to-do per Pass 2 row of `audit-checklist.md` (2a–2f, 9, 10a–10e, 12, resolve CHECKs, confirm findings, set Audit/Stage + time taken), with lead-specific hints in brackets. Andres ticks = PASS, unticked = FAIL with the reason in brackets.
 - **Properties:** Findings = the numbered PT findings; Site state = draft; Audit = `AI done`.
 - **No-site leads:** Audit = `Manual only`, Site state = `None`. Nothing else.
 - **Never change Stage**, Findings on rows that already have an Audit value, or anything on rows outside the selection.

@@ -11,7 +11,7 @@ Rank 3 closes when all of these are done. If the accountant's review is late, ra
 - [x] **Contract/scope, proposal, onboarding + handover checklists** drafted (AI) and reviewed (Human), done 2027-01-01: `client-checklists.md` approved, `contract-template.md` v2.1 approved and frozen for the legal review. See Phase 3
 - [ ] **Professional contract review:** v2 (external review applied 2027-01-01) sent with the accountant brief on 2027-01-04; setup closes on the accountant's review. The lawyer review of the template moved to rank 4, before the first paid client (decided 2027-01-01)
 - [ ] **Accountant brief sent** (`accountant-brief.md`, 2027-01-04). Filling in the answers is rank 4
-- [ ] **Audit test:** `/audit-pass` on 2 real leads, then time the manual check-in (target about 8 min) (AI, then Human, 2027-01-02/03)
+- [x] **Audit test:** `/audit-pass` on 2 real leads, then time the manual check-in (target about 8 min) (AI, then Human, 2027-01-02/03). 2027-01-01: ATIVIDA checked in 15 min (first run, new check 5a social links, 2f desktop view, Pass 2 to-do list on the lead page); Escola DOM 8 min (check 8 fixed: an old post not linked from the home page no longer counts). Done 2027-01-01
 - [ ] **Message templates** rewritten in your voice (Human, 2027-01-02/03)
 - [ ] **WhatsApp Business** texts pasted: catalogue, greeting, away message, quick replies (Human, 2027-01-02/03)
 - [x] Hosting comparison: closed here, moved to rank 22 (`hosting-comparison.md`, by 2027-04-15, before the HostGator renewal on 2027-05-02). Prices assume Firebase (static) + HostGator Baby (PHP) until then
@@ -45,7 +45,7 @@ Phase 4 WhatsApp Business + GBP + Pix key  <-- needs name + CNPJ       |
 The AI drafted these on 2026-12-30. Check each one before the first message goes out.
 
 - [x] **PageSpeed API key** (2026-12-31): `PAGE_SPEED_INSIGHT_API_KEY` in the repo-root `.env`, restricted to PageSpeed Insights API; `audit_pass.py` reads it (tested on wedance.live: 96)
-- [ ] **Audit checklist** (`audit-checklist.md`): split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
+- [x] **Audit checklist** (`audit-checklist.md`): split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
 - [x] **LGPD cold outreach** (`lgpd-cold-outreach.md`): risk accepted, opt-out line approved, rules in the workflow (2026-12-30)
 - [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
 - [x] **One-page offer review** (`one-page-offer.md`): decided in the 2026-12-30 grill session

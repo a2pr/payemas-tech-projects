@@ -47,6 +47,25 @@ def rule_days(days, limit):
     return "FAIL" if days <= limit else "PASS"
 
 
+def rule_php(version, active):
+    """version 'x.y' from X-Powered-By; active = branches php.net still patches."""
+    return "PASS" if version in active else "FAIL"
+
+
+SOCIAL = r"instagram\.com|facebook\.com|tiktok\.com|youtube\.com|linkedin\.com|maps\.app\.goo\.gl|goo\.gl/maps|google\.[a-z.]+/maps"
+
+
+def rule_social(host, status, body):
+    """One social link: dead profile → FAIL, confirmed live → PASS, can't tell (login walls) → CHECK."""
+    if status in (404, 410):
+        return "FAIL"
+    if "instagram" in host:  # always 200; a dead profile serves the error page, a live one an og:title with (@handle)
+        return "FAIL" if "PolarisErrorRoot" in body else "PASS" if re.search(r'og:title" content="[^"]*&#064;', body) else "CHECK"
+    if re.search(r"facebook|tiktok", host):  # same page for live and dead profiles
+        return "CHECK"
+    return "PASS" if status == 200 else "CHECK"
+
+
 class Page(html.parser.HTMLParser):
     def __init__(self):
         super().__init__()
@@ -172,7 +191,7 @@ def audit(url):
     res["4"] = ["PASS" if {"strict-transport-security", "x-content-type-options"} <= hk else "FAIL" if not have else "NOTE",
                 f"{len(have)}/6: {', '.join(have) or 'none'}"]
 
-    broken, check, malformed = [], [], []
+    broken, malformed, social = [], [], {}
     for l in dict.fromkeys(p.links):
         if re.match(r"https?://https?:", l, re.I) or ("@" in l and not l.lower().startswith(("mailto:", "http"))):
             malformed.append(l)
@@ -182,14 +201,18 @@ def audit(url):
         if not full.startswith("http"):
             continue
         if lh_.endswith(domain):
-            if len(broken) + len(check) < 40:  # ponytail: caps requests per lead, raise if sites are bigger
+            if len(broken) < 40:  # ponytail: caps requests per lead, raise if sites are bigger
                 st = fetch(full, method="HEAD")[0] or fetch(full)[0]
                 if st >= 400 or st == 0:
                     broken.append(f"{l} ({st})")
-        elif re.search(r"instagram|facebook", lh_) and fetch(full)[0] != 200:
-            check.append(l)
-    res["5"] = ["FAIL" if broken or malformed else "CHECK" if check else "PASS",
-                f"broken {broken[:3]}, malformed {malformed[:3]}, social to check {check[:2]}"]
+        elif re.search(SOCIAL, full, re.I) and len(social) < 8:
+            st, _, sb, _ = fetch(full)
+            social[full.rstrip("/")] = rule_social(lh_, st, sb)
+    res["5"] = ["FAIL" if broken or malformed else "PASS", f"broken {broken[:3]}, malformed {malformed[:3]}"]
+    dead = [u for u, v in social.items() if v == "FAIL"]
+    unsure = [u for u, v in social.items() if v == "CHECK"]
+    res["5a"] = ["N/A" if not social else "FAIL" if dead else "CHECK" if unsure else "PASS",
+                 f"dead {dead[:3]}, to check {unsure[:3]}, ok {[u for u, v in social.items() if v == 'PASS'][:3]}"]
 
     t = " ".join(p.title.split())
     bad_title = not t or len(t) > 60 or t.lower() in ("home", "início", "inicio", "página inicial")
@@ -207,13 +230,24 @@ def audit(url):
         except Exception:
             latest = None
         verdict = rule_wp(m.group(1), latest) if m and latest else "CHECK"
-        if exposed or xml:
+        php = re.search(r"PHP/(\d+\.\d+)", headers.get("X-Powered-By") or "")  # most hosts hide it
+        try:
+            with urllib.request.urlopen("https://www.php.net/releases/active.php", timeout=TIMEOUT) as r:
+                active = [b for branches in json.load(r).values() for b in branches]
+        except Exception:
+            active = None
+        php_old = bool(php and active) and rule_php(php.group(1), active) == "FAIL"
+        if exposed or xml or php_old:
             verdict = "FAIL"
-        res["7"] = [verdict, f"WP {m.group(1) if m else '?'} (latest {latest}), readme {exposed}, xmlrpc {xml}"]
+        res["7"] = [verdict, f"WP {m.group(1) if m else '?'} (latest {latest}), readme {exposed}, xmlrpc {xml}, "
+                             f"PHP {php.group(1) if php else 'hidden'}{' (unsupported)' if php_old else ''}"]
         try:
             with urllib.request.urlopen(urllib.request.Request(f"https://{host}/wp-json/wp/v2/posts?per_page=1", headers=UA), timeout=TIMEOUT) as r:
                 posts = json.load(r)
             newest = posts[0]["date"][:10] if posts else None
+            # an old post nobody can reach from the home page doesn't make the site look abandoned
+            if newest and urllib.parse.urlparse(posts[0]["link"]).path.strip("/") not in body and "/blog" not in body:
+                newest = None
         except Exception:
             newest = None
     else:
@@ -253,6 +287,13 @@ def selftest():
     assert rule_wp("6.8", "7.0") == "FAIL"
     assert rule_wp("5.9", "6.1") == "FAIL"
     assert rule_days(30, 30) == "FAIL" and rule_days(31, 30) == "PASS"
+    assert rule_php("7.4", ["8.2", "8.3"]) == "FAIL" and rule_php("8.3", ["8.2", "8.3"]) == "PASS"
+    assert rule_social("www.instagram.com", 200, "<div id=PolarisErrorRoot>") == "FAIL"
+    assert rule_social("www.instagram.com", 200, 'og:title" content="X (&#064;x)') == "PASS"
+    assert rule_social("www.instagram.com", 200, "<title>Instagram</title>") == "CHECK"
+    assert rule_social("www.facebook.com", 200, "") == "CHECK"
+    assert rule_social("maps.app.goo.gl", 404, "") == "FAIL"
+    assert rule_social("www.youtube.com", 200, "") == "PASS"
     p = Page()
     p.feed('<title> Home </title><meta name="description" content="x"><h1>a</h1><a href="https://wa.me/55">w</a>')
     assert p.title.strip() == "Home" and p.desc == "x" and p.h1 == 1 and p.links == ["https://wa.me/55"]

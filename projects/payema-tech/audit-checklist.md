@@ -23,12 +23,13 @@ Leads with no site: skip this pass. Go straight to the manual check-in.
 | 3a | Certificate | `echo \| openssl s_client -servername <domain> -connect <domain>:443 2>/dev/null \| openssl x509 -noout -enddate` | Valid, expires in > 30 days | Expired, wrong name, or ≤ 30 days |
 | 3b | One address only | `curl -sI https://<domain>` and `https://www.<domain>` | One redirects (301) to the other | Both answer 200 (duplicate site, fnp finding 2) |
 | 4 | **Security headers** | `curl -sI https://<domain>` | `Strict-Transport-Security` **and** `X-Content-Type-Options` present | None of HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy (fnp finding 1) |
-| 5 | **Broken links (home page)** | Extract `href`s from the home HTML, `curl -s -o /dev/null -w '%{http_code}'` each | 0 internal 4xx/5xx, no malformed links | Any internal 4xx/5xx, or a malformed link (`http://Https://`, email without `mailto:`). Instagram/Facebook often block bots: non-200 there → **CHECK** |
+| 5 | **Broken links (home page)** | Extract `href`s from the home HTML, `curl -s -o /dev/null -w '%{http_code}'` each | 0 internal 4xx/5xx, no malformed links | Any internal 4xx/5xx, or a malformed link (`http://Https://`, email without `mailto:`). Social links are check 5a |
+| 5a | **Social links** | Every Instagram, Facebook, TikTok, YouTube, LinkedIn and Google Maps link on the home page, fetched | Profile loads (Instagram: page has the `(@handle)` title; others: 200) | 404/410, or Instagram's "Profile isn't available" page (dead or renamed profile). Facebook and TikTok serve the same page either way → **CHECK**: tap them in the check-in |
 | 6 | **Title and description** | PageSpeed SEO audits, or the home HTML | `<title>` present, ≤ 60 characters, names the business or service; meta description present | Title missing, generic ("Home", "Início"), or > 60 characters; meta description missing |
 | 6a | One H1 on home | count `<h1` in the home HTML | Exactly 1 | 0 or more than 1 (fnp finding 6) |
 | 6b | Image alt text | PageSpeed `image-alt` audit | Passes | Fails (fnp finding 7) |
-| 7 | **Software age (WordPress only)** | HTML: `generator`, `ver=`; `curl -s -o /dev/null -w '%{http_code}' https://<domain>/readme.html`; `curl -s https://<domain>/xmlrpc.php`; compare with https://wordpress.org/download/releases/ | Core within the current major release | 2+ major versions behind, `/readme.html` answers 200, or `/xmlrpc.php` answers "XML-RPC server accepts POST requests only" (fnp medium finding) |
-| 8 | **Default or abandoned content** | home HTML and `/?p=1`: "Hello world!", "Olá, mundo!", "em construção", date of the newest post | None of them, newest post < 6 months (or no blog) | "Olá, mundo!"/"Hello world!" or "em construção" published, or newest post > 6 months |
+| 7 | **Software age (WordPress only)** | HTML: `generator`, `ver=`; `curl -s -o /dev/null -w '%{http_code}' https://<domain>/readme.html`; `curl -s https://<domain>/xmlrpc.php`; compare with https://wordpress.org/download/releases/ | Core within the current major release | 2+ major versions behind, `/readme.html` answers 200, `/xmlrpc.php` answers "XML-RPC server accepts POST requests only" (fnp medium finding), or the `X-Powered-By` header shows a PHP branch php.net no longer patches (https://www.php.net/releases/active.php). Most hosts hide PHP: then it's only noted as "hidden" |
+| 8 | **Default or abandoned content** | home HTML and `/?p=1`: "Hello world!", "Olá, mundo!", "em construção", date of the newest post | None of them, newest post < 6 months (or no blog; a post the home page doesn't link to doesn't count: Escola DOM's only post was from 2020 while its pages were edited in 2026-12) | "Olá, mundo!"/"Hello world!" or "em construção" published, or newest post > 6 months |
 | 11 | **Domain expiry** | `.com.br`: `curl -s https://rdap.registro.br/domain/<domain>`; others: `curl -s https://rdap.org/domain/<domain>`; read the `expiration` event | Expires in > 60 days | ≤ 60 days, or expired/parked |
 | 11a | Backups | not visible from outside | always **N/A** | — |
 
@@ -41,7 +42,7 @@ AI rules:
 
 ## Pass 2: manual check-in (about 8 min with a site, 5 without)
 
-Run it after the AI pass, on your phone and in an incognito window. Open the lead's tracker row with the AI results next to you.
+Run it after the AI pass, on your phone and in an incognito window. Open the lead's tracker row with the AI results next to you. The AI pass leaves this table as a to-do list on the lead's page: **ticked = PASS, unticked = FAIL**, with the reason in brackets ("not available" = it doesn't exist, e.g. no Maps profile). The last two items (confirm findings, set Audit/Stage) are actions, not checks.
 
 | # | Check | Tool | PASS rule | FAIL rule | Time |
 |---|---|---|---|---|---|
@@ -51,6 +52,7 @@ Run it after the AI pass, on your phone and in an incognito window. Open the lea
 | 2c | One-tap contact works | phone: tap the link the AI found | WhatsApp or the phone app opens | Nothing opens, or the wrong number | — |
 | 2d | Key info fast | phone | Prices or services, hours and address within 3 scrolls or 1 tap | Missing, or only inside an image | — |
 | 2e | Nothing blocks the page | phone | No pop-up on load, or it closes with one tap | Pop-up can't be closed, or covers the contact button | — |
+| 2f | Desktop view | computer browser | Layout loads whole | Blank blocks, overlapping or missing sections (screenshot it) | — |
 | 9 | **Found on Google** | Google (incognito): `<business name> curitiba` and `site:<domain>` | Own site or Business Profile in the first 3 results; `site:` shows ≥ 1 page | Only Instagram/directories show, or `site:` returns 0 | 1 min |
 | 10 | **Google Business Profile** | Google Maps, search the name | All of 10a–10e pass | Any one fails | 2 min |
 | 10a | Exists and claimed | Maps | Profile exists, no "Reivindicar esta empresa" link | No profile, or the claim link shows | — |
@@ -60,7 +62,7 @@ Run it after the AI pass, on your phone and in an incognito window. Open the lea
 | 10e | Reviews | Maps (count also in the tracker's **GBP reviews**) | ≥ 10 reviews and newest < 6 months old | < 10 reviews, or newest > 12 months old | — |
 | 12 | **Instagram link** | Instagram profile | Bio links to the site (no-site leads: to a page with services and prices) | No link, or only a bare WhatsApp/Linktree link | 30 s |
 | — | **Resolve CHECKs** | browser | Turn every CHECK from the AI pass into PASS or FAIL | — | 1 min |
-| — | **Confirm the 3 findings** | tracker row | Keep or swap the AI's draft findings using the full results. Take a screenshot of each finding you keep and add it to the lead's Notion page (phone app): the owner should be able to see it themselves. Then set **Audit** = `Checked`, confirm **Site state**, and move Stage to `2. Qualified` | — | 2 min |
+| — | **Confirm the 3 findings** | tracker row | Keep or swap the AI's draft findings using the full results. Take a screenshot of each finding you keep and add it to the lead's Notion page (phone app): the owner should be able to see it themselves. Then set **Audit** = `Checked`, confirm **Site state**, and move Stage to `2. Qualified`, and write your minutes in **Audit min** | — | 2 min |
 
 Leads with no site: do only 9, 10 and 12, then pick the findings. Default product fit: 1 (footprint site), plus 5 if the profile is weak.
 
@@ -74,7 +76,7 @@ Notes:
 1. List every FAIL.
 2. Rank by business impact, top first:
    1. **Can't be found or contacted:** no site, no or unclaimed Business Profile, not on Google for its own name, broken WhatsApp/phone link, wrong phone on Maps.
-   2. **Visitor sees a warning or a dead end:** "Não seguro", expired or expiring certificate, domain expiring, broken links, a pop-up that blocks the page.
+   2. **Visitor sees a warning or a dead end:** "Não seguro", expired or expiring certificate, domain expiring, broken links, a social link to a dead profile (5a), a pop-up that blocks the page.
    3. **Bad on a phone:** Performance < 70 or LCP > 4 s, sideways scroll, key info missing or only in images.
    4. **Google can't read it:** title/description missing or generic, no H1, `site:` = 0, duplicate www/non-www.
    5. **Hidden risk:** no security headers, old WordPress, exposed readme/xmlrpc. At most 1 hidden-risk finding, and only to fill the third slot (old WordPress first; headers alone are too abstract).
@@ -110,6 +112,7 @@ Use one sentence per finding: **what I saw** + **what it means for the business*
 | 3a certificate | O certificado de segurança do site vence em \<data>. Se não renovar, o navegador passa a mostrar um aviso de perigo. |
 | 11 domain | O domínio \<domínio> vence em \<data>. Se não for renovado, o site e os e-mails param. |
 | 5 links | Encontrei \<n> links quebrados na página inicial (por exemplo, \<qual>). |
+| 5a social | O link do \<Instagram> no site leva a um perfil que não existe mais. Quem clica pode achar que o estúdio fechou. |
 | 6 title | No Google, o site aparece com o título "\<título>", que não diz o que vocês fazem nem onde. |
 | 6a/6b structure | A página não tem um título principal que o Google reconheça e as fotos não têm descrição. Isso atrapalha aparecer nas buscas. |
 | 3b duplicate | O site abre em dois endereços diferentes (com e sem "www"). Para o Google são dois sites competindo entre si. |

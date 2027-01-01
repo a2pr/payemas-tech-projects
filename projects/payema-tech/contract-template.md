@@ -24,7 +24,7 @@ Nº `<AAAA-NN>` · Proposta nº `<AAAA-NN>` de `<data>` · `<Versão em revisão
 
 ## 1. Partes
 
-**CONTRATADA:** ANDRES ALEJANDRO PAYEMA RODRIGUEZ, empresário individual, nome fantasia **Payemas Tech**, CNPJ 39.890.150/0001-53, com sede em `<logradouro, número>`, bairro Aleixo, Manaus/AM, CEP 69060-020, neste ato representada por seu titular, e-mail a2payema.work@gmail.com, WhatsApp +55 41 99536-1821.
+**CONTRATADA:** ANDRES ALEJANDRO PAYEMA RODRIGUEZ, empresário individual, nome fantasia **Payemas Tech**, CNPJ 39.890.150/0001-53, com sede na Avenida Ephigênio Salles, 1299, bairro Aleixo, Manaus/AM, CEP 69060-020, neste ato representada por seu titular, e-mail a2payema.work@gmail.com, WhatsApp +55 41 99536-1821.
 
 **CONTRATANTE:** `<razão social ou nome>`, CNPJ/CPF `<número>`, com sede em `<endereço>`, representada por `<nome>`, e-mail `<email>`, WhatsApp `<número>`.
 

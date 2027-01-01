@@ -47,6 +47,11 @@ request for access
 
 - `/audit-pass` (start of week): AI audits 4 tracker leads with a site, marks 4 without; results in the Outreach
   tracker's Audit field + Check-in view. Rules: `projects/payema-tech/audit-checklist.md`
+- Lead check-in pages: ticked = PASS, unticked = FAIL with the reason in brackets, "not available" = doesn't exist.
+  Check-in time goes in **Audit min**; **Hours** is billable work at handover
+- Social link alive? Instagram always answers 200: a dead profile has `PolarisErrorRoot`, a live one an og:title with
+  `(@handle)`. Facebook/TikTok look the same live or dead, so a person taps them
+- WebSearch is not Google (US-only): audit check 9 (top 3 on Google) stays manual; use it only as a hint
 - PageSpeed API key: `PAGE_SPEED_INSIGHT_API_KEY` in the repo-root `.env` (gitignored); the keyless quota is usually
   exhausted ("Quota exceeded")
 - Domain free? `curl -s -o /dev/null -w '%{http_code}' https://rdap.registro.br/domain/<name>.com.br` (`.com`:

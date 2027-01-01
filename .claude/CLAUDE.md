@@ -41,6 +41,9 @@ request for access
   results
 - `content/YYYY-MM.md` - work summaries + post ideas from `/log-work` (mirrored to the private Notion page "Content ideas
   2027"); not a project
+- Drafting a post: write it into the idea page body in Notion and set Status Idea → Drafted → Posted; the user
+  pastes the Post link. Re-fetch the page before editing: the user edits the draft in Notion
+- Contracts live in `projects/payema-tech/contracts/`; idea "Source" fields may still cite the old flat path
 - PDFs in `projects/`: extract with `pdftotext -layout <file> -` (Read returns no text for them)
 
 ## Consultancy outreach

@@ -2,6 +2,7 @@
 
 Written 2026-12-28 to share with the accountant. Until there are answers, plans assume **30% tax, 70% revenue** on every product.
 Products and prices: `consultancy-agency.md`.
+Sent in Portuguese: `accountant-brief-pt.md` (also has the contract reviewer questions as 11–17), exported with the contract as `accountant-brief-pt.pdf` + `contrato-v2.1.pdf` (2027-01-01). This English file stays the source and gets the answers.
 
 ## What we're starting
 Web services for small businesses in Curitiba, invoiced from the existing Simples Nacional CNPJ. Clients are MEIs and other small companies. Payment is Pix only.
@@ -38,7 +39,7 @@ Payment terms: jobs of R$1,000 or less are paid 70% at the start and 30% on deli
 8. We'd pay partners (accountants, photographers) 10% of a first project by Pix. How do we record that? Do we need a nota or a RPA from them? Is it a deductible expense?
 
 ### Contract
-9. Can you review the fiscal clauses of the client contract (payment, notas, cancellation and refunds)? The contract's own reviewer questions are at the top of `contract-template.md` (v2). A lawyer reviews the full template later, before the first paid client.
+9. Can you review the fiscal clauses of the client contract (payment, notas, cancellation and refunds)? The contract's own reviewer questions are at the top of `contract-template.md` (v2.1, frozen 2027-01-01). A lawyer reviews the full template later, before the first paid client.
 10. If a client cancels after paying the first part, how do we handle the refund or the cancelled nota?
 
 ## Answers

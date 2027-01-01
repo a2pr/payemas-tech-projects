@@ -23,4 +23,5 @@ hc_ok() {
   [ "${DEBUG_MODE:-0}" = 1 ] || [ -z "${HC_PING_URL:-}" ] || curl -fsS -m 10 --retry 3 "$HC_PING_URL" >/dev/null || true
 }
 
-trap 'alert "unexpected error at line $LINENO (exit $?)"' ERR
+# Exit 1 on any unexpected error, so exit 2 keeps meaning "backup kept locally, Drive failed".
+trap 'rc=$?; alert "unexpected error at line $LINENO (exit $rc)"; exit 1' ERR

@@ -2,6 +2,8 @@
 
 Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 
+Status: **closed 2027-01-01.** First cron run verified (log + Drive), healthchecks up, ERR trap in `scripts/lib/alert.sh` exits 1. Commits 6948af4, 9a828d5 + the uncommitted alert.sh change. Results in Notion. Left for the human: `.env` RETENTION=6 and BACKUP_DIR out of the project root.
+
 ## Status (2026-12-25)
 - [x] Manual backup taken and validated.
 - [x] Monthly backup automated and tested end to end (details below).
@@ -9,7 +11,7 @@ Notion: https://app.notion.com/p/441d92dfb62981d18990ccec95136996
 - [ ] Open: set `RETENTION=6` in `.env` (it is `2`, so Drive keeps only 2 backups) and move `BACKUP_DIR` out of the project root.
 - Failure alerts: done 2026-12-27 via `scripts/lib/alert.sh` (Discord `#alerts` + healthchecks.io heartbeat). See `projects/alerting.md`.
 - Files backup (`wp-content`): moved to the migration project (rank 13). Connecting to the server is costly, so it is done once, with the inventory.
-- [ ] Later: verify the first scheduled run on 2027-01-01 (log and Drive folder).
+- [x] Verify the first scheduled run on 2027-01-01 (log and Drive folder). Done 2027-01-01: 136 s, 26 tables, drive=ok.
 - [x] SEO audit (2026-12-26): **59/100** overall (metadata 62, functionality 69, Lighthouse mobile perf 46). Report: `projects/focandonopositivo/seo-audit-2026-12-26.md`.
 - Moved out (Notion Todo, `docs/PRIORITY.md`), moved after the 2-month window on 2026-12-27 (no time constraint, current work is enough for now):
   - Rank 13: "PHP upgrade and migration to GCP or AWS". One project, because PHP is upgraded on the new server rather than in place. Aim: minimal maintenance. Remaining plan items 3-5 below now belong there.

@@ -24,7 +24,7 @@ Payment terms: jobs of R$1,000 or less are paid 70% at the start and 30% on deli
 3. What effective rate should we use for pricing today, and how does it change as revenue grows?
 
 ### Notas fiscais
-4. Which service code goes on the NFS-e (Curitiba) for each product: the site, the audit, hosting, the care plan, SEO?
+4. Which service code goes on the NFS-e (Manaus, where the CNPJ is registered) for each product: the site, the audit, hosting, the care plan, SEO?
 5. With split payments (70/30 or 50/50), do we issue one nota for each payment or one for the whole job?
 6. For monthly products, is one nota per month correct?
 

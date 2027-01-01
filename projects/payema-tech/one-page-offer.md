@@ -6,7 +6,7 @@ Copy for the public offer page linked from outreach messages and the printed one
 
 ---
 
-# Payema Tech · Sites para pequenos negócios de Curitiba
+# Payemas Tech · Sites para pequenos negócios de Curitiba
 
 **Seu Instagram funciona para quem já segue você. Um site faz você aparecer quando alguém em Curitiba procura no Google pelo que você faz.**
 
@@ -115,7 +115,7 @@ Sim. Os textos seguem as regras de publicidade da OAB e do CFM (conteúdo inform
 
 [Botão: Pedir minha auditoria grátis no WhatsApp → https://wa.me/5541995361821]
 
-Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacidade" with the link when `/privacidade` is live.]
+Payemas Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacidade" with the link when `/privacidade` is live.]
 
 ---
 
@@ -134,7 +134,7 @@ Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR [Add "· aviso de privacid
 1. Page moved to the top level, no parent: https://app.notion.com/p/447d92dfb62981d6b2ffee5b7079b4ba
 2. Publish to web with search engine indexing off (the company site gets the SEO later).
 3. Duplicate as template, comments and editing off for visitors.
-4. When the company site is live, keep this page and replace its content with one line + link to payematech.com.br (task in `company-site.md` Phase 5).
+4. When the company site is live, keep this page and replace its content with one line + link to payemastech.com.br (task in `company-site.md` Phase 5).
 5. Hours 9h–18h everywhere (GBP updated).
 6. "Com nota fiscal" stays; notify the accountant before the first proposal.
 7. Two screenshots inline under the wedance bullet: wedance.live home on a phone, then the PageSpeed Insights mobile scores (pagespeed.web.dev). If PSI stays under 99 after a second run, change the "99 a 100" copy. No cover. Done 2026-12-31: PSI gave 96 twice, copy changed to "96 a 100".

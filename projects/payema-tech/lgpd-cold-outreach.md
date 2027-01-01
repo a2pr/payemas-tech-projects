@@ -2,7 +2,7 @@
 
 Draft 2026-12-30, AI — needs human review
 
-What the law and the platforms say about Payema Tech contacting Curitiba businesses we've never spoken to, using contact data they published. **Not legal advice.** It summarises primary sources so Andres can decide what risk to accept. Items Andres must decide are marked **DECIDE**.
+What the law and the platforms say about Payemas Tech contacting Curitiba businesses we've never spoken to, using contact data they published. **Not legal advice.** It summarises primary sources so Andres can decide what risk to accept. Items Andres must decide are marked **DECIDE**.
 
 ## How it was checked
 - **Verified** = read on the live source page on 2026-12-30 (law text, ANPD guide PDF, DOU, WhatsApp policy, CFM PDF, Receita metadata PDF). Quotes are copied from that text.
@@ -57,7 +57,7 @@ Per source **(Interpretation)**:
 ## 4. Opt-out, rights and the channel for them
 - Art. 18 §2: "O titular pode opor-se a tratamento realizado com fundamento em uma das hipóteses de dispensa de consentimento, em caso de descumprimento ao disposto nesta Lei." **(Verified)** Art. 18 also gives access and deletion rights (IV: "anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade"). **(Verified)**
 - Small agents: Resolução CD/ANPD nº 2/2022 **(Verified, DOU)**, https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-2-de-27-de-janeiro-de-2022-376562019:
-  - Art. 2 I covers "microempresas, empresas de pequeno porte, startups..." (Payema Tech's Simples Nacional CNPJ likely qualifies; **DECIDE/confirm with the accountant** that revenue is under the LC 123/2006 limit).
+  - Art. 2 I covers "microempresas, empresas de pequeno porte, startups..." (Payemas Tech's Simples Nacional CNPJ likely qualifies; **DECIDE/confirm with the accountant** that revenue is under the LC 123/2006 limit).
   - Art. 11: small agents "não são obrigados a indicar o encarregado", but "§ 1º ... deve disponibilizar um canal de comunicação com o titular de dados".
   - Art. 9: the art. 37 record can be kept "de forma simplificada".
   - Art. 3 I: the benefits don't apply to "tratamento de alto risco". Our outreach (no sensitive data, no large scale) shouldn't be high risk. **(Interpretation)**
@@ -85,7 +85,7 @@ Reading **(Interpretation)**: a number on Google Maps was published for customer
 ## Do's and don'ts
 **Do**
 - Contact only through a channel the business published itself (Maps, its site, Instagram business bio).
-- Say in the first message who you are (name, Payema Tech, Curitiba), why you're writing, and where you got the contact.
+- Say in the first message who you are (name, Payemas Tech, Curitiba), why you're writing, and where you got the contact.
 - Put the opt-out line in every first message and every follow-up; honour it the same day.
 - Keep a "Não contatar" status in the tracker, with only the business name, the channel and the date. **(Interpretation: keeping this minimum is what lets you not contact them again)**
 - Keep tracker data to: business name, segment, neighbourhood, public business phone/email/Instagram, site, owner first name if public, findings, stage, dates.
@@ -109,14 +109,14 @@ For WhatsApp (end of every message):
 
 For email (footer of every email):
 > Encontrei seu contato no \<Google Maps / site / Instagram> de vocês. Se não quiser receber outros e-mails, é só responder "parar" e eu removo seu contato. Como tratamos dados: \<link do aviso de privacidade>.
-> Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR
+> Payemas Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR
 
 Reply when someone opts out:
 > Combinado, não vou mais entrar em contato. Desculpe o incômodo e obrigado pela atenção!
 
 ## First-message wording requirements
 Every first message (WhatsApp or email) must:
-1. Name the sender and the company: "Andres, da Payema Tech, de Curitiba".
+1. Name the sender and the company: "Andres, da Payemas Tech, de Curitiba".
 2. Say why: a quick look at the business's online presence, with the 3 findings.
 3. Say where the contact came from ("vi seu contato no Google Maps / no Instagram").
 4. Be about the business, not the person (no personal remarks).

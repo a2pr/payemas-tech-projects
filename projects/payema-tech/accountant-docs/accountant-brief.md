@@ -1,4 +1,4 @@
-# Accountant brief: Payema Tech consultancy
+# Accountant brief: Payemas Tech consultancy
 
 Written 2026-12-28 to share with the accountant. Until there are answers, plans assume **30% tax, 70% revenue** on every product.
 Products and prices: `consultancy-agency.md`.

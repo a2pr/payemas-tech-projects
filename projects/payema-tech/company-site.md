@@ -1,4 +1,4 @@
-# Company site (payematech.com)
+# Company site (payemastech.com)
 
 Notion: https://app.notion.com/p/43fd92dfb629812d9481c58aa482fd44
 Rank: 6 in `docs/PRIORITY.md`. Weeks 3–4 (2027-01-11 to 2027-01-22). Estimate: about 12–13 h (was 10 h; PT/EN/ES adds 2–3 h).
@@ -18,7 +18,7 @@ Status: not started. No repo yet (checked `~/Documents` on 2026-12-27).
   projects/focandonopositivo/{seo-audit-*,upgrade}.md ─────────┤ copy
   projects/alerting.md ───────────(backup is watched)─────────┤
                                                               ▼
-  portafoliov3 (template) ──copy once──▶  payematech repo (new)
+  portafoliov3 (template) ──copy once──▶  payemastech repo (new)
                                           /  /servicos  /casos/focandonopositivo  /contato  /404
                                           prerender → static HTML → host from rank 3
                                                               │
@@ -64,10 +64,10 @@ The site validates the same rules in the browser for UX only. The API is the tru
 |---|---|---|
 | Final prices, agency name, offer text (rank 3 steps 1–2) | Human | Business decisions. The site only publishes them. |
 | Pick the host (rank 3 hosting investigation) | Human | Payment and account. |
-| Register `payematech.com.br` at registro.br (R$40/year, CNPJ), DNS on registro.br's free DNS (Modo Avançado, up to 40 records). `payematech.com` at Stage 2 or later. Both were free on 2026-12-30 (RDAP 404) | Human | Decided 2026-12-30. registro.br over GoDaddy: GoDaddy renews `.com.br` at about US$30/year. Blocks the agency email, `/privacidade` and E1. |
-| Check Zoho Mail Forever Free (signup from Brazil, app), then create `contato@payematech.com.br`. Fallback: HostGator Baby email if it accepts the domain | Human | Free: 5 users, 1 domain, web/app only (no IMAP). Agency email for E1, the WhatsApp profile, the offer page and data requests. |
+| Register `payemastech.com.br` at registro.br (R$40/year, CNPJ), DNS on registro.br's free DNS (Modo Avançado, up to 40 records). `payemastech.com` at Stage 2 or later. Both were free on 2027-01-01 (RDAP 404) | Human | Decided 2026-12-30. registro.br over GoDaddy: GoDaddy renews `.com.br` at about US$30/year. Blocks the agency email, `/privacidade` and E1. |
+| Check Zoho Mail Forever Free (signup from Brazil, app), then create `contato@payemastech.com.br`. Fallback: HostGator Baby email if it accepts the domain | Human | Free: 5 users, 1 domain, web/app only (no IMAP). Agency email for E1, the WhatsApp profile, the offer page and data requests. |
 | DNS records for Zoho: MX, SPF, DKIM, DMARC | AI writes, Human enters | Cold emails from a new domain land in spam without them. |
-| Switch the email on the WhatsApp profile and the offer page from a2payema.work@gmail.com to contato@payematech.com.br when `/privacidade` is live | Human | Gmail is the interim address (decided 2026-12-30). |
+| Switch the email on the WhatsApp profile and the offer page from a2payema.work@gmail.com to contato@payemastech.com.br when `/privacidade` is live | Human | Gmail is the interim address (decided 2026-12-30). |
 | Ask the focandonopositivo owner for permission to show the site, plus a short quote | Human | Consultancy proof checklist requires it, and it is a relationship. |
 
 ### Phase 1: repo from the template (1.5 h)
@@ -99,7 +99,7 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | Task | Owner | Why |
 |---|---|---|
 | Contato: WhatsApp button, email, hours/area; form behind `VITE_LEAD_API_URL` with the fields above, client-side validation, honeypot, LGPD checkbox, privacy note | AI | Spec is fixed above. |
-| `/privacidade`: Payema Tech privacy notice (outreach + site form): who we are, data kept, legítimo interesse, 6-month retention, opt-out and data-request email. Text from the consultancy LGPD to-do (`consultancy-setup.md`) | AI | Cold outreach emails link here (`lgpd-cold-outreach.md`, decided 2026-12-30). |
+| `/privacidade`: Payemas Tech privacy notice (outreach + site form): who we are, data kept, legítimo interesse, 6-month retention, opt-out and data-request email. Text from the consultancy LGPD to-do (`consultancy-setup.md`) | AI | Cold outreach emails link here (`lgpd-cold-outreach.md`, decided 2026-12-30). |
 | Tests: form hidden when the env var is unset; payload shape matches the contract; error → WhatsApp fallback shown | AI | One check that fails if the contract drifts. |
 
 ### Phase 5: deploy (1.5 h)
@@ -108,7 +108,7 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | CI: test + build + deploy for the chosen host, failure → `discord-alert` action | AI | Reuses portafoliov3 `ci.yml` and the alerting action. |
 | DNS, host secrets (`SSH_*` or host token), `DISCORD_WEBHOOK_URL` | Human | Credentials. |
 | Search Console, submit sitemap, link from the agency Google Business Profile | Human | Google account. |
-| Replace the Notion offer page (https://app.notion.com/p/447d92dfb62981d6b2ffee5b7079b4ba) with one line: "Nosso site agora é payematech.com.br" + link. Don't delete it; old GBP/WhatsApp/message links point there. Swap the GBP and WhatsApp site fields to the new site | Human | Decided 2026-12-31 (`one-page-offer.md`). |
+| Replace the Notion offer page (https://app.notion.com/p/447d92dfb62981d6b2ffee5b7079b4ba) with one line: "Nosso site agora é payemastech.com.br" + link. Don't delete it; old GBP/WhatsApp/message links point there. Swap the GBP and WhatsApp site fields to the new site | Human | Decided 2026-12-31 (`one-page-offer.md`). |
 | Fill the Notion Results: live URL, Lighthouse score | Human | Notion edits are the Human's. |
 
 ### Later (rank 7, not counted in the 10 h)

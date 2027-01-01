@@ -13,7 +13,7 @@ Texts to paste into the WhatsApp Business app: profile, category, catalogue, gre
 
 ## Profile
 
-**Nome:** Payema Tech
+**Nome:** Payemas Tech
 
 **Recado / About** (limit 139; this one: 87)
 > Sites, auditoria e manutenção para pequenos negócios de Curitiba. Seg a sex, 9h às 18h.
@@ -24,7 +24,7 @@ Texts to paste into the WhatsApp Business app: profile, category, catalogue, gre
 **Endereço:** Curitiba, PR (service-area business, no public street address).
 **Telefone:** +55 41 99536-1821 (WhatsApp Business, https://wa.me/5541995361821)
 **Horário:** Segunda a sexta, 9:00-18:00. Sábado e domingo: fechado.
-**E-mail:** a2payema.work@gmail.com (switch to contato@payematech.com.br when `/privacidade` is live, see `company-site.md`)
+**E-mail:** a2payema.work@gmail.com (switch to contato@payemastech.com.br when `/privacidade` is live, see `company-site.md`)
 **Site:** https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba (up to 2 sites)
 **Faixa de preço:** skip it (the app's ranges don't match one-off packages).
 
@@ -50,7 +50,7 @@ Description lengths: 382, 332, 241, 249 and 321 characters; names 10-33. The **P
 Images: one simple card per item (product name + price) in the agency's colours. [Human makes them.]
 
 ## Greeting message (new contacts, or after 14 days without messages)
-> Oi! Aqui é o Andres, da Payema Tech. Obrigado pela mensagem. Me conta o nome do seu negócio e o endereço do site ou do Instagram, que eu já dou uma olhada. Atendo de segunda a sexta, das 9h às 18h.
+> Oi! Aqui é o Andres, da Payemas Tech. Obrigado pela mensagem. Me conta o nome do seu negócio e o endereço do site ou do Instagram, que eu já dou uma olhada. Atendo de segunda a sexta, das 9h às 18h.
 
 ## Away message
 Schedule: **"Fora do horário de atendimento"** (uses the hours above: Mon-Fri 9-18).
@@ -78,7 +78,7 @@ Shortcuts: short, lowercase, no accents. Type "/" in a chat to pick one.
 | /proposta | Posso te mandar a proposta por escrito até \<dia>? Ela vale por 15 dias. |
 | /seg1 | Oi, \<nome>! Só passando para saber se viu minha mensagem sobre o \<estúdio>. Se fizer sentido, te explico em 10 minutos por aqui mesmo. Se não quiser mais mensagens, é só responder "parar". |
 | /seg2 | Oi, \<nome>! Última mensagem, prometo. Se um dia quiserem resolver esses pontos ou aparecer melhor no Google, é só me chamar aqui. Bom trabalho! |
-| /checkin | Oi, \<nome>! Aqui é o Andres, da Payema Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade>. Se for um bom momento agora, te explico em 10 minutos. Se não quiser mais receber mensagens minhas, é só responder "parar". |
+| /checkin | Oi, \<nome>! Aqui é o Andres, da Payemas Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade>. Se for um bom momento agora, te explico em 10 minutos. Se não quiser mais receber mensagens minhas, é só responder "parar". |
 | /parar | Combinado, não vou mais entrar em contato. Desculpe o incômodo! |
 
 The first messages (templates A1-A5) aren't quick replies on purpose: each one carries that lead's own 3 findings. The `<...>` placeholders in /seg1, /seg2, /checkin and /proposta have to be edited before sending.

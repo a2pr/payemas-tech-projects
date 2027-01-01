@@ -5,7 +5,7 @@ Draft 2026-12-30, AI — needs human review
 First WhatsApp and email with the 3 audit findings, two follow-ups, the call/visit script and the 90-day check-in. Built on the drafts in the Notion outreach page (https://app.notion.com/p/444d92dfb62981e4b80ec906bffc30b8), the workflow and prices in `consultancy-agency.md`, the findings from `audit-checklist.md` and the rules in `lgpd-cold-outreach.md`. Rewrite in your own voice before using.
 
 ## Placeholders
-`<nome>` owner's first name (only if public, otherwise drop it) · `<estúdio>` business name · `<serviço>` dança / pilates / yoga / funcional · `<bairro>` · `<achado 1-3>` sentences from the audit-checklist sentence bank · `<fonte>` Google Maps / Instagram / site · `<link wa>` https://wa.me/5541995361821 (+55 41 99536-1821, from 2026-12-30) · `<email>` agency email (a2payema.work@gmail.com until `/privacidade` is live, then contato@payematech.com.br) · `<link aviso>` privacy notice (`payematech.com.br/privacidade`, company site) · `<link oferta>` public one-page offer
+`<nome>` owner's first name (only if public, otherwise drop it) · `<estúdio>` business name · `<serviço>` dança / pilates / yoga / funcional · `<bairro>` · `<achado 1-3>` sentences from the audit-checklist sentence bank · `<fonte>` Google Maps / Instagram / site · `<link wa>` https://wa.me/5541995361821 (+55 41 99536-1821, from 2026-12-30) · `<email>` agency email (a2payema.work@gmail.com until `/privacidade` is live, then contato@payemastech.com.br) · `<link aviso>` privacy notice (`payemastech.com.br/privacidade`, company site) · `<link oferta>` public one-page offer
 
 ## Timing (workflow stage 3, then Nurture)
 
@@ -26,7 +26,7 @@ Every message we start carries the opt-out line; replies inside a conversation t
 ## A. First WhatsApp message
 
 ### A1. Dance / pilates / yoga, has a site (main)
-> Oi, \<nome>! Sou o Andres, da Payema Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida no site do \<estúdio>. Encontrei 3 pontos que podem estar fazendo vocês perderem alunos:
+> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida no site do \<estúdio>. Encontrei 3 pontos que podem estar fazendo vocês perderem alunos:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
@@ -37,7 +37,7 @@ Every message we start carries the opt-out line; replies inside a conversation t
 > Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
 
 ### A2. Dance / pilates / yoga, no site
-> Oi, \<nome>! Sou o Andres, da Payema Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e procurei o \<estúdio> no Google como um aluno novo faria. Reparei em 3 coisas:
+> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e procurei o \<estúdio> no Google como um aluno novo faria. Reparei em 3 coisas:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
@@ -51,12 +51,12 @@ Every message we start carries the opt-out line; replies inside a conversation t
 Default for every cold lead (decided 2026-12-30). A1/A2 (findings in the first message) only for warm or referred leads. Send the findings only after a yes.
 
 Dance / pilates / yoga:
-> Oi, \<nome>! Sou o Andres, da Payema Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida na presença online do \<estúdio>. Encontrei 3 pontos que valem a pena corrigir. Posso te mandar aqui?
+> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida na presença online do \<estúdio>. Encontrei 3 pontos que valem a pena corrigir. Posso te mandar aqui?
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
 
 Law firms / health (no wedance line):
-> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payema Tech, de Curitiba. Trabalho com sites para \<escritórios / consultórios>. Vi o contato de vocês no \<fonte> e dei uma olhada rápida na presença online do \<escritório / consultório>. Encontrei 3 pontos que valem a pena corrigir. Posso te mandar aqui?
+> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payemas Tech, de Curitiba. Trabalho com sites para \<escritórios / consultórios>. Vi o contato de vocês no \<fonte> e dei uma olhada rápida na presença online do \<escritório / consultório>. Encontrei 3 pontos que valem a pena corrigir. Posso te mandar aqui?
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
 
@@ -65,7 +65,7 @@ After a yes: send the 3 findings without the opt-out paragraph (they agreed to t
 ### A4. Law firms (OAB Provimento 205/2021)
 Cold: the findings message after a yes to A3. Warm/referred: the first message.
 Differences: no "perder clientes" / "mais clientes", no promised results, no wedance line (wrong proof for this segment). Their own site can't show fees, so don't pitch prices on the site.
-> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payema Tech, de Curitiba. Trabalho com sites e manutenção técnica para escritórios. Vi o contato do escritório no \<fonte> e fiz uma verificação técnica rápida do site. Encontrei 3 pontos:
+> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payemas Tech, de Curitiba. Trabalho com sites e manutenção técnica para escritórios. Vi o contato do escritório no \<fonte> e fiz uma verificação técnica rápida do site. Encontrei 3 pontos:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
@@ -80,7 +80,7 @@ Pick findings from levels 2, 4 and 5 (warnings, Google, hidden risk). Avoid spee
 ### A5. Health professionals (CFM 2.336/2023, from month 2)
 Cold: the findings message after a yes to A3. Warm/referred: the first message.
 Differences: no promised results; mention the council fields, which many sites miss (name + CRM + "MÉDICO" and RQE on every piece, art. 4). Only for doctors; dentists (CFO) and psychologists (CRP) not checked yet.
-> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payema Tech, de Curitiba. Trabalho com sites para consultórios. Vi o contato no \<fonte> e fiz uma verificação rápida da presença online do consultório. Encontrei 3 pontos:
+> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payemas Tech, de Curitiba. Trabalho com sites para consultórios. Vi o contato no \<fonte> e fiz uma verificação rápida da presença online do consultório. Encontrei 3 pontos:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
@@ -95,14 +95,14 @@ Possible extra finding for doctors: "O site não mostra o CRM e o RQE em todas a
 ---
 
 ## E1. First email
-Cold emails keep the 3 findings in the first email (WhatsApp's opt-in rule doesn't apply). Send only once `/privacidade` is live and from contato@payematech.com.br (decided 2026-12-30).
+Cold emails keep the 3 findings in the first email (WhatsApp's opt-in rule doesn't apply). Send only once `/privacidade` is live and from contato@payemastech.com.br (decided 2026-12-30).
 
 **Assunto:** 3 pontos no site do \<estúdio>
 (no-site version: **Assunto:** \<estúdio> no Google: 3 pontos)
 
 > Olá, \<nome>,
 >
-> Sou o Andres, da Payema Tech, aqui de Curitiba. Trabalho com sites para \<estúdios / escritórios / consultórios> (fiz o site do wedance.live). Dei uma olhada rápida na presença online do \<estúdio> e encontrei 3 pontos que valem a pena corrigir:
+> Sou o Andres, da Payemas Tech, aqui de Curitiba. Trabalho com sites para \<estúdios / escritórios / consultórios> (fiz o site do wedance.live). Dei uma olhada rápida na presença online do \<estúdio> e encontrei 3 pontos que valem a pena corrigir:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
@@ -112,11 +112,11 @@ Cold emails keep the 3 findings in the first email (WhatsApp's opt-in rule doesn
 >
 > Abraço,
 > Andres
-> Payema Tech · \<link oferta>
+> Payemas Tech · \<link oferta>
 >
 > ---
 > Encontrei seu contato no \<fonte> de vocês. Se não quiser receber outros e-mails, é só responder "parar" e eu removo seu contato. Como tratamos dados: \<link aviso>.
-> Payema Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR
+> Payemas Tech · CNPJ 39.890.150/0001-53 · Curitiba/PR
 
 Law firms: drop the wedance line, use "Olá, Dr(a). \<sobrenome>", and the A4 wording. Health: A5 wording.
 
@@ -159,7 +159,7 @@ Then set the lead to "Não contatar" in the tracker, the same day.
 **Goal:** understand goals, budget and who decides; leave with a yes to a proposal (sent within 48 h, valid 15 days).
 
 ### 1. Opening (1 min)
-> Obrigado pelo tempo. Sou o Andres, da Payema Tech. Trabalho só com pequenos negócios aqui de Curitiba: sites, manutenção e Google. Queria entender como vocês trabalham hoje e depois te mostro os 3 pontos com calma. Pode ser?
+> Obrigado pelo tempo. Sou o Andres, da Payemas Tech. Trabalho só com pequenos negócios aqui de Curitiba: sites, manutenção e Google. Queria entender como vocês trabalham hoje e depois te mostro os 3 pontos com calma. Pode ser?
 
 ### 2. Their situation (5-10 min, listen more than talk)
 - Como os alunos/clientes novos chegam até vocês hoje? (Instagram, indicação, Google, passando na frente)
@@ -217,7 +217,7 @@ If no: "Tudo bem. Posso te mandar uma mensagem daqui a uns 3 meses para ver como
 Only with something new: a new finding on their site, a case study, or a sample site. If there's nothing new, skip and set another +90 days.
 
 WhatsApp:
-> Oi, \<nome>! Aqui é o Andres, da Payema Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade: achado novo / o ponto X continua igual / terminei um projeto parecido para um estúdio: \<link case>>. Se for um bom momento agora, te explico em 10 minutos.
+> Oi, \<nome>! Aqui é o Andres, da Payemas Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade: achado novo / o ponto X continua igual / terminei um projeto parecido para um estúdio: \<link case>>. Se for um bom momento agora, te explico em 10 minutos.
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar".
 
@@ -235,6 +235,6 @@ Decided in the 2026-12-30 grill session:
 2. ~~**wedance.live**~~ Named as your work, in A1/A2/A3 for studios; not for law/health.
 3. ~~**Half-price setup**~~ 70/30 as written (R$600: R$420 + R$180).
 4. ~~**Opt-out on C**~~ Decided 2026-12-30: yes, every message carries it.
-5. ~~**Email and privacy link**~~ contato@payematech.com.br (Zoho Free) and `payematech.com.br/privacidade`; Gmail until then, E1 waits. See `company-site.md`.
+5. ~~**Email and privacy link**~~ contato@payemastech.com.br (Zoho Free) and `payemastech.com.br/privacidade`; Gmail until then, E1 waits. See `company-site.md`.
 6. ~~**A3 vs A1/A2**~~ Decided 2026-12-30: A3 for cold leads, A1/A2 for warm or referred leads.
 7. ~~**Product 2 quote**~~ The formula stays internal.

@@ -4,7 +4,7 @@ Notion: https://app.notion.com/p/43fd92dfb62981f78b3eca743ec6cb7c
 Window: weeks 5–6 (from about 2027-01-25). Starts when rank 7 (serverless lead API) is deployed and about 10 manual audits are done (outreach gets there around week 4).
 
 ## Goal
-- A local business enters its URL on payematech.com and gets speed, SEO and mobile scores plus 3 findings in plain Portuguese. It's the lead magnet from `projects/payema-tech/consultancy-agency.md`.
+- A local business enters its URL on payemastech.com and gets speed, SEO and mobile scores plus 3 findings in plain Portuguese. It's the lead magnet from `projects/payema-tech/consultancy-agency.md`.
 - It automates the 15-minute manual audit (consultancy setup step 2), which was already tested by hand on focandonopositivo (`projects/focandonopositivo/seo-audit-2026-12-26.md`) and about 10 outreach leads.
 - **Reuse, don't build:** Google's PageSpeed Insights API v5 runs Lighthouse for us. One call gives the performance, SEO, accessibility and best-practices scores, the Core Web Vitals, and every failed audit. The only custom check is one `fetch` of the site for HTTPS and security headers.
 - **In scope:** an audit endpoint, a findings table in Portuguese, the form and report page (HTML), the lead hand-off, and a follow-up message template.
@@ -12,7 +12,7 @@ Window: weeks 5–6 (from about 2027-01-25). Starts when rank 7 (serverless lead
 
 ## How it connects
 ```
- payematech.com/auditoria (static page)           Lead API repo (rank 7, AWS Lambda)
+ payemastech.com/auditoria (static page)           Lead API repo (rank 7, AWS Lambda)
  ┌──────────────────────────────┐  POST /audit   ┌─────────────────────────────────────┐
  │ form: URL, name, WhatsApp/   │ ─────────────▶ │ audit handler (new route)           │
  │       email, LGPD consent    │                │  1. validate + spam check (reused)  │

@@ -22,6 +22,15 @@ GBP growth (services, photos, reviews) ◀── first clients' reviews
 - [ ] Answer the 2 open questions at the bottom of `lgpd-cold-outreach.md` (Human)
 - [ ] Deferred (doesn't block outreach): accountant confirms the CNPJ is under the LC 123/2006 limit (small-agent rules); lawyer review of `lgpd-cold-outreach.md` (Human)
 
+## Profile rename to Payemas Tech (before 2027-01-04, decided 2027-01-01)
+The registered nome fantasia is Payemas Tech; public profiles still say Payema Tech. Match them before the first outreach message.
+- [ ] WhatsApp Business: profile name → Payemas Tech; greeting, away message and `/checkin` quick reply text (`whatsapp-business.md`) (Human)
+- [ ] Google Business Profile: name → Payemas Tech, description first line (`gbp.md`). A name edit goes back to Google's review; do it now, before reviews pile up, and don't touch other fields in the same edit (Human)
+- [ ] Notion offer page: title → "Payemas Tech · Sites para pequenos negócios de Curitiba" (`one-page-offer.md`). Check the old public link still opens after the slug changes (it resolves by page id); if it does, GBP and WhatsApp links can stay (Human, AI checks the link)
+- [ ] Printed one-pager and any logo/cover image with the old name: redo (Human)
+- [ ] Register `payemastech.com.br` (not payematech), `company-site.md` Phase 1 (Human)
+- [ ] Notion pages mirroring these files: search for "Payema Tech" and update public-facing text (AI)
+
 ## Weekly outreach (from 2027-01-04)
 - [ ] Every week: 8 leads (4 site leads via `/audit-pass` + 4 no-site leads), 8 contacts, follow-ups (Human; AI pre-fills audit findings)
 - [ ] 5 referral partners in the first month: accountants, photographers, social media managers (Human)
@@ -41,7 +50,7 @@ GBP growth (services, photos, reviews) ◀── first clients' reviews
 - [ ] Onboarding form (Google Forms or Notion): LGPD notice + consent, sections by product (product 1 includes the look-and-ideas questions from `client-checklists.md`), no passwords. See Client terms in `consultancy-agency.md` (AI drafts, Human reviews)
 - [ ] Privacy policy + cookie notice template (PT) for client sites: every product 1 site gets it, product 2 adds it if missing (AI drafts)
 - [ ] Google Business Profile verification guide (PDF + video) for the first product 5 client (AI writes the PDF; Human video)
-- [ ] First client: run the full workflow, ask for a Google review on the Payema Tech Business Profile, start the care plan (plan step 7)
+- [ ] First client: run the full workflow, ask for a Google review on the Payemas Tech Business Profile, start the care plan (plan step 7)
 - [ ] Regulated-segment checklist (CFM/OAB) when the first health or law client signs (AI drafts, Human reviews; decided 2027-01-01)
 
 ## Results

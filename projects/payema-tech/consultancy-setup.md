@@ -58,13 +58,13 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
   - [x] Site: public offer link added 2026-12-31, later the company site
   - [ ] Catalogue, greeting, away message, quick replies
 - ~~Answer the "Open questions for Andres" at the bottom of each file~~ Only `lgpd-cold-outreach.md` has open ones left: moved to rank 4 (2026-12-31)
-- ~~LGPD before cold outreach (before 2027-01-18)~~ Moved to rank 4, `consultancy-operations.md` (2026-12-31). Done here: data-request channel (Gmail until `/privacidade`, then contato@payematech.com.br) and 6-month retention (2026-12-30)
+- ~~LGPD before cold outreach (before 2027-01-18)~~ Moved to rank 4, `consultancy-operations.md` (2026-12-31). Done here: data-request channel (Gmail until `/privacidade`, then contato@payemastech.com.br) and 6-month retention (2026-12-30)
 
 ## Phase 0: decisions (week 1, 0.5 h) — done 2026-12-28 except the accountant brief
 
 | Task | Owner | Why |
 |---|---|---|
-| ~~CNPJ, referral fee, name, languages~~ Done 2026-12-28: the existing Simples Nacional CNPJ, 10% one-off referral fee, **Payema Tech**, PT at launch (EN/ES on demand). See Decisions in the project file | Human | Done. |
+| ~~CNPJ, referral fee, name, languages~~ Done 2026-12-28: the existing Simples Nacional CNPJ, 10% one-off referral fee, **Payemas Tech**, PT at launch (EN/ES on demand). See Decisions in the project file | Human | Done. |
 | Send `accountant-brief.md` to the accountant with the contract draft (2027-01-04; the accountant is back that day). Filling in the answers (effective rate, nota fiscal per product) is rank 4 | Human | Replaces the 30% tax assumption. |
 
 ## Phase 1: investigation and prices (week 1, 4 h)
@@ -134,3 +134,6 @@ Hosting setup (step 5 in the project file) moved to rank 4's first-client sectio
 12. Reviewer: the accountant first, a lawyer only if flagged. Changed 2027-01-01 (contract v2): one lawyer review of the template before the first paid client, in rank 4; setup closes on the accountant's review.
 13. If the review is late, rank 3 stays open and rank 4 starts 2027-01-04 anyway.
 14. Dates: drafts 2027-01-01, your review 01-02/03, brief + contract sent 01-04 (the accountant is back that day), target close 2027-01-15.
+
+## Decided (2027-01-01, brand name)
+1. One name everywhere: **Payemas Tech**, the registered nome fantasia (CNPJ 39.890.150/0001-53). "Payema Tech" is retired on public profiles. Domain and email follow: `payemastech.com.br`, `contato@payemastech.com.br` (`payemastech.com` later). Both domains free on 2027-01-01 (RDAP 404). Profile changes: `consultancy-operations.md` → Profile rename.

@@ -141,7 +141,7 @@ flowchart TD
 | 6. Won | Contract signed, first Pix paid (50%, or 70% up to R$1.000), nota fiscal issued | Payment received | 1–3 days |
 | 7. Onboarding | Kickoff checklist: access (domain, hosting, Google, Instagram), logo, photos, texts, a WhatsApp group with the client | Everything received | ≤1 week |
 | 8. Delivery | Build or fix, one review round with the client, final check (Lighthouse, mobile, links, forms) | Client approves | 1–2 weeks |
-| 9. Handover | After approval: the rest by Pix (50%, or 30% up to R$1.000), nota fiscal, then go live the same day. Training video, before/after numbers. Ask for a Google review on the Payema Tech Business Profile and permission to quote it and use the project as a case study. Fill in Hours on the tracker | Paid | 1 day |
+| 9. Handover | After approval: the rest by Pix (50%, or 30% up to R$1.000), nota fiscal, then go live the same day. Training video, before/after numbers. Ask for a Google review on the Payemas Tech Business Profile and permission to quote it and use the project as a case study. Fill in Hours on the tracker | Paid | 1 day |
 | 10. Recurring client | Hosting / care plan starts. Monthly: Pix billing at the start of the month, updates, backup check, a short report | Ongoing | monthly |
 | 11. Review and grow | Every 3 months: review the numbers, suggest the next step (SEO add-on, booking, new pages). Ask for a referral | Upsell, referral, or keep as is | quarterly |
 
@@ -197,7 +197,7 @@ For each project (focandonopositivo, cadamuroxpayema, wedance, andrespayema.com)
 | Domain 1 | 2027-05-02 | US$22.99 (R$131) | R$11 |
 | Domain 2 | 2027-06-24 | R$65 | R$5 |
 | Domain 3 | 2027-08-04 | R$340.27 | R$28 |
-| payematech.com.br (registro.br, added 2026-12-30) | on registration | R$40 | R$3 |
+| payemastech.com.br (registro.br, added 2026-12-30) | on registration | R$40 | R$3 |
 | **Total** | | **R$1,738** | **R$145** |
 
 - Domain 4 (R$65) renews 2028-08-03, so it isn't counted in 2027.
@@ -237,7 +237,7 @@ Tracked as PRIORITY rank 3 (steps 1, 2, 4, 5 = setup, `consultancy-setup.md`), r
 8. Every month, record the workflow numbers, revenue, hours and clients on the Notion page.
 
 ## Decisions (grill session 2026-12-28)
-- **Company:** Payema Tech, invoiced from the existing **Simples Nacional** CNPJ 39.890.150/0001-53 (not MEI). The CNPJ is also the Pix key.
+- **Company:** Payemas Tech, invoiced from the existing **Simples Nacional** CNPJ 39.890.150/0001-53 (not MEI). The CNPJ is also the Pix key.
 - **Tax:** plan every price as **30% tax / 70% revenue** until the accountant confirms the real rate (`accountant-brief.md`).
 - **Languages:** PT only at launch. EN/ES are added when a lead asks for them.
 - **Goal:** 1 paying client in Q1 2027 (by 2027-03-31). Revenue goals get revisited later. Paid client work comes before every PRIORITY rank that isn't tied to a date.

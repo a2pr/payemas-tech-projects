@@ -6,7 +6,7 @@ Workflow stages 5 (Proposal), 7 (Onboarding) and 9 (Handover) from `consultancy-
 
 ## 1. Proposal (PT, stage 5)
 
-Send within 48 h of the call as a Notion page (duplicate the template, share the link; Notion's Export → PDF if the client wants a file), with a short WhatsApp message. Once the company site is live: `payematech.com.br/proposta/<random code>` instead (rank 6, `company-site.md`). Follow up on day 3 and day 10. Valid 15 days; expired or rejected → Lost in the tracker with the reason, then Nurture.
+Send within 48 h of the call as a Notion page (duplicate the template, share the link; Notion's Export → PDF if the client wants a file), with a short WhatsApp message. Once the company site is live: `payemastech.com.br/proposta/<random code>` instead (rank 6, `company-site.md`). Follow up on day 3 and day 10. Valid 15 days; expired or rejected → Lost in the tracker with the reason, then Nurture.
 
 Number: `<AAAA-NN>`, the year plus a sequence (`2027-01`, `2027-02`…). The contract uses the same number and its Anexos are I, II… under it. Write it in the tracker row's **Notes** field.
 
@@ -64,7 +64,7 @@ Don't put the annual prepay (12 for 11) here: it's offered at delivery.
 - [ ] First Pix received (50%, or 70% up to R$1.000). Product 2: only after the access check passed
 - [ ] Nota fiscal issued for the first payment
 - [ ] Update the client's tracker row: **Stage** = `6. Won`, **Value (BRL)** = the signed amount, **Product fit** = the products bought, **Next step** = "Kickoff" with **Next step date** = the kickoff day
-- [ ] Create a WhatsApp group for the project, named "\<estúdio> · Payema Tech": you, the client and anyone who sends material or approves text (for example a receptionist or partner). Material, approvals and the day 7/14/21 reminders all go there, so nothing gets lost in private chats. If only the owner is involved, the normal chat is enough
+- [ ] Create a WhatsApp group for the project, named "\<estúdio> · Payemas Tech": you, the client and anyone who sends material or approves text (for example a receptionist or partner). Material, approvals and the day 7/14/21 reminders all go there, so nothing gets lost in private chats. If only the owner is involved, the normal chat is enough
 
 ### Kickoff (day 0)
 - [ ] Questionnaire sent first (the onboarding form, rank 4; until then, the list below by WhatsApp), with the LGPD notice and consent. A call only if the client has questions
@@ -132,7 +132,7 @@ Don't put the annual prepay (12 for 11) here: it's offered at delivery.
 - [ ] Before/after numbers sent, against the kickoff snapshot (PSI score, load time, Google presence)
 - [ ] Source code by Google Drive, **only if fully paid**. Half-price setup: after 6 months from go-live or after the deferred balance is paid
 - [ ] Hosting or care plan start date confirmed; annual prepay (12 for 11) offered
-- [ ] Ask for a Google review on the Payema Tech Business Profile, plus written permission to quote it on the site and use the project as a case study
+- [ ] Ask for a Google review on the Payemas Tech Business Profile, plus written permission to quote it on the site and use the project as a case study
 - [ ] Referral from a partner? Pay the 10% referral fee after this last payment
 - [ ] Fill in **Hours** (real hours worked) on the tracker row. The first 2–3 clients correct the hour estimates in `consultancy-agency.md`
 - [ ] Tracker: Stage `10. Recurring`, or Nurture if no plan; next step = first monthly report by the 5th, or the 90-day review
@@ -153,7 +153,7 @@ Contract clause 14. Start the day the client says they're leaving (after the not
 - [ ] Tracker: note why they left; Nurture +90 days
 
 ## Decided (grill session 2027-01-01)
-1. Proposal: a Notion page per proposal, shared by link, PDF via Notion's export. After the company site launches: `payematech.com.br/proposta/<random code>`, unlinked, noindex, print stylesheet for "Salvar como PDF" (task in `company-site.md`).
+1. Proposal: a Notion page per proposal, shared by link, PDF via Notion's export. After the company site launches: `payemastech.com.br/proposta/<random code>`, unlinked, noindex, print stylesheet for "Salvar como PDF" (task in `company-site.md`).
 2. "Aceito" on WhatsApp accepts; the contract goes out that day; work starts after the gov.br signature and the first Pix.
 3. One number `AAAA-NN` for the proposal and the contract, Anexos I, II… under it, written on the tracker row.
 4. Product 1 proposals always show the full price and the half-price option.
@@ -162,7 +162,7 @@ Contract clause 14. Start the day the client says they're leaving (after the not
 7. "Before" snapshot at kickoff (product 1: Google search + Business Profile; product 2: PSI).
 8. Approval → second Pix → go live the same day.
 9. One generic training video per product, recorded once.
-10. Testimonial = Google review on the Payema Tech Business Profile + permission to quote; a workflow step (stage 9).
+10. Testimonial = Google review on the Payemas Tech Business Profile + permission to quote; a workflow step (stage 9).
 11. **Hours** number property on the Outreach tracker, filled in at handover.
 12. Regulated segments: the inline CFM/OAB lines for now; full checklist with the first health or law client.
 13. When a client leaves, our hosting stays up for at most 14 days after the handover (contract 14.1).

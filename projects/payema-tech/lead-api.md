@@ -13,7 +13,7 @@ Status: **planned**. Starts after L2 (end of week 3) and once the rank 6 contact
 
 ## How everything connects
 ```
-  payematech.com contact form (rank 6)         audit tool (rank 8, later)
+  payemastech.com contact form (rank 6)         audit tool (rank 8, later)
         │ POST /leads {source:"site",...}            │ {source:"audit",...}
         └──────────────────────┬─────────────────────┘
                                ▼
@@ -46,7 +46,7 @@ Reuse for rank 8 and 9:
 Order: phase 1 (Human) and phase 2 (AI) in parallel → 3 → 4 → 5.
 
 ### Phase 1: Accounts and secrets (Human, ~45 min)
-- [ ] **Create a personal Payema Tech AWS account.** The CLI on this machine runs as IAM user `local-aws-test`, which is probably a work account (2026-12-27), so don't use it. Set up a separate CLI profile (`aws configure --profile payema`) and use `--aws-profile payema` in every deploy command. Rank 9 uses the same account. Why Human: login and billing.
+- [ ] **Create a personal Payemas Tech AWS account.** The CLI on this machine runs as IAM user `local-aws-test`, which is probably a work account (2026-12-27), so don't use it. Set up a separate CLI profile (`aws configure --profile payema`) and use `--aws-profile payema` in every deploy command. Rank 9 uses the same account. Why Human: login and billing.
 - [ ] **Budget alert**: AWS Billing → Budgets → $5/month, email alert. Why Human: billing console.
 - [ ] **Region**: `sa-east-1` (São Paulo, close to clients) or keep `us-east-1` (cheaper, the default). Default in the plan: `sa-east-1`.
 - [ ] **Create the GitHub repo** `a2pr/payema-lead-api` (public is fine, no secrets in code).
@@ -57,7 +57,7 @@ Order: phase 1 (Human) and phase 2 (AI) in parallel → 3 → 4 → 5.
 - [ ] `openapi.yaml`: one path, `POST /leads`. Body: `name` (1–100), `email` (≤254), `message` (1–2000), `source` (`site` | `audit`), optional `phone`, `website` (honeypot). Responses 201, 400, 429. Why AI: text.
 - [ ] `handler.mjs` (~60 lines): validate, honeypot, `PutItem` (AWS SDK v3 is in the Lambda runtime, so there are no dependencies), `fetch` to Discord. The item: `id` (uuid), `createdAt`, the fields, `sourceIp`. Why AI: code.
 - [ ] `test.mjs`: one `node --test` file covering valid, missing field, too long, honeypot. Discord and DynamoDB stubbed. Why AI: code.
-- [ ] `serverless.yml` (Framework v3, already installed here at 3.31): function, HTTP API with CORS for `https://payematech.com` + `http://localhost:*`, throttling, DynamoDB table, `DISCORD_LEADS_WEBHOOK_URL` from env at deploy. Why AI: code.
+- [ ] `serverless.yml` (Framework v3, already installed here at 3.31): function, HTTP API with CORS for `https://payemastech.com` + `http://localhost:*`, throttling, DynamoDB table, `DISCORD_LEADS_WEBHOOK_URL` from env at deploy. Why AI: code.
 - [ ] `.github/workflows/deploy.yml`: on push to `main` → `node --test` → assume the role via OIDC → `npx serverless@3 deploy` → discord-alert steps. Plus `iam/deploy-role.json` and the commands for phase 1. Why AI: code.
 
 ### Phase 3: First deploy and verify (AI runs, Human confirms, ~1 h)
@@ -79,4 +79,4 @@ Order: phase 1 (Human) and phase 2 (AI) in parallel → 3 → 4 → 5.
 - No CAPTCHA. Honeypot + throttling stop basic bots. Add Cloudflare Turnstile (free, one server-side check) if spam reaches Discord.
 - No email to the lead or to Andres. Discord is the inbox. Add SES if leads need a reply-by-email workflow.
 - Personal data (LGPD): the form needs a consent line and a privacy note. That lives on the site (rank 6). Leads stay in DynamoDB until deleted by hand. Add a TTL if a retention period is set.
-- Default `execute-api` URL. A custom domain `api.payematech.com` waits until the domain and DNS from rank 6 exist (+30 min, ACM certificate).
+- Default `execute-api` URL. A custom domain `api.payemastech.com` waits until the domain and DNS from rank 6 exist (+30 min, ACM certificate).

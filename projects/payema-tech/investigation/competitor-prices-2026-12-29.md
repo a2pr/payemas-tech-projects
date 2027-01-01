@@ -18,7 +18,7 @@ Research for PRIORITY rank 3, Phase 1. Three markets, collected by research agen
 | Local SEO monthly | ~R$275 | ~R$447 | ~US$299 | Dropped (no marketing work) |
 
 
-## Competitor prices: Payema Tech (Curitiba)
+## Competitor prices: Payemas Tech (Curitiba)
 
 All pages seen 2026-12-29. Every number comes from the URL on its row. "From" means the page shows a "a partir de" price. Pages were read with WebFetch (summarised), so check the 2–3 rows that drive the decision before you quote them.
 
@@ -85,7 +85,7 @@ Not found: Workana and 99Freelas don't publish average prices (only individual j
 6. Minimum term: (a) none (most competitors), (b) 3 months (Ledz), or (c) 12 months (Ecco)?
 7. Sell hosting standalone at R$60/100, or only inside the care plan? Standalone, it costs 2–3x commodity hosting.
 
-## Competitor prices: São Paulo (reference market for Payema Tech)
+## Competitor prices: São Paulo (reference market for Payemas Tech)
 
 All pages seen 2026-12-29 and read with WebFetch, which returns a summary. Check the rows that drive a decision before you quote them. Every number comes from the URL on its row. "From" means the page says "a partir de". All prices are gross, as published.
 

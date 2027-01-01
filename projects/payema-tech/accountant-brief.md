@@ -38,7 +38,7 @@ Payment terms: jobs of R$1,000 or less are paid 70% at the start and 30% on deli
 8. We'd pay partners (accountants, photographers) 10% of a first project by Pix. How do we record that? Do we need a nota or a RPA from them? Is it a deductible expense?
 
 ### Contract
-9. Can you review the fiscal clauses of the client contract (payment, notas, cancellation and refunds)? Do you offer a full review, or should a lawyer do it?
+9. Can you review the fiscal clauses of the client contract (payment, notas, cancellation and refunds)? The contract's own reviewer questions are at the top of `contract-template.md` (v2). A lawyer reviews the full template later, before the first paid client.
 10. If a client cancels after paying the first part, how do we handle the refund or the cancelled nota?
 
 ## Answers

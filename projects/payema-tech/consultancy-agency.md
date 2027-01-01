@@ -81,7 +81,7 @@ Sold on top of product 1, 2 or 4, never on its own. One-off, technical only: no 
 Apply to every product. They go into the onboarding form, the proposal and the contract.
 - **Onboarding form:** one per client (Google Forms or Notion), with sections by product. It opens with our LGPD notice (what we collect, why, how long, deletion on request) and a consent checkbox. For the client's customers' data on the site we are the "operador" and the client the "controlador". Work starts once the form is complete.
 - **Passwords never go in the form.** The client creates a user for us (WordPress admin, hosting sub-account, registro.br technical contact, Business Profile manager). If that isn't possible, they share through a one-time link (Bitwarden Send). Our access is removed when the work or contract ends.
-- **Material deadline:** 7 days from kickoff. Reminders by WhatsApp and email on days 7, 14 and 21, each stating the deadline and what happens next. Day 30: formal closing notice, the project closes and the upfront payment covers the work done.
+- **Material deadline:** 7 days from kickoff. Reminders by WhatsApp and email on days 7, 14 and 21, each stating the deadline and what happens next. Day 30: formal closing notice and the project closes. Settlement as a cancellation (contract 10.1, v2 2027-01-01): before the first delivery for review we keep 30% of the total price and refund the rest of the upfront; after it, the upfront is kept.
 - **Changes:** 2 rounds, each one consolidated list sent within 5 business days of the review. Only on work already done. New items or scope changes are quoted separately. Extra rounds are billed at R$100/h.
 - **Legal:** the client approves all text before it goes live. If they have a lawyer or council advisor, that review happens inside round 1. If not, it's skipped. For regulated segments (CFM, OAB) we apply our own checklist, which isn't legal sign-off.
 - **Support:** WhatsApp, Monday to Friday 9 to 18. Holidays: 8 to 12, urgent problems only (site down). Requests made on holidays count from the next business day. Clients get notice before our holidays.
@@ -120,7 +120,7 @@ flowchart TD
     P -->|accepted| W["Contract + first Pix payment + nota fiscal"]
     W --> O["Onboarding form: LGPD consent, product sections, our users created"]
     O --> M{"Material in 7 days?"}
-    M -->|"no: reminders on days 7, 14, 21"| X["Day 30: project closed, upfront payment covers work done"]
+    M -->|"no: reminders on days 7, 14, 21"| X["Day 30: project closed, settled as a cancellation (keep 30% before the first delivery)"]
     M -->|yes| V["Delivery (product 2: full report first, then fixes)"]
     V --> R["Review: 2 rounds, legal review inside round 1"]
     R --> Y["Client approves the text, second Pix, goes live"]
@@ -266,5 +266,5 @@ Tracked as PRIORITY rank 3 (steps 1, 2, 4, 5 = setup, `consultancy-setup.md`), r
 5. First batch in the tracker: 20 leads (12 dance, 5 pilates/yoga, 3 law firms). Tracker and workflow: https://app.notion.com/p/444d92dfb62981e4b80ec906bffc30b8
 
 ## Open questions
-- Contract review: accountant only, or a lawyer too? Decide after the accountant conversation.
+- ~~Contract review: accountant only, or a lawyer too?~~ Decided 2027-01-01: the accountant on 2027-01-04, then one lawyer review of the template before the first paid client (rank 4).
 - Food: which product, if any, fits them?

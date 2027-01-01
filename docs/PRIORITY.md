@@ -51,6 +51,7 @@ Moved past the window by decision on 2026-12-27. Pull one in early if the buffer
 | 20 | wedance.live hardening (round 2) | 13 h | Nothing. `projects/wedance/hardening.md`: CI + e2e, Vue stable pin + audit, CSP/HSTS, per-page OG prerender, Bootstrap trim, Day page WebP, styling. Pull in early if the buffer allows. |
 | 21 | Event sites for studios (product 7) | 8 h template, then about 3 h per event | A studio asks for one, or the buffer allows. `projects/payema-tech/event-sites.md`: template from the wedance raffle (tickets, Pix, WhatsApp receipt, schedule). Added 2026-12-30. |
 | 22 | Hosting comparison (static + PHP) | 3 h | **Date: by 2027-04-15** (before HostGator Baby renews 2027-05-02). `projects/payema-tech/hosting-comparison.md`: Cloudflare/Netlify/Vercel vs Firebase, HostGator vs Hostinger/VPS, Stage 2 check of `infrastructure-proposal.pdf`. Moved out of rank 3 on 2026-12-31. |
+| 23 | chapter-alert: new manga chapters to Discord | 6 h (5.5 AI + 0.5 Human) | Nothing. `projects/chapter-alert/plan.md`: Laravel 12 API + MangaUpdates RSS + #manga webhook, laptop cron. Closes Impossible List items (PHP 8.4/Laravel, Pest, OpenAPI, Redis). Personal tool, so buffer work. Added 2027-01-01. |
 
 ## Learning (ongoing, no deadline)
 

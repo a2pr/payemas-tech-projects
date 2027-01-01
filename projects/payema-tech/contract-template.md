@@ -104,7 +104,7 @@ Nº `<AAAA-NN>` · Proposta nº `<AAAA-NN>` de `<data>`
 13.5. A CONTRATADA só mostra o projeto no seu portfólio ou como estudo de caso com autorização por escrito da CONTRATANTE (WhatsApp ou e-mail bastam).
 
 ## 14. Transição no encerramento
-14.1. Quando o contrato termina, a CONTRATADA entrega em até **7 dias**: arquivos do site, último backup, acesso do domínio e o código-fonte (respeitada a cláusula 13.2), e remove os seus acessos.
+14.1. Quando o contrato termina, a CONTRATADA entrega em até **7 dias**: arquivos do site, último backup, acesso do domínio e o código-fonte (respeitada a cláusula 13.2), e remove os seus acessos. A hospedagem da CONTRATADA continua ativa por até 14 dias após a entrega, para a transição.
 14.2. Depois da entrega, a CONTRATADA apaga as cópias que guarda dos dados da CONTRATANTE em até 60 dias, salvo o que a lei obriga a manter (por exemplo notas fiscais).
 
 ## 15. Responsabilidades e limites
@@ -198,3 +198,4 @@ One Anexo per product bought: copy its block, title it "ANEXO `<nº>` — `<prod
 13. One contract + one Anexo per product, each with its own term and cancellation (2.4).
 14. Monthly due day 5 by default, another day can be set in the Anexo (5.3).
 15. No CLT relationship clause (17), added 2027-01-01.
+16. Hosting stays up for at most 14 days after the exit handover (14.1), from the checklists grill 2027-01-01.

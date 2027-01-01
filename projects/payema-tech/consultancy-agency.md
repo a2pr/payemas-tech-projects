@@ -123,8 +123,8 @@ flowchart TD
     M -->|"no: reminders on days 7, 14, 21"| X["Day 30: project closed, upfront payment covers work done"]
     M -->|yes| V["Delivery (product 2: full report first, then fixes)"]
     V --> R["Review: 2 rounds, legal review inside round 1"]
-    R --> Y["Client approves the text and goes live"]
-    Y --> Z["Handover: second Pix, training video, before/after numbers, testimonial, code by Drive if fully paid"]
+    R --> Y["Client approves the text, second Pix, goes live"]
+    Y --> Z["Handover: training video, before/after numbers, Google review, code by Drive if fully paid"]
     Z --> Q["Recurring: hosting or care plan, report by the 5th"]
     Q --> T["Every 3 months: review, next step, ask for a referral"]
     T --> Q
@@ -141,7 +141,7 @@ flowchart TD
 | 6. Won | Contract signed, first Pix paid (50%, or 70% up to R$1.000), nota fiscal issued | Payment received | 1–3 days |
 | 7. Onboarding | Kickoff checklist: access (domain, hosting, Google, Instagram), logo, photos, texts, a WhatsApp group with the client | Everything received | ≤1 week |
 | 8. Delivery | Build or fix, one review round with the client, final check (Lighthouse, mobile, links, forms) | Client approves | 1–2 weeks |
-| 9. Handover | Go live, the rest by Pix (50%, or 30% up to R$1.000), nota fiscal, short training video, before/after numbers. Ask for a testimonial and permission to use it as a case study | Paid | 1 day |
+| 9. Handover | After approval: the rest by Pix (50%, or 30% up to R$1.000), nota fiscal, then go live the same day. Training video, before/after numbers. Ask for a Google review on the Payema Tech Business Profile and permission to quote it and use the project as a case study. Fill in Hours on the tracker | Paid | 1 day |
 | 10. Recurring client | Hosting / care plan starts. Monthly: Pix billing at the start of the month, updates, backup check, a short report | Ongoing | monthly |
 | 11. Review and grow | Every 3 months: review the numbers, suggest the next step (SEO add-on, booking, new pages). Ask for a referral | Upsell, referral, or keep as is | quarterly |
 

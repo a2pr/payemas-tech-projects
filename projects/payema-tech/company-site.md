@@ -86,6 +86,7 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | Review the Portuguese copy and tone | Human | Native-level copy is what sells; AI drafts, Human signs off. |
 | EN and ES versions: path prefixes `/en/…` and `/es/…` (PT at the root), one strings file per language, `hreflang` links in `Seo.tsx`, every language in the sitemap, and a language switch in the header (2–3 h) | AI translates and wires it up, Human checks the ES and EN | Prerendering gives one static page per language, so no i18n library is needed. |
 | Mobile check and Lighthouse 90+ mobile on every page | AI | The site is itself proof of product 1. |
+| Proposal pages: `/proposta/<random code>` per client, not linked from anywhere, noindex and out of the sitemap, print stylesheet so the browser's "Salvar como PDF" gives a clean PDF. Replaces the Notion proposal pages (decided 2027-01-01, `client-checklists.md`) | AI | A random code because the page shows the client's prices; a sequential path could be guessed. |
 
 ### Phase 3: case study (2 h)
 | Task | Owner | Why |

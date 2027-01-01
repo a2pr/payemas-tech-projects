@@ -40,7 +40,8 @@ GBP growth (services, photos, reviews) ◀── first clients' reviews
 - [ ] Onboarding form (Google Forms or Notion): LGPD notice + consent, sections by product, no passwords. See Client terms in `consultancy-agency.md` (AI drafts, Human reviews)
 - [ ] Privacy policy + cookie notice template (PT) for client sites: every product 1 site gets it, product 2 adds it if missing (AI drafts)
 - [ ] Google Business Profile verification guide (PDF + video) for the first product 5 client (AI writes the PDF; Human video)
-- [ ] First client: run the full workflow, ask for a testimonial, start the care plan (plan step 7)
+- [ ] First client: run the full workflow, ask for a Google review on the Payema Tech Business Profile, start the care plan (plan step 7)
+- [ ] Regulated-segment checklist (CFM/OAB) when the first health or law client signs (AI drafts, Human reviews; decided 2027-01-01)
 
 ## Results
 - Leads audited / contacted:

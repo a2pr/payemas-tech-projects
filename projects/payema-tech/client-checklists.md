@@ -1,6 +1,6 @@
 # Proposal template, onboarding and handover checklists
 
-Draft 2027-01-01, AI — needs human review
+Draft 2027-01-01, AI. Reviewed and approved by Andres 2027-01-01
 
 Workflow stages 5 (Proposal), 7 (Onboarding) and 9 (Handover) from `consultancy-agency.md`, plus the exit handover when a client leaves. The contract is `contract-template.md`; the onboarding form and the client-site privacy template are rank 4 (`consultancy-operations.md`). Until the form exists, ask for the onboarding items by WhatsApp.
 
@@ -63,8 +63,8 @@ Don't put the annual prepay (12 for 11) here: it's offered at delivery.
 - [ ] Contract filled in from the proposal, one Anexo per product bought (monthly due day: 5 unless agreed otherwise), signed by both on gov.br (header "Versão em revisão" until the accountant has reviewed it)
 - [ ] First Pix received (50%, or 70% up to R$1.000). Product 2: only after the access check passed
 - [ ] Nota fiscal issued for the first payment
-- [ ] Tracker: Stage `6. Won`, value, product, kickoff date
-- [ ] WhatsApp group with the client (client + Andres)
+- [ ] Update the client's tracker row: **Stage** = `6. Won`, **Value (BRL)** = the signed amount, **Product fit** = the products bought, **Next step** = "Kickoff" with **Next step date** = the kickoff day
+- [ ] Create a WhatsApp group for the project, named "\<estúdio> · Payema Tech": you, the client and anyone who sends material or approves text (for example a receptionist or partner). Material, approvals and the day 7/14/21 reminders all go there, so nothing gets lost in private chats. If only the owner is involved, the normal chat is enough
 
 ### Kickoff (day 0)
 - [ ] Questionnaire sent first (the onboarding form, rank 4; until then, the list below by WhatsApp), with the LGPD notice and consent. A call only if the client has questions
@@ -75,10 +75,17 @@ Don't put the annual prepay (12 for 11) here: it's offered at delivery.
 ### What to ask for, by product
 **Every client**
 - [ ] Official name, CNPJ/CPF, address, phone, hours
+- [ ] Data for the nota fiscal (the list from `accountant-brief.md` Q6b; until answered: CNPJ/CPF, address, email)
 - [ ] Who approves the text, and their lawyer or council advisor, if any (CFM/OAB: registration number for the pages)
 
 **Product 1 (site)**
 - [ ] Questionnaire answers: services, prices, about, what makes them different, what customers ask most
+- [ ] Look and ideas (ask in PT, all optional):
+  - "Tem cores que você gostaria de ver no site? Ou cores que não quer de jeito nenhum?"
+  - "Tem 2 ou 3 sites (de qualquer área) que você acha bonitos? Manda os links e o que gostou em cada um."
+  - "Em 3 palavras, como o site deve passar a sensação do \<estúdio>? (por exemplo: acolhedor, moderno, energético)"
+  - "Tem alguma ideia, seção ou detalhe que você quer muito no site?"
+  - No answer → use the colours of the logo and the Instagram feed
 - [ ] Logo (or "none": we use the name in text); photos, or OK to use up to 5 free stock photos
 - [ ] Instagram handle; access for the embed if used
 - [ ] CNPJ/CPF for registering the `.com.br` at registro.br in the client's name; client pays registro.br; we're added as technical contact

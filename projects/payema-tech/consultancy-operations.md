@@ -37,7 +37,7 @@ GBP growth (services, photos, reviews) ◀── first clients' reviews
 - [ ] Fill in the accountant's answers in `accountant-brief.md`: effective rate (replaces the 30% assumption), nota fiscal per product (Human)
 - [ ] Hosting setup: static site template, reuse the backup + alerting scripts. Providers: Firebase (static), HostGator Baby (PHP) until rank 22 (AI + Human)
 - [ ] Pix monthly billing reminder for care plans (calendar event) (Human)
-- [ ] Onboarding form (Google Forms or Notion): LGPD notice + consent, sections by product, no passwords. See Client terms in `consultancy-agency.md` (AI drafts, Human reviews)
+- [ ] Onboarding form (Google Forms or Notion): LGPD notice + consent, sections by product (product 1 includes the look-and-ideas questions from `client-checklists.md`), no passwords. See Client terms in `consultancy-agency.md` (AI drafts, Human reviews)
 - [ ] Privacy policy + cookie notice template (PT) for client sites: every product 1 site gets it, product 2 adds it if missing (AI drafts)
 - [ ] Google Business Profile verification guide (PDF + video) for the first product 5 client (AI writes the PDF; Human video)
 - [ ] First client: run the full workflow, ask for a Google review on the Payema Tech Business Profile, start the care plan (plan step 7)

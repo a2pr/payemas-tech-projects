@@ -8,7 +8,7 @@ Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
 
 Rank 3 closes when all of these are done. If the accountant's review is late, rank 3 stays open and nothing waits on it: rank 4 starts 2027-01-04 anyway, and a lead who accepts early gets the draft contract marked "em revisão".
 
-- [ ] **Contract/scope, proposal, onboarding + handover checklists** drafted (AI, done 2027-01-01: `contract-template.md`, `client-checklists.md`) and reviewed (Human, 2027-01-02/03; contract gaps decided in the 2027-01-01 grill, see the file's Decided section). See Phase 3
+- [ ] **Contract/scope, proposal, onboarding + handover checklists** drafted (AI, done 2027-01-01: `contract-template.md`, `client-checklists.md`) and reviewed (Human). Checklists approved 2027-01-01; contract review open (2027-01-02/03; gaps decided in the 2027-01-01 grill, see the file's Decided section). See Phase 3
 - [ ] **Professional contract review:** sent with the accountant brief on 2027-01-04; a lawyer only if the accountant flags clauses (LGPD, cancellation, the 60% refund)
 - [ ] **Accountant brief sent** (`accountant-brief.md`, 2027-01-04). Filling in the answers is rank 4
 - [ ] **Audit test:** `/audit-pass` on 2 real leads, then time the manual check-in (target about 8 min) (AI, then Human, 2027-01-02/03)
@@ -91,7 +91,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 | Task | Owner | Why |
 |---|---|---|
 | Contract/scope template (PT): scope, out of scope, timeline, Pix 50/50 over R$1.000 and 70/30 up to R$1.000, cancellation (incl. the rest of the site price due if a half-price setup client leaves before 6 months; 3/6-month minimum terms), 2 rounds of changes, material deadline (7 days, reminders 7/14/21, close at day 30), source code delivery, access check before payment with the 60% refund on failed recovery, data access and backups, 7-day handover, LGPD | AI drafted 2027-01-01 (`contract-template.md`), Human reviews, accountant reviews (lawyer if flagged), decided 2026-12-31 | AI does the drafting. Legal sign-off has to come from a person. `~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf` is a UK contract where you were the consultant, so only its IP and confidentiality clauses are worth borrowing. |
-| Proposal template, onboarding and handover checklists | AI drafted 2027-01-01 (`client-checklists.md`), Human reviews | Already specified in the project file's workflow table. |
+| ~~Proposal template, onboarding and handover checklists~~ Done 2027-01-01: `client-checklists.md`, approved by Andres | AI drafted, Human reviewed | Already specified in the project file's workflow table. |
 | Message templates: first WhatsApp/email with 3 findings, 2 follow-ups, call script, 90-day check-in. Drafted; rewrite open | AI drafts, Human edits | Has to sound like you. |
 | ~~Onboarding form~~ Moved to rank 4, first-client section (2026-12-31) | AI drafts, Human reviews | Only used after a client signs. |
 | ~~Privacy policy + cookie notice template (PT) for client sites~~ Moved to rank 4, first-client section (2026-12-31) | AI drafts | Only used after a client signs. |

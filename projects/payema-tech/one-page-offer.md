@@ -30,7 +30,7 @@ Para quem só tem Instagram ou WhatsApp.
 - Nota 90 ou mais no teste de velocidade do Google no celular, na entrega.
 - Página de política de privacidade e aviso de cookies.
 - Pronto em 1 a 2 semanas depois de receber o material.
-- **Pela metade com o plano de cuidado:** R$600 (página única) ou R$900 (até 5 páginas) se você fechar o plano de cuidado por 6 meses. Se cancelar antes dos 6 meses, o restante do valor do site é cobrado.
+- **Pela metade com o plano de cuidado:** R$600 (página única) ou R$900 (até 5 páginas) se você fechar o plano de cuidado por 6 meses. Se cancelar antes dos 6 meses, é cobrada a parte do restante do site proporcional aos meses que faltam.
 
 ### Auditoria e correções do site atual
 Para quem já tem site, mas ele está lento, quebrado ou desatualizado.

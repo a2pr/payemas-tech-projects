@@ -6,13 +6,13 @@ Products and prices: `consultancy-agency.md`.
 ## What we're starting
 Web services for small businesses in Curitiba, invoiced from the existing Simples Nacional CNPJ. Clients are MEIs and other small companies. Payment is Pix only.
 
-| Product | Type | Draft price (BRL) |
+| Product | Type | Price (BRL, final 2026-12-29) |
 |---|---|---|
-| Footprint site (1–5 pages) | One-off | R$1,200–2,500 (one-page version cheaper) |
-| Site audit + fixes | One-off | R$1,500–2,500 |
-| Hosting | Monthly | R$60–120 |
-| Care plan (hosting + updates + small changes) | Monthly | R$350–600 |
-| Local SEO | One-off + monthly | R$600–1,000 setup, R$300–500/month |
+| Small-business site | One-off | R$1,200 (one page) / R$1,800 (up to 5 pages); half price upfront with a 6-month care plan |
+| Site audit + fixes | One-off | (fix hours + 2 h) × R$100, minimum R$1,500 |
+| Hosting | Monthly | from R$60 (static) / from R$100 (PHP) |
+| Care plan (hosting + updates + small changes) | Monthly | R$450, 3-month minimum (6 with the half-price site) |
+| SEO técnico local (add-on) | One-off | Básico R$500 / Completo R$800 |
 
 Payment terms: jobs of R$1,000 or less are paid 70% at the start and 30% on delivery. Larger jobs are paid 50/50. Monthly products are paid in advance.
 

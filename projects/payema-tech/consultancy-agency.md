@@ -33,7 +33,7 @@ For businesses that only exist on Instagram or WhatsApp and can't be found on Go
   - Lighthouse 90+ on mobile, which also becomes a case-study number
 - **Not included:** online shop, blog writing, logo/branding, photos (offered separately or by a partner).
 - **Delivery:** 1–2 weeks. One page: about 8 h, R$1,200. Up to 5 pages: about 15 h, R$1,800. Built static (fast, cheap to host, little maintenance), so it fits the hosting product.
-- **Half-price setup:** R$600 (one page) / R$900 (up to 5 pages) upfront when the client signs the care plan for 6 months. If they cancel before 6 months, the rest of the site price is due (contract clause). Our answer to site subscriptions such as Synex (R$319–549/month, nothing upfront); no subscription at launch. Not offered on product 2.
+- **Half-price setup:** R$600 (one page) / R$900 (up to 5 pages) upfront when the client signs the care plan for 6 months. If they cancel before 6 months from go-live, a pro rata part of the rest is due: 1/6 per full month short (contract 8.2, v2.1 2027-01-01). Our answer to site subscriptions such as Synex (R$319–549/month, nothing upfront); no subscription at launch. Not offered on product 2.
 - **Pitch:** "Your Instagram works for people who already follow you. This makes you show up when someone in Curitiba searches Google for what you do."
 - **Deliverables:** the 1–5 page site with text written by us from the questionnaire; WhatsApp, Instagram and Maps; on-page SEO + Search Console; Google Business Profile linked; `.com.br` domain in the client's name; privacy policy + cookie notice page (template); Lighthouse 90+ on mobile; training video; before/after numbers. **Source code by Google Drive** once fully paid (half-price setup: after the 6 months, or after paying the rest of the site price).
 - **From the client:** the onboarding form (text questionnaire, CNPJ/CPF for the domain, contacts, lawyer or council advisor if any); logo and photos (otherwise up to 5 free stock photos); access to Instagram and Google; text approval before going live.
@@ -65,7 +65,7 @@ For businesses that already have a site.
 - **Minimum term:** 3 months, then month to month. 6 months when it comes with the half-price site setup.
 - **Annual prepay:** 12 months for the price of 11 by Pix, offered at delivery (not on the offer page). Also applies to hosting.
 - This is the recurring income: every product 1 and 2 client is offered a care plan at delivery.
-- **Deliverables:** everything in hosting; up to 2 h/month of changes, done within 2 business days; same-day response when the site goes down; report by WhatsApp by the 5th (visits, speed, Search Console errors and indexing, what was done); review every 3 months. **Source code by Google Drive** when the client leaves or on request (half-price setup: after the rest of the site price is paid).
+- **Deliverables:** everything in hosting; up to 2 h/month including updates, backup check and report (about 1.5 h left for changes), changes done within 2 business days; same-day response when the site goes down; report by WhatsApp by the 5th (visits, speed, Search Console errors and indexing, what was done); review every 3 months. **Source code by Google Drive** when the client leaves or on request (half-price setup: after the rest of the site price is paid).
 - **From the client:** change requests by WhatsApp in business hours; monthly Pix in advance; the minimum term.
 
 ### 5. SEO técnico local (add-on)

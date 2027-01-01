@@ -183,7 +183,7 @@ Pick by product fit from the audit. Say the price once, plainly. All prices are 
 >
 > Depois de pronto, o site precisa de hospedagem: a partir de R$60 por mês, sem fidelidade. Ou o plano de cuidado, R$450 por mês, que já inclui a hospedagem e até 2 horas por mês de alterações (preços, horários, fotos, textos), com relatório mensal. Fidelidade mínima de 3 meses.
 >
-> Se fecharem o plano de cuidado por 6 meses, o site sai pela metade: R$600 a página única ou R$900 até 5 páginas. Se cancelarem antes dos 6 meses, o restante do valor do site é cobrado.
+> Se fecharem o plano de cuidado por 6 meses, o site sai pela metade: R$600 a página única ou R$900 até 5 páginas. Se cancelarem antes dos 6 meses, é cobrada a parte do restante do site proporcional aos meses que faltam.
 
 **Weak site → product 2, audit + fixes**
 > Pelo que vi, vale corrigir o site atual em vez de fazer outro. Funciona assim: vocês criam um usuário de administrador para mim no site, na hospedagem e no domínio. Eu confirmo o acesso em até 1 dia útil, sem custo. Depois faço o relatório completo e as correções combinadas, com números de antes e depois. A partir de R$1.500, e o valor fechado vai na proposta. Leva cerca de 1 semana.
@@ -194,7 +194,7 @@ Pick by product fit from the audit. Say the price once, plainly. All prices are 
 > Se quiserem aparecer melhor no Google e no Maps, tem o SEO técnico local: Básico R$500 (títulos, descrições, mapa do site, Search Console e o perfil do Google ligado ao site) ou Completo R$800 (o Básico mais pesquisa de palavras para o bairro, textos para essas buscas, perfil do Google completo e cadastro nos principais diretórios). Resultado leva de 2 a 3 meses e ninguém pode prometer primeiro lugar.
 
 **Payment (any product)**
-> Pagamento só por Pix, com nota fiscal. Projetos acima de R$1.000: 50% para começar e 50% na entrega. Até R$1.000: 70% para começar e 30% na entrega. Planos mensais são pagos no início do mês.
+> Pagamento só por Pix, com nota fiscal. Projetos acima de R$1.000: 50% para começar e 50% na entrega. Até R$1.000: 70% para começar e 30% na entrega. Planos mensais são pagos até o dia 5 de cada mês.
 
 **Law firms:** same products; their site copy stays informative, no fees, no promised results (OAB Prov. 205/2021). Lead with product 2 if they have a site.
 **Health (doctors):** the site has name + CRM + "MÉDICO" and RQE on every page (CFM 2.336/2023, art. 4); we apply our checklist, which is not legal sign-off.

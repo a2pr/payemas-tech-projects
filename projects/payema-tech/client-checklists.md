@@ -14,7 +14,7 @@ Placeholders: `<nome>` · `<estúdio>` · `<achado 1-3>` from the audit (Finding
 
 > # Proposta para \<estúdio>
 > Proposta nº \<AAAA-NN> · \<data> · válida até \<validade>
-> Payema Tech · Andres · +55 41 99536-1821
+> Payemas Tech · Andres · +55 41 99536-1821
 >
 > ## O que encontrei
 > 1. \<achado 1>
@@ -36,11 +36,11 @@ Placeholders: `<nome>` · `<estúdio>` · `<achado 1-3>` from the audit (Finding
 > | Hospedagem | R$\<valor>/mês |
 > | Opcional: plano de manutenção (inclui a hospedagem) | R$450/mês |
 >
-> Pagamento por Pix (CNPJ 39.890.150/0001-53): \<50% na assinatura e 50% na entrega | 70% na assinatura e 30% na entrega>. Planos mensais pagos no início do mês. Nota fiscal em cada pagamento.
+> Pagamento por Pix (CNPJ 39.890.150/0001-53): \<50% na assinatura e 50% na entrega | 70% na assinatura e 30% na entrega>. Planos mensais pagos até o dia 5 de cada mês.
 >
 > \<só produto 1, sempre mostrar as duas opções:>
 > **Opção 1, preço cheio:** R$\<1.200 | 1.800>, com hospedagem a partir de R$\<60>/mês.
-> **Opção 2, entrada reduzida:** R$\<600 | 900> na assinatura com o plano de manutenção por 6 meses (R$450/mês). Se o plano for cancelado antes dos 6 meses, o restante do site é cobrado.
+> **Opção 2, entrada reduzida:** R$\<600 | 900> na assinatura com o plano de manutenção por 6 meses (R$450/mês). Se o plano for cancelado antes dos 6 meses (contados do site no ar), é cobrada a parte do restante do site proporcional aos meses que faltam.
 >
 > \<só produto 2:> Antes de qualquer pagamento, vocês criam um usuário para mim no site, na hospedagem e no domínio. Eu confirmo o acesso em até 1 dia útil, sem custo.
 >
@@ -130,7 +130,7 @@ Don't put the annual prepay (12 for 11) here: it's offered at delivery.
 - [ ] Go live
 - [ ] Training video sent: the generic one for the product (recorded once: how to ask for changes, how to read the monthly report, how to update the Business Profile). A client-specific clip only if something is unusual
 - [ ] Before/after numbers sent, against the kickoff snapshot (PSI score, load time, Google presence)
-- [ ] Source code by Google Drive, **only if fully paid**. Half-price setup: after 6 months or after the rest of the site price
+- [ ] Source code by Google Drive, **only if fully paid**. Half-price setup: after 6 months from go-live or after the deferred balance is paid
 - [ ] Hosting or care plan start date confirmed; annual prepay (12 for 11) offered
 - [ ] Ask for a Google review on the Payema Tech Business Profile, plus written permission to quote it on the site and use the project as a case study
 - [ ] Referral from a partner? Pay the 10% referral fee after this last payment
@@ -141,7 +141,7 @@ Don't put the annual prepay (12 for 11) here: it's offered at delivery.
 
 Contract clause 14. Start the day the client says they're leaving (after the notice period, if one applies).
 
-- [ ] Minimum term checked: care plan 3 months (6 with the half-price setup). Half-price setup before 6 months → invoice the rest of the site price (clause 8)
+- [ ] Minimum term checked: care plan 3 months (6 with the half-price setup). Half-price setup before 6 months from go-live → invoice the pro rata deferred balance, 1/6 per full month short (clause 8.2). Leaving a normal plan early → the months left to the minimum (6.5); annual prepay → refund months not started at the full monthly price
 - [ ] Last backup taken and sent with the site files
 - [ ] Source code by Google Drive (if fully paid)
 - [ ] Domain: confirm it's in the client's name; remove us as technical contact, or hand the technical contact to their new supplier

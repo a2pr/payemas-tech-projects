@@ -1,6 +1,6 @@
 # Contract / scope template (PT)
 
-v2.1, 2027-01-01. AI draft, gaps grilled with Andres, external review and independent verification applied (see Decided). Next: the accountant (2027-01-04), then one lawyer review of the template before the first paid client (rank 4, `consultancy-operations.md`).
+v2.1, 2027-01-01. **Approved by Andres 2027-01-01; frozen for the legal review** (change it only from the accountant's or the lawyer's notes). AI draft, gaps grilled with Andres, external review and independent verification applied (see Decided). Next: the accountant (2027-01-04), then one lawyer review of the template before the first paid client (rank 4, `consultancy-operations.md`).
 
 One contract for every client, plus **one Anexo per product bought**, numbered in order (Anexo I, II…) from the product blocks at the end: each gets the header line and the signature line shown under "ANEXOS". A product bought later is a new Anexo under the same contract. Terms come from `consultancy-agency.md` (Products, Client terms, Payment terms) and the Decided section below. IP and confidentiality follow the UK contract (`~/Documents/Msg/msg-notes/Consultancy Service Agreement Contract - Andres.pdf`, clauses 6 and 11), with the roles reversed: here we are the supplier.
 

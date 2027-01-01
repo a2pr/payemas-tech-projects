@@ -8,7 +8,7 @@ Notion: https://app.notion.com/p/43bd92dfb62980cd9ef6cbc1e94fb74c
 
 Rank 3 closes when all of these are done. If the accountant's review is late, rank 3 stays open and nothing waits on it: rank 4 starts 2027-01-04 anyway, and a lead who accepts early gets the draft contract marked "em revisão".
 
-- [ ] **Contract/scope, proposal, onboarding + handover checklists** drafted (AI, done 2027-01-01: `contract-template.md`, `client-checklists.md`) and reviewed (Human). Checklists approved 2027-01-01; contract review open (2027-01-02/03; gaps decided in the 2027-01-01 grill, see the file's Decided section). See Phase 3
+- [x] **Contract/scope, proposal, onboarding + handover checklists** drafted (AI) and reviewed (Human), done 2027-01-01: `client-checklists.md` approved, `contract-template.md` v2.1 approved and frozen for the legal review. See Phase 3
 - [ ] **Professional contract review:** v2 (external review applied 2027-01-01) sent with the accountant brief on 2027-01-04; setup closes on the accountant's review. The lawyer review of the template moved to rank 4, before the first paid client (decided 2027-01-01)
 - [ ] **Accountant brief sent** (`accountant-brief.md`, 2027-01-04). Filling in the answers is rank 4
 - [ ] **Audit test:** `/audit-pass` on 2 real leads, then time the manual check-in (target about 8 min) (AI, then Human, 2027-01-02/03)

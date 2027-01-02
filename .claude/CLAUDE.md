@@ -39,7 +39,7 @@ request for access
 - A skill's own helper scripts live in its folder (`.claude/skills/<name>/`), not in `scripts/`
 - Project repos live at `~/Documents/Personal/<repo>` (GitHub `a2pr/<repo>`); repo design notes in `design/*.md` hold
   results
-- `content/YYYY-MM.md` - work summaries + post ideas from `/log-work` (mirrored to the private Notion page "Content ideas
+- `content/YYYY-MM-DD.md` - one file per day: work summaries + post ideas from `/log-work` (mirrored to the private Notion page "Content ideas
   2027"); not a project
 - Drafting a post: write it into the idea page body in Notion and set Status Idea → Drafted → Posted; the user
   pastes the Post link. Re-fetch the page before editing: the user edits the draft in Notion

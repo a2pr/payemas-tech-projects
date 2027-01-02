@@ -6,7 +6,7 @@ argument-hint: [optional focus, e.g. "only the GBP setup"]
 
 # Log work → post ideas
 
-Store: local `content/YYYY-MM.md` (source, append) + Notion database "Ideas" on the private page "Content ideas 2027" (https://app.notion.com/p/447d92dfb62981c084eaf75b494b5cd8), data source `collection://447d92df-b629-81b6-9f92-000bbe5917d3`, workspace `notion-payema`.
+Store: local `content/YYYY-MM-DD.md`, one file per day named by today's date (source, append) + Notion database "Ideas" on the private page "Content ideas 2027" (https://app.notion.com/p/447d92dfb62981c084eaf75b494b5cd8), data source `collection://447d92df-b629-81b6-9f92-000bbe5917d3`, workspace `notion-payema`.
 
 ## 1. Summarise the session
 - From this conversation (and `git status` / `git diff --stat` for changed files): what was done, decided, measured or learned. 3–6 bullets, plain English, with file paths.
@@ -29,6 +29,6 @@ For each idea fill the database fields:
 - Skip a duplicate: query the data source for a similar Idea title or the same Source + Pillar first.
 
 ## 4. Save
-- Append to `content/YYYY-MM.md` (create it if missing): `## YYYY-MM-DD` + the summary bullets + the ideas as `- [Pillar] Idea — LinkedIn: … / Instagram: …`.
+- Append to today's `content/YYYY-MM-DD.md` (check the date first; a new day always means a new file, never an older day's file): `## YYYY-MM-DD` (a later session that day: `## YYYY-MM-DD (session N)`) + the summary bullets + the ideas as `- [Pillar] Idea — LinkedIn: … / Instagram: …`.
 - Create the Notion rows in one `notion-create-pages` call (parent data source above).
 - Report: the summary, the ideas (one line each) and the Notion links. Don't commit.

@@ -12,8 +12,8 @@ Rank 3 closes when all of these are done. If the accountant's review is late, ra
 - [ ] **Professional contract review:** v2 (external review applied 2027-01-01) sent with the accountant brief on 2027-01-04; setup closes on the accountant's review. The lawyer review of the template moved to rank 4, before the first paid client (decided 2027-01-01)
 - [ ] **Accountant brief sent** (`accountant-brief.md`, 2027-01-04). Filling in the answers is rank 4
 - [x] **Audit test:** `/audit-pass` on 2 real leads, then time the manual check-in (target about 8 min) (AI, then Human, 2027-01-02/03). 2027-01-01: ATIVIDA checked in 15 min (first run, new check 5a social links, 2f desktop view, Pass 2 to-do list on the lead page); Escola DOM 8 min (check 8 fixed: an old post not linked from the home page no longer counts). Done 2027-01-01
-- [ ] **Message templates** rewritten in your voice (Human, 2027-01-02/03)
-- [ ] **WhatsApp Business** texts pasted: catalogue, greeting, away message, quick replies (Human, 2027-01-02/03)
+- [x] **Message templates** rewritten in your voice (Human), done 2027-01-02
+- [x] **WhatsApp Business** texts pasted: catalogue, greeting, away message, quick replies (Human), done 2027-01-02. Categories: Software, Site, Agencia de consultoria
 - [x] Hosting comparison: closed here, moved to rank 22 (`hosting-comparison.md`, by 2027-04-15, before the HostGator renewal on 2027-05-02). Prices assume Firebase (static) + HostGator Baby (PHP) until then
 - [x] Lead volume: closed, replaced by the segment decision (dance + pilates/yoga first, health from month 2) and the 20 loaded leads. Recounting is rank 4's weekly outreach
 
@@ -47,16 +47,16 @@ The AI drafted these on 2026-12-30. Check each one before the first message goes
 - [x] **PageSpeed API key** (2026-12-31): `PAGE_SPEED_INSIGHT_API_KEY` in the repo-root `.env`, restricted to PageSpeed Insights API; `audit_pass.py` reads it (tested on wedance.live: 96)
 - [x] **Audit checklist** (`audit-checklist.md`): split into an AI pass (`/audit-pass` skill, writes to the Outreach tracker, Audit field + Check-in view) and a manual check-in. Rules decided in the 2026-12-30 grill session (see the file's Decided section). Have the AI run it on 2 real sites, then time your manual check-in (target about 8 min). Check the pass/fail rules and read the 3-findings PT text
 - [x] **LGPD cold outreach** (`lgpd-cold-outreach.md`): risk accepted, opt-out line approved, rules in the workflow (2026-12-30)
-- [ ] **Message templates** (`message-templates.md`): open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
+- [x] **Message templates** (`message-templates.md`), rewritten 2027-01-02: open questions decided in the 2026-12-30 grill session; rewrite them in your own voice, check the follow-up timing and the segment variants (OAB/CFM)
 - [x] **One-page offer review** (`one-page-offer.md`): decided in the 2026-12-30 grill session
 - [x] **WhatsApp business number**: +55 41 99536-1821 (https://wa.me/5541995361821), filled into the offer, templates and WhatsApp Business profile (2026-12-30)
 - [x] **Re-run Lighthouse on wedance.live** just before publishing the offer (AI). 2026-12-31: local Lighthouse 99/100/100/100 (perf 89, 99, 100 over 3 runs); PageSpeed Insights 96/100/100/100 twice, so the offer says "96 a 100"
 - [x] **Publish the one-page offer as a public Notion page** (Human): published 2026-12-31, noindex: https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba. GBP and WhatsApp site fields set
-- [ ] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section)
+- [x] **WhatsApp Business** (`whatsapp-business.md`): paste the texts into the app, check the character limits and the catalogue prices. Open questions decided in the 2026-12-30 grill session (see the file's Decided section)
   - [x] Categories picked in the app (2026-12-30)
   - [x] Description pasted into the app (2026-12-30)
   - [x] Site: public offer link added 2026-12-31, later the company site
-  - [ ] Catalogue, greeting, away message, quick replies
+  - [x] Catalogue, greeting, away message, quick replies (2027-01-02)
 - ~~Answer the "Open questions for Andres" at the bottom of each file~~ Only `lgpd-cold-outreach.md` has open ones left: moved to rank 4 (2026-12-31)
 - ~~LGPD before cold outreach (before 2027-01-18)~~ Moved to rank 4, `consultancy-operations.md` (2026-12-31). Done here: data-request channel (Gmail until `/privacidade`, then contato@payemastech.com.br) and 6-month retention (2026-12-30)
 
@@ -102,7 +102,7 @@ CNPJ open data, networking dates, SEO directories and the sample-site stack are 
 | Task | Owner | Why |
 |---|---|---|
 | ~~Google Business Profile for the agency~~ Done 2026-12-31: verified, service area Curitiba, website = offer page. Services, photos and reviews are rank 4 (`gbp.md`) | Human | Needs your Google account and verification, which can take days. |
-| WhatsApp Business: profile, catalogue (final prices), greeting, quick replies from Phase 3. Profile done; catalogue, greeting, away message and quick replies open | Human (AI writes the texts) | Runs on your phone. |
+| ~~WhatsApp Business: profile, catalogue (final prices), greeting, quick replies from Phase 3.~~ All done 2027-01-02 | Human (AI writes the texts) | Runs on your phone. |
 | ~~Pix key on the CNPJ~~ Done 2026-12-30: `39890150000153` (39.890.150/0001-53). Monthly billing reminder moved to rank 4, first-client section | Human | Bank access. |
 
 Hosting setup (step 5 in the project file) moved to rank 4's first-client section. Provider picks stand until rank 22.

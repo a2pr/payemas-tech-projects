@@ -24,7 +24,7 @@ GBP growth (services, photos, reviews) ◀── first clients' reviews
 
 ## Profile rename to Payemas Tech (before 2027-01-04, decided 2027-01-01)
 The registered nome fantasia is Payemas Tech; public profiles still say Payema Tech. Match them before the first outreach message.
-- [ ] WhatsApp Business: profile name → Payemas Tech; greeting, away message and `/checkin` quick reply text (`whatsapp-business.md`) (Human)
+- [ ] WhatsApp Business: profile name → Payemas Tech (greeting, away message and quick replies were pasted with the new name 2027-01-02). Re-paste `/proposta`, `/seg2` and `/checkin`, edited after the paste to match `message-templates.md` (`whatsapp-business.md`) (Human)
 - [ ] Google Business Profile: name → Payemas Tech, description first line (`gbp.md`). A name edit goes back to Google's review; do it now, before reviews pile up, and don't touch other fields in the same edit (Human)
 - [ ] Notion offer page: title → "Payemas Tech · Sites para pequenos negócios de Curitiba" (`one-page-offer.md`). Check the old public link still opens after the slug changes (it resolves by page id); if it does, GBP and WhatsApp links can stay (Human, AI checks the link)
 - [ ] Printed one-pager and any logo/cover image with the old name: redo (Human)

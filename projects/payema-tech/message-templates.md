@@ -26,24 +26,24 @@ Every message we start carries the opt-out line; replies inside a conversation t
 ## A. First WhatsApp message
 
 ### A1. Dance / pilates / yoga, has a site (main)
-> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida no site do \<estúdio>. Encontrei 3 pontos que podem estar fazendo vocês perderem alunos:
+> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live para uma companhia de dança daqui de Curitiba e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida no site do \<estúdio>. Encontrei 3 pontos que podem estar fazendo vocês perderem alunos:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
 > 3. \<achado 3>
 >
-> Quer que eu te explique como resolver? É sem compromisso.
+> Posso te explicar como resolver? É sem compromisso.
 >
-> Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
+> Se não quiser mais receber mensagens minhas, é só responder "parar" que eu paro aqui.
 
 ### A2. Dance / pilates / yoga, no site
-> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e procurei o \<estúdio> no Google como um aluno novo faria. Reparei em 3 coisas:
+> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live para uma companhia de dança daqui de Curitiba e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e procurei o \<estúdio> no Google como um aluno novo faria. Reparei em 3 coisas:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
 > 3. \<achado 3>
 >
-> Posso te mostrar como ficaria uma página simples com horários, preços e botão de WhatsApp? Sem compromisso.
+> Posso te mostrar como ficaria um site simples com horários, preços e botão de WhatsApp que pode aumentar os contatos com potenciais alunos? Sem compromisso.
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
 
@@ -51,7 +51,7 @@ Every message we start carries the opt-out line; replies inside a conversation t
 Default for every cold lead (decided 2026-12-30). A1/A2 (findings in the first message) only for warm or referred leads. Send the findings only after a yes.
 
 Dance / pilates / yoga:
-> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida na presença online do \<estúdio>. Encontrei 3 pontos que valem a pena corrigir. Posso te mandar aqui?
+> Oi, \<nome>! Sou o Andres, da Payemas Tech, aqui de Curitiba. Fiz o site do wedance.live para uma companhia de dança daqui de Curitiba e trabalho com sites para estúdios. Vi o contato de vocês no \<fonte> e dei uma olhada rápida na presença online do \<estúdio>. Encontrei 3 pontos que valem a pena corrigir. Posso te mandar aqui?
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
 
@@ -80,7 +80,7 @@ Pick findings from levels 2, 4 and 5 (warnings, Google, hidden risk). Avoid spee
 ### A5. Health professionals (CFM 2.336/2023, from month 2)
 Cold: the findings message after a yes to A3. Warm/referred: the first message.
 Differences: no promised results; mention the council fields, which many sites miss (name + CRM + "MÉDICO" and RQE on every piece, art. 4). Only for doctors; dentists (CFO) and psychologists (CRP) not checked yet.
-> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payemas Tech, de Curitiba. Trabalho com sites para consultórios. Vi o contato no \<fonte> e fiz uma verificação rápida da presença online do consultório. Encontrei 3 pontos:
+> Olá, Dr(a). \<sobrenome>. Sou o Andres, da Payemas Tech, de Curitiba. Trabalho com sites para consultórios. Vi o contato no \<fonte> e fiz uma verificação rápida da presença online do consultório. Encontrei os seguintes 3 pontos:
 >
 > 1. \<achado 1>
 > 2. \<achado 2>
@@ -136,7 +136,7 @@ Law/health: replace "Oi, \<nome>!" with "Olá, Dr(a). \<sobrenome>."
 
 ## C. Follow-up 2, last try (day 10)
 WhatsApp:
-> Oi, \<nome>! Última mensagem, prometo. Se um dia quiserem resolver esses pontos ou aparecer melhor no Google, é só me chamar aqui. Boas aulas!
+> Oi, \<nome>! Última mensagem, prometo. Se quiserem resolver esses pontos ou aparecer melhor no Google e alcançar mais alunos, é só me chamar aqui. Boas aulas!
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar" que eu não volto a escrever.
 
@@ -159,7 +159,7 @@ Then set the lead to "Não contatar" in the tracker, the same day.
 **Goal:** understand goals, budget and who decides; leave with a yes to a proposal (sent within 48 h, valid 15 days).
 
 ### 1. Opening (1 min)
-> Obrigado pelo tempo. Sou o Andres, da Payemas Tech. Trabalho só com pequenos negócios aqui de Curitiba: sites, manutenção e Google. Queria entender como vocês trabalham hoje e depois te mostro os 3 pontos com calma. Pode ser?
+> Obrigado pelo tempo. Sou o Andres, da Payemas Tech. Trabalho só com negócios aqui de Curitiba: sites, manutenção e Google. Queria entender como vocês trabalham hoje e depois te mostro os 3 pontos com calma. Pode ser?
 
 ### 2. Their situation (5-10 min, listen more than talk)
 - Como os alunos/clientes novos chegam até vocês hoje? (Instagram, indicação, Google, passando na frente)
@@ -179,7 +179,7 @@ Show the 3 screenshots on their phone. One sentence each: what it is, what it co
 Pick by product fit from the audit. Say the price once, plainly. All prices are fixed packages; never quote an hourly rate except for extra hours.
 
 **No site, or not worth fixing → product 1, footprint site (entry product)**
-> Para vocês eu faria uma página única: horários, preços, aulas, mapa, botão de WhatsApp e o perfil do Google arrumado. Fica pronto em 1 a 2 semanas e custa R$1.200. Se precisarem de mais páginas, até 5 páginas sai R$1.800. O domínio .com.br fica no nome de vocês.
+> Para vocês eu faria uma página única: horários, preços, aulas, mapa, botão de WhatsApp, link do Instagram (se tiver) e o perfil do Google arrumado. Fica pronto em 1 a 2 semanas e custa R$1.200. Se precisarem de mais páginas, até 5 páginas sai R$1.800. O domínio .com.br fica no nome de vocês.
 >
 > Depois de pronto, o site precisa de hospedagem: a partir de R$60 por mês, sem fidelidade. Ou o plano de cuidado, R$450 por mês, que já inclui a hospedagem e até 2 horas por mês de alterações (preços, horários, fotos, textos), com relatório mensal. Fidelidade mínima de 3 meses.
 >
@@ -200,7 +200,7 @@ Pick by product fit from the audit. Say the price once, plainly. All prices are 
 **Health (doctors):** the site has name + CRM + "MÉDICO" and RQE on every page (CFM 2.336/2023, art. 4); we apply our checklist, which is not legal sign-off.
 
 ### 5. Next step (2 min)
-> Posso te mandar a proposta por escrito até \<dia, dentro de 48 h>? Ela vale por 15 dias.
+> Posso te mandar a proposta por escrito no seu e-mail até \<dia, dentro de 48 h>? Ela vale por 15 dias.
 
 Before leaving, write in the tracker: goal, budget, who decides, access situation, deadline, product(s), value.
 If no: "Tudo bem. Posso te mandar uma mensagem daqui a uns 3 meses para ver como estão as coisas?" → Lost (reason) → D after 90 days.
@@ -217,7 +217,7 @@ If no: "Tudo bem. Posso te mandar uma mensagem daqui a uns 3 meses para ver como
 Only with something new: a new finding on their site, a case study, or a sample site. If there's nothing new, skip and set another +90 days.
 
 WhatsApp:
-> Oi, \<nome>! Aqui é o Andres, da Payemas Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade: achado novo / o ponto X continua igual / terminei um projeto parecido para um estúdio: \<link case>>. Se for um bom momento agora, te explico em 10 minutos.
+> Oi, \<nome>! Aqui é o Andres, da Payemas Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade: achado novo / o ponto X continua igual / terminei um projeto parecido para um estúdio: \<link case>>. Se for um bom momento, posso te explicar em 10 minutos.
 >
 > Se não quiser mais receber mensagens minhas, é só responder "parar".
 

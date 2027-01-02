@@ -1,6 +1,6 @@
-# WhatsApp Business texts (PT)
+    # WhatsApp Business texts (PT)
 
-Draft 2026-12-30, AI — needs human review
+Draft 2026-12-30, AI. Pasted into the app 2027-01-02 (catalogue, greeting, away message, quick replies)
 
 Texts to paste into the WhatsApp Business app: profile, category, catalogue, greeting, away message and quick replies. Prices from `consultancy-agency.md`, follow-ups from `message-templates.md`. Character counts were measured on the PT text (spaces included).
 
@@ -28,7 +28,7 @@ Texts to paste into the WhatsApp Business app: profile, category, catalogue, gre
 **Site:** https://chivalrous-snap-8d7.notion.site/Payema-Tech-Sites-para-pequenos-neg-cios-de-Curitiba-447d92dfb62981d6b2ffee5b7079b4ba (up to 2 sites)
 **Faixa de preço:** skip it (the app's ranges don't match one-off packages).
 
-**Category:** picked in the app 2026-12-30. The names below came from web guides and weren't in the app; write the picked ones here.
+**Category:** picked in the app 2026-12-30: **Software**, **Site**, **Agencia de consultoria**. The guesses below came from web guides and weren't in the app.
 
 Original guess (app allows up to 3):
 1. "Serviços profissionais"
@@ -75,10 +75,10 @@ Shortcuts: short, lowercase, no accents. Type "/" in a chat to pick one.
 | /prazo | Site: 1 a 2 semanas depois de receber o material. Auditoria e correções: cerca de 1 semana. A proposta sai em até 48 horas depois da nossa conversa e vale por 15 dias. |
 | /material | Para começar preciso de: o formulário de início preenchido, logo e fotos (se não tiver, uso até 5 fotos de banco grátis) e um usuário para mim no Instagram e no Google. Senha nunca vai por mensagem. O prazo para o material é de 7 dias. |
 | /horario | Atendo pelo WhatsApp de segunda a sexta, das 9h às 18h. Em feriados, das 8h às 12h, só para urgências (site fora do ar). |
-| /proposta | Posso te mandar a proposta por escrito até \<dia>? Ela vale por 15 dias. |
+| /proposta | Posso te mandar a proposta por escrito no seu e-mail até \<dia>? Ela vale por 15 dias. |
 | /seg1 | Oi, \<nome>! Só passando para saber se viu minha mensagem sobre o \<estúdio>. Se fizer sentido, te explico em 10 minutos por aqui mesmo. Se não quiser mais mensagens, é só responder "parar". |
-| /seg2 | Oi, \<nome>! Última mensagem, prometo. Se um dia quiserem resolver esses pontos ou aparecer melhor no Google, é só me chamar aqui. Bom trabalho! |
-| /checkin | Oi, \<nome>! Aqui é o Andres, da Payemas Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade>. Se for um bom momento agora, te explico em 10 minutos. Se não quiser mais receber mensagens minhas, é só responder "parar". |
+| /seg2 | Oi, \<nome>! Última mensagem, prometo. Se quiserem resolver esses pontos ou aparecer melhor no Google e alcançar mais clientes, é só me chamar aqui. Bom trabalho! |
+| /checkin | Oi, \<nome>! Aqui é o Andres, da Payemas Tech. Falamos há uns meses sobre o site do \<estúdio>. Olhei de novo hoje e vi \<novidade>. Se for um bom momento, posso te explicar em 10 minutos. Se não quiser mais receber mensagens minhas, é só responder "parar". |
 | /parar | Combinado, não vou mais entrar em contato. Desculpe o incômodo! |
 
 The first messages (templates A1-A5) aren't quick replies on purpose: each one carries that lead's own 3 findings. The `<...>` placeholders in /seg1, /seg2, /checkin and /proposta have to be edited before sending.

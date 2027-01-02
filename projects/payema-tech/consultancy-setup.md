@@ -10,7 +10,7 @@ Rank 3 closes when all of these are done. If the accountant's review is late, ra
 
 - [x] **Contract/scope, proposal, onboarding + handover checklists** drafted (AI) and reviewed (Human), done 2027-01-01: `client-checklists.md` approved, `contract-template.md` v2.1 approved and frozen for the legal review. See Phase 3
 - [ ] **Professional contract review:** v2 (external review applied 2027-01-01) sent with the accountant brief on 2027-01-04; setup closes on the accountant's review. The lawyer review of the template moved to rank 4, before the first paid client (decided 2027-01-01)
-- [ ] **Accountant brief sent** (`accountant-brief.md`, 2027-01-04). Filling in the answers is rank 4
+- [ ] **Accountant brief sent** (`accountant-brief.md`, 2027-01-04). Filling in the answers is rank 4. Add one question to the email: how long to keep client contracts (draft: contract length + 5 years) and fiscal records (`lgpd-papers.md` §2 row 3, decided 2027-01-02)
 - [x] **Audit test:** `/audit-pass` on 2 real leads, then time the manual check-in (target about 8 min) (AI, then Human, 2027-01-02/03). 2027-01-01: ATIVIDA checked in 15 min (first run, new check 5a social links, 2f desktop view, Pass 2 to-do list on the lead page); Escola DOM 8 min (check 8 fixed: an old post not linked from the home page no longer counts). Done 2027-01-01
 - [x] **Message templates** rewritten in your voice (Human), done 2027-01-02
 - [x] **WhatsApp Business** texts pasted: catalogue, greeting, away message, quick replies (Human), done 2027-01-02. Categories: Software, Site, Agencia de consultoria

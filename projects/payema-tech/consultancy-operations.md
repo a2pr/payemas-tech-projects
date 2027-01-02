@@ -15,9 +15,11 @@ GBP growth (services, photos, reviews) ◀── first clients' reviews
 ```
 
 ## LGPD before 2027-01-18 (moved from rank 3)
-- [ ] Balancing test, 1 page, simplified ANPD Annex II model (AI drafts, Human approves)
-- [ ] Simplified record of processing, art. 37 (AI drafts, Human approves)
-- [ ] Privacy notice text (AI drafts, Human approves). Published on the company site (rank 6, `company-site.md`). Until then, cold outreach is WhatsApp only (A3 needs no link); emails wait for the page
+- [ ] Balancing test, 1 page, simplified ANPD Annex II model (AI drafts, Human approves). Drafted 2027-01-02: `lgpd-papers.md` §1
+- [ ] Simplified record of processing, art. 37 (AI drafts, Human approves). Drafted 2027-01-02: `lgpd-papers.md` §2
+- [ ] Privacy notice text (AI drafts, Human approves). Drafted 2027-01-02: `lgpd-papers.md` §3. Published on the company site (rank 6, `company-site.md`). Until then, cold outreach is WhatsApp only (A3 needs no link); emails wait for the page
+- [ ] Approve the 3 papers in `lgpd-papers.md` by 2027-01-18: read, say "approved", sign and date §1 (Human, decided 2027-01-02)
+- [ ] Two-step verification on Google, Notion and WhatsApp (two-step PIN), before the first message (Human, decided 2027-01-02)
 - [ ] "Não contatar" status in the Outreach tracker (AI)
 - [ ] Answer the 2 open questions at the bottom of `lgpd-cold-outreach.md` (Human)
 - [ ] Deferred (doesn't block outreach): accountant confirms the CNPJ is under the LC 123/2006 limit (small-agent rules); lawyer review of `lgpd-cold-outreach.md` (Human)

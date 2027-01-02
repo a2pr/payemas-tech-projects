@@ -99,7 +99,8 @@ The site validates the same rules in the browser for UX only. The API is the tru
 | Task | Owner | Why |
 |---|---|---|
 | Contato: WhatsApp button, email, hours/area; form behind `VITE_LEAD_API_URL` with the fields above, client-side validation, honeypot, LGPD checkbox, privacy note | AI | Spec is fixed above. |
-| `/privacidade`: Payemas Tech privacy notice (outreach + site form): who we are, data kept, legítimo interesse, 6-month retention, opt-out and data-request email. Text from the consultancy LGPD to-do (`consultancy-setup.md`) | AI | Cold outreach emails link here (`lgpd-cold-outreach.md`, decided 2026-12-30). |
+| `/privacidade`: Payemas Tech privacy notice (outreach + site form): who we are, data kept, legítimo interesse, 6-month retention, opt-out and data-request email. Text: `lgpd-papers.md` §3 (drafted 2027-01-02) | AI | Cold outreach emails link here (`lgpd-cold-outreach.md`, decided 2026-12-30). |
+| Cookie banner + Google Analytics 4: GA4 loads only after "Aceitar"; "Aceitar" and "Recusar" with equal weight; "Preferências de cookies" link in the footer reopens it. Pick the GA4 retention (2 or 14 months) and fill it into `lgpd-papers.md` §2 row 6. Build it reusable: it is the client-site cookie template (decided 2027-01-02, `lgpd-papers.md`) | AI, Human creates the GA4 property | Analytics cookies need consent before they load (LGPD art. 7 I). |
 | Tests: form hidden when the env var is unset; payload shape matches the contract; error → WhatsApp fallback shown | AI | One check that fails if the contract drifts. |
 
 ### Phase 5: deploy (1.5 h)

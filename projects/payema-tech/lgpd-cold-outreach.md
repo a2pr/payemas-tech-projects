@@ -148,5 +148,5 @@ Every first message (WhatsApp or email) must:
 - **Before the first cold message (week 3):** the to-dos in `consultancy-setup.md` → "LGPD before cold outreach".
 
 ## Open questions for Andres
-1. **Data-request email:** which agency email is the channel for data requests?
+1. ~~**Data-request email:** which agency email is the channel for data requests?~~ Decided 2026-12-30: a2payema.work@gmail.com until `/privacidade` is live, then contato@payemastech.com.br
 2. Deferred: small-agent status (accountant) and lawyer review.
